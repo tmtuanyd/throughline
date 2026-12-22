@@ -1,0 +1,207 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/// One tenant. Every other row belongs to exactly one workspace.
+model Workspace {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  name        String
+  storeUrl    String
+  positioning String
+  guardrails  String[]
+  /// The day the ad data runs up to. Simulated data stops here, so "last 7 days" is stable.
+  asOf        DateTime @db.Date
+  importedAt  DateTime
+  products    Product[]
+  ads         Ad[]
+  events      AccountEvent[]
+  runs        Run[]
+  evidence    Evidence[]
+  diagnoses   Diagnosis[]
+  dossiers    Dossier[]
+}
+
+/// Snapshot of the brand's public store.
+model Product {
+  id             String    @id @default(cuid())
+  workspaceId    String
+  handle         String
+  title          String
+  type           String
+  priceCents     Int
+  compareAtCents Int?
+  available      Boolean
+  description    String
+  imageUrl       String?
+  url            String
+  workspace      Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+
+  @@unique([workspaceId, handle])
+}
+
+model Ad {
+  id          String    @id @default(cuid())
+  workspaceId String
+  code        String
+  channel     String
+  headline    String
+  primaryText String
+  angle       String
+  productUrl  String
+  imagePath   String
+  launchedOn  DateTime  @db.Date
+  workspace   Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  days        AdDay[]
+  diagnoses   Diagnosis[]
+
+  @@unique([workspaceId, code])
+  @@unique([workspaceId, id])
+}
+
+model AdDay {
+  adId         String
+  date         DateTime @db.Date
+  spendCents   Int
+  impressions  Int
+  hooks        Int
+  clicks       Int
+  purchases    Int
+  revenueCents Int
+  /// Average impressions per person over the trailing 7 days, as the ad platform reports it.
+  frequency    Float
+  ad           Ad       @relation(fields: [adId], references: [id], onDelete: Cascade)
+
+  @@id([adId, date])
+}
+
+model AccountEvent {
+  id          String    @id @default(cuid())
+  workspaceId String
+  date        DateTime  @db.Date
+  note        String
+  workspace   Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+}
+
+enum RunStatus {
+  running
+  finished
+  failed
+}
+
+model Run {
+  id               String           @id @default(cuid())
+  workspaceId      String
+  instruction      String
+  status           RunStatus        @default(running)
+  model            String
+  startedAt        DateTime         @default(now())
+  endedAt          DateTime?
+  error            String?
+  revisesDossierId String?
+  workspace        Workspace        @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  events           RunEvent[]
+  evidence         Evidence[]
+  diagnoses        Diagnosis[]
+  versions         DossierVersion[]
+
+  @@unique([workspaceId, id])
+  @@index([workspaceId, startedAt])
+}
+
+/// Append-only log of what the agent did. Live view and replay both read it.
+model RunEvent {
+  runId String
+  seq   Int
+  at    DateTime @default(now())
+  data  Json
+  run   Run      @relation(fields: [runId], references: [id], onDelete: Cascade)
+
+  @@id([runId, seq])
+}
+
+/// Something the agent actually read or saw. Claims can only cite rows from their own run.
+model Evidence {
+  runId       String
+  ref         String
+  workspaceId String
+  kind        String
+  sourceKey   String
+  title       String
+  detail      String
+  url         String?
+  imageUrl    String?
+  data        Json?
+  workspace   Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  run         Run       @relation(fields: [workspaceId, runId], references: [workspaceId, id], onDelete: Cascade)
+
+  @@id([runId, ref])
+  @@unique([runId, sourceKey])
+}
+
+model Diagnosis {
+  id          String    @id @default(cuid())
+  workspaceId String
+  runId       String
+  adId        String
+  createdAt   DateTime  @default(now())
+  content     Json
+  workspace   Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  run         Run       @relation(fields: [workspaceId, runId], references: [workspaceId, id], onDelete: Cascade)
+  ad          Ad        @relation(fields: [workspaceId, adId], references: [workspaceId, id], onDelete: Cascade)
+
+  @@unique([runId, adId])
+}
+
+enum DossierStatus {
+  awaiting_review
+  changes_requested
+  approved
+  rejected
+}
+
+model Dossier {
+  id          String           @id @default(cuid())
+  workspaceId String
+  number      Int
+  status      DossierStatus    @default(awaiting_review)
+  createdAt   DateTime         @default(now())
+  workspace   Workspace        @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  versions    DossierVersion[]
+
+  @@unique([workspaceId, number])
+}
+
+model DossierVersion {
+  id        String     @id @default(cuid())
+  dossierId String
+  runId     String
+  number    Int
+  content   Json
+  createdAt DateTime   @default(now())
+  dossier   Dossier    @relation(fields: [dossierId], references: [id], onDelete: Cascade)
+  run       Run        @relation(fields: [runId], references: [id], onDelete: Cascade)
+  decisions Decision[]
+
+  @@unique([dossierId, number])
+}
+
+enum DecisionKind {
+  approve
+  request_changes
+  reject
+}
+
+model Decision {
+  id        String         @id @default(cuid())
+  versionId String
+  kind      DecisionKind
+  note      String
+  at        DateTime       @default(now())
+  version   DossierVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+}
