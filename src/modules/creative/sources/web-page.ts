@@ -11,7 +11,8 @@ for (const [network, prefix] of [
   ["172.16.0.0", 12], ["192.0.0.0", 24], ["192.168.0.0", 16], ["198.18.0.0", 15], ["224.0.0.0", 3],
 ] as const) privateRanges.addSubnet(network, prefix, "ipv4");
 for (const [network, prefix] of [
-  ["::", 127], ["::ffff:0:0", 96], ["64:ff9b::", 96], ["fc00::", 7], ["fe80::", 10], ["ff00::", 8],
+  // IPv4-mapped addresses are not listed: BlockList already checks them against the IPv4 ranges above.
+  ["::", 127], ["64:ff9b::", 96], ["fc00::", 7], ["fe80::", 10], ["ff00::", 8],
 ] as const) privateRanges.addSubnet(network, prefix, "ipv6");
 
 /** The agent chooses these URLs, so they must not be able to reach this server's own network. */

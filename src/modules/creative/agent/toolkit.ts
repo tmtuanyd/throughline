@@ -236,7 +236,7 @@ export function buildToolkit({ runId, workspace, sources, evidence, store, revis
     name: "search_references",
     label: ({ query }) => `Looking for pictures of “${query}”`,
     description:
-      "Finds real photographs on Wikimedia Commons and shows them to you with creator and licence. Search for a scene, a light or a gesture in two to four plain words. Look at each picture critically: most will not fit.",
+      "Finds real photographs on Wikimedia Commons and shows them to you with creator and licence. Search for a scene, a light or a gesture in one to three plain words; every word must match. Look at each picture critically: most will not fit.",
     input: z.object({ query: z.string().max(80) }),
     isReadOnly: true,
     run: async ({ query }) => {
@@ -245,9 +245,7 @@ export function buildToolkit({ runId, workspace, sources, evidence, store, revis
       const refs: string[] = [];
       const images: ToolImage[] = [];
       for (const reference of found) {
-        const response = await fetch(reference.imageUrl, { headers: { "User-Agent": "Throughline/0.1 (visual reference search)" }, signal: AbortSignal.timeout(15_000) });
-        if (!response.ok) continue;
-        images.push(await forVision(Buffer.from(await response.arrayBuffer())));
+        images.push(await forVision(await sources.references.load(reference.imageUrl)));
         const rights = usageRights(reference.licence);
         const ref = await evidence.add({
           kind: "reference", sourceKey: `reference:${reference.id}`, title: reference.title,

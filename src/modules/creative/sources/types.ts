@@ -40,6 +40,7 @@ export interface CatalogProduct {
 
 export interface VisualReferenceSource {
   search(query: string, limit: number): Promise<VisualReference[]>;
+  load(imageUrl: string): Promise<Buffer>;
 }
 
 export interface VisualReference {

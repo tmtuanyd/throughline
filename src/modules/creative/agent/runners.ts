@@ -45,7 +45,6 @@ export const anthropicRunner: AgentRunner = async ({ model, system, prompt, tool
             name: tool.name,
             description: tool.description,
             inputSchema: tool.input,
-            eager_input_streaming: true,
             run: async (input) => {
               const { output, isError } = await execute(tool, input);
               if (isError) throw new Error(output.text);
