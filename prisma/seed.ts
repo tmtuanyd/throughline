@@ -5,6 +5,7 @@ import { fetchShopifyCatalogue } from "../src/modules/creative/sources/shopify";
 import type { CatalogProduct } from "../src/modules/creative/sources/types";
 import { BRANDS, type BrandFixture } from "./ad-sets";
 import { readFile, writeFile } from "node:fs/promises";
+import { loadRecording } from "./recording";
 import { simulateDays } from "./simulate";
 
 interface CatalogueSnapshot {
@@ -52,6 +53,7 @@ async function seedBrand(brand: BrandFixture, { fetchedAt, products }: Catalogue
     },
   });
   console.log(`Seeded ${brand.name}: ${products.length} products, ${ads.length} ads`);
+  await loadRecording(brand.slug);
 }
 
 const flags = new Set(process.argv.slice(2));

@@ -1,0 +1,2334 @@
+{
+ "runs": [
+  {
+   "id": "cmxyvkgr30000dwpiq5l6wxw6",
+   "instruction": "Which ads are worn out and which have another problem? Then make the case for the one creative to make next.",
+   "status": "finished",
+   "model": "claude-opus-5-6",
+   "startedAt": "2026-12-22T15:45:00.111Z",
+   "endedAt": "2026-12-23T03:50:37.897Z",
+   "error": null,
+   "revisesDossierId": null
+  }
+ ],
+ "events": [
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 1,
+   "at": "2026-12-22T15:45:02.018Z",
+   "data": {
+    "text": "I'll start with the account and what has already been decided.",
+    "type": "note"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 2,
+   "at": "2026-12-22T15:45:02.191Z",
+   "data": {
+    "name": "list_ads",
+    "refs": [
+     "E1",
+     "E2",
+     "E3"
+    ],
+    "type": "tool",
+    "label": "Reading the ad account",
+    "failed": false,
+    "outcome": "5 ads, 2 account notes"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 3,
+   "at": "2026-12-22T15:45:02.205Z",
+   "data": {
+    "name": "read_past_decisions",
+    "refs": [],
+    "type": "tool",
+    "label": "Reading what the team decided before",
+    "failed": false,
+    "outcome": "0 earlier decisions"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 4,
+   "at": "2026-12-22T15:45:03.609Z",
+   "data": {
+    "text": "Two candidates already: FE-01 has high frequency and low CTR, and FE-05 is selling a sold-out mug. I'll check all five trends and images before judging.",
+    "type": "note"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 5,
+   "at": "2026-12-22T15:45:03.955Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E4"
+    ],
+    "type": "tool",
+    "label": "Comparing FE-01 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate -49%, CTR -56%, conversion rate -5%, cost per purchase +138%, ROAS -57%, frequency +197%."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 6,
+   "at": "2026-12-22T15:45:04.342Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E5"
+    ],
+    "type": "tool",
+    "label": "Comparing FE-02 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate +1%, CTR +3%, conversion rate -8%, cost per purchase +2%, ROAS -4%, frequency +49%."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 7,
+   "at": "2026-12-22T15:45:04.680Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E6"
+    ],
+    "type": "tool",
+    "label": "Comparing FE-03 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate -24%, CTR -22%, conversion rate +25%, cost per purchase +2%, ROAS -1%, frequency +119%."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 8,
+   "at": "2026-12-22T15:45:05.054Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E7"
+    ],
+    "type": "tool",
+    "label": "Comparing FE-04 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate +3%, CTR +2%, conversion rate -3%, cost per purchase +3%, ROAS -4%, frequency +36%."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 9,
+   "at": "2026-12-22T15:45:05.389Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E8"
+    ],
+    "type": "tool",
+    "label": "Comparing FE-05 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate +1%, CTR -7%, conversion rate -89%, cost per purchase +986%, ROAS -91%, frequency +50%."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 10,
+   "at": "2026-12-22T15:45:05.781Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E9"
+    ],
+    "type": "tool",
+    "label": "Looking at FE-01",
+    "failed": false,
+    "outcome": "“A slower pour, on purpose”"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 11,
+   "at": "2026-12-22T15:45:06.122Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E10"
+    ],
+    "type": "tool",
+    "label": "Looking at FE-02",
+    "failed": false,
+    "outcome": "“Good coffee, minus the homework”"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 12,
+   "at": "2026-12-22T15:45:06.454Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E11"
+    ],
+    "type": "tool",
+    "label": "Looking at FE-03",
+    "failed": false,
+    "outcome": "“Espresso without the nerves”"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 13,
+   "at": "2026-12-22T15:45:06.843Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E12"
+    ],
+    "type": "tool",
+    "label": "Looking at FE-04",
+    "failed": false,
+    "outcome": "“One grinder, everyone's coffee”"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 14,
+   "at": "2026-12-22T15:45:07.025Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E13"
+    ],
+    "type": "tool",
+    "label": "Looking at FE-05",
+    "failed": false,
+    "outcome": "“A small holiday, 16 oz at a time”"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 15,
+   "at": "2026-12-22T15:45:10.186Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E15",
+     "E17"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “Stagg EKG”",
+    "failed": false,
+    "outcome": "2 products"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 16,
+   "at": "2026-12-22T15:45:10.187Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E14",
+     "E16",
+     "E18",
+     "E15"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “rebrew”",
+    "failed": false,
+    "outcome": "4 products"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 17,
+   "at": "2026-12-22T15:45:10.533Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E19",
+     "E20",
+     "E21",
+     "E22",
+     "E23"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “carter”",
+    "failed": false,
+    "outcome": "5 products"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 18,
+   "at": "2026-12-22T15:45:10.822Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E24",
+     "E25",
+     "E26",
+     "E27",
+     "E28",
+     "E29"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “espresso series”",
+    "failed": false,
+    "outcome": "6 products"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 19,
+   "at": "2026-12-22T15:45:11.584Z",
+   "data": {
+    "type": "web_search",
+    "query": "Fellow Stagg EKG kettle owner review worth it temperature hold tea and coffee \"I use it every day\""
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 20,
+   "at": "2026-12-22T15:45:12.204Z",
+   "data": {
+    "type": "web_search",
+    "query": "is a gooseneck kettle worth it pour over regular kettle pours too fast forum beginner control"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 21,
+   "at": "2026-12-22T15:45:12.788Z",
+   "data": {
+    "type": "web_search",
+    "query": "refurbished Fellow Stagg EKG Rebrew kettle experience reddit condition warranty"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 22,
+   "at": "2026-12-22T15:45:26.043Z",
+   "data": {
+    "type": "web_search",
+    "query": "electric gooseneck kettle review \"hold\" feature kids distracted walk away come back water still hot morning coffee owner review"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 23,
+   "at": "2026-12-22T15:45:26.861Z",
+   "data": {
+    "type": "web_search",
+    "query": "Stagg EKG hold mode 60 minutes \"second cup\" OR \"forget\" OR \"distracted\" OR \"busy\" kettle customer review"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 24,
+   "at": "2026-12-22T15:45:27.736Z",
+   "data": {
+    "type": "web_search",
+    "query": "OXO Brew adjustable temperature gooseneck kettle keep warm 30 minutes product page; Bonavita; Cosori gooseneck kettle hold temp 60 minutes"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 25,
+   "at": "2026-12-22T15:45:29.291Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E30"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on www.bloomingdales.com",
+    "failed": false,
+    "outcome": "Saved, but the page could not be opened"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 26,
+   "at": "2026-12-22T15:45:43.548Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E31",
+     "E34",
+     "E37",
+     "E40"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “pour over coffee kettle”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 27,
+   "at": "2026-12-22T15:45:44.003Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E32",
+     "E35",
+     "E38",
+     "E41"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “kitchen morning light”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 28,
+   "at": "2026-12-22T15:45:45.375Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E33",
+     "E36",
+     "E39",
+     "E42"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “breakfast table child”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 29,
+   "at": "2026-12-22T15:45:50.522Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E43"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on www.bestbuy.com",
+    "failed": false,
+    "outcome": "Saved, but the page could not be opened"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 30,
+   "at": "2026-12-22T15:45:51.581Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [],
+    "type": "tool",
+    "label": "Checking a quote on reviewed.com",
+    "failed": true,
+    "outcome": "Not saved. The page opened, but that passage is not on it. Copy the words exactly, or use another source."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 31,
+   "at": "2026-12-22T15:45:52.688Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [],
+    "type": "tool",
+    "label": "Checking a quote on the-gadgeteer.com",
+    "failed": true,
+    "outcome": "Not saved. The page opened, but that passage is not on it. Copy the words exactly, or use another source."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 32,
+   "at": "2026-12-22T15:45:54.629Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E44"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on fellowproducts.com",
+    "failed": false,
+    "outcome": "Found on the page: “thorough inspection and cleaning process”"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 33,
+   "at": "2026-12-22T15:45:55.289Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E45"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on zola.com",
+    "failed": false,
+    "outcome": "Saved, but the page could not be opened"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 34,
+   "at": "2026-12-22T15:46:27.526Z",
+   "data": {
+    "name": "search_references",
+    "refs": [],
+    "type": "tool",
+    "label": "Looking for pictures of “coffee dripper window”",
+    "failed": true,
+    "outcome": "Wikimedia Commons is too busy right now. Do something else first, then search again."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 35,
+   "at": "2026-12-22T15:46:33.954Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E46",
+     "E47",
+     "E48",
+     "E49"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “kitchen counter morning”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 36,
+   "at": "2026-12-22T15:46:35.854Z",
+   "data": {
+    "text": "Two key quotes are not confirmed. I'll try shorter exact passages and other pages so the idea does not rest on unverified words.",
+    "type": "note"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 37,
+   "at": "2026-12-22T15:46:37.381Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [],
+    "type": "tool",
+    "label": "Checking a quote on reviewed.com",
+    "failed": true,
+    "outcome": "Not saved. The page opened, but that passage is not on it. Copy the words exactly, or use another source."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 38,
+   "at": "2026-12-22T15:46:38.510Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E50"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on the-gadgeteer.com",
+    "failed": false,
+    "outcome": "Found on the page: “for one hour”"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 39,
+   "at": "2026-12-22T15:46:40.160Z",
+   "data": {
+    "type": "web_search",
+    "query": "pour over coffee kettle keep warm hold forum \"got distracted\" OR \"get distracted\" OR \"kids\" boil water forgot reheat kettle temperature hold home-barista teaforum"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 40,
+   "at": "2026-12-22T15:46:40.936Z",
+   "data": {
+    "type": "web_search",
+    "query": "Reviewed Stagg EKG Pro review hold feature safety net miss the chime walk away exact quote"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 41,
+   "at": "2026-12-22T15:46:44.418Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E51"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on coffeegeek.com",
+    "failed": false,
+    "outcome": "Found on the page: “for 30 minutes (unless you cancel it)”"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 42,
+   "at": "2026-12-22T15:46:53.165Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E52",
+     "E53",
+     "E54",
+     "E55"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “coffee dripper”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 43,
+   "at": "2026-12-22T15:47:14.122Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up FE-01",
+    "failed": false,
+    "outcome": "Worn out: People have seen this ad too often; the kettle offer itself still converts."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 44,
+   "at": "2026-12-22T15:47:17.087Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up FE-02",
+    "failed": false,
+    "outcome": "Healthy: This ad is steady and should be left alone."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 45,
+   "at": "2026-12-22T15:47:20.308Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up FE-03",
+    "failed": false,
+    "outcome": "Wearing out: Attention is slipping, but the ad still earns its money for now."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 46,
+   "at": "2026-12-22T15:47:23.122Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up FE-04",
+    "failed": false,
+    "outcome": "Healthy: This ad is holding steady and needs no new creative."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 47,
+   "at": "2026-12-22T15:47:26.755Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up FE-05",
+    "failed": false,
+    "outcome": "Not the creative: The mug sold out; people still click, but they cannot buy it."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 48,
+   "at": "2026-12-22T15:47:46.108Z",
+   "data": {
+    "name": "save_dossier",
+    "refs": [],
+    "type": "tool",
+    "label": "Building the case for “The water will wait”",
+    "failed": false,
+    "outcome": "People drawn to pour-over already like the idea of a calm coffee. What stops them is doubt that their morning will allow it. Show the kettle holding its heat through an interruption, and it will win clicks that another calm picture cannot."
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "seq": 49,
+   "at": "2026-12-23T03:50:37.901Z",
+   "data": {
+    "text": "The connection ended here, before a closing summary. Everything above was saved.",
+    "type": "note"
+   }
+  }
+ ],
+ "evidence": [
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E1",
+   "kind": "account",
+   "sourceKey": "account",
+   "title": "All ads, latest week",
+   "detail": "Latest 7 days to 20 Dec:\nFE-01 | meta_feed | live since 28 Sept | \"A slower pour, on purpose\" | angle: Ritual and calm | CTR 0.80%, conversion rate 1.99%, ROAS 1.58x, spend $2,677, frequency 5.0\nFE-02 | meta_feed | live since 30 Oct | \"Good coffee, minus the homework\" | angle: Automatic, still good | CTR 1.52%, conversion rate 1.26%, ROAS 4.40x, spend $2,356, frequency 1.9\nFE-03 | meta_story | live since 18 Oct | \"Espresso without the nerves\" | angle: Confidence for beginners | CTR 1.29%, conversion rate 0.45%, ROAS 6.64x, spend $3,582, frequency 3.3\nFE-04 | meta_feed | live since 9 Nov | \"One grinder, everyone's coffee\" | angle: A house of different tastes | CTR 1.43%, conversion rate 1.79%, ROAS 3.87x, spend $1,952, frequency 1.8\nFE-05 | meta_feed | live since 16 Nov | \"A small holiday, 16 oz at a time\" | angle: Gift for the commuter | CTR 2.02%, conversion rate 0.41%, ROAS 0.25x, spend $1,137, frequency 2.0",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E10",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:FE-02",
+   "title": "FE-02 as people see it",
+   "detail": "Headline: “Good coffee, minus the homework” Primary text: “Aiden brews a single cup or a full carafe. This Rebrew is refurbished and backed for a year.” Angle: Automatic, still good. Product page: https://fellowproducts.com/products/rebrew-aiden-precision-coffee-maker",
+   "url": null,
+   "imageUrl": "/ads/fellow/FE-02.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E11",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:FE-03",
+   "title": "FE-03 as people see it",
+   "detail": "Headline: “Espresso without the nerves” Primary text: “Series 1 guides you from the first shot, then gets out of the way.” Angle: Confidence for beginners. Product page: https://fellowproducts.com/products/espresso-series-1",
+   "url": null,
+   "imageUrl": "/ads/fellow/FE-03.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E12",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:FE-04",
+   "title": "FE-04 as people see it",
+   "detail": "Headline: “One grinder, everyone's coffee” Primary text: “Cappuccino at eight, pour-over at three. Opus 2 has a setting for both.” Angle: A house of different tastes. Product page: https://fellowproducts.com/products/opus-2-conical-burr-grinder",
+   "url": null,
+   "imageUrl": "/ads/fellow/FE-04.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E13",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:FE-05",
+   "title": "FE-05 as people see it",
+   "detail": "Headline: “A small holiday, 16 oz at a time” Primary text: “The Holiday Scene Carter. A limited run of our travel mug.” Angle: Gift for the commuter. Product page: https://fellowproducts.com/products/holiday-scene-carter",
+   "url": null,
+   "imageUrl": "/ads/fellow/FE-05.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E14",
+   "kind": "product",
+   "sourceKey": "product:rebrew-aiden-precision-coffee-maker",
+   "title": "Rebrew Aiden Precision Coffee Maker",
+   "detail": "$299.95 (was $399.95). In stock. Whether it’s a single cup or a full carafe, Aiden makes exceptional coffee simple, brewed exactly the way you like it. Combining the art of hand-brewing with the convenience of automation, it brings you barista-quality results without the learning curve. Now available fully-refurbished and as beautifully functional as new. Final Sale: this item may not be returned or exchanged, but includes a one-year limited warranty",
+   "url": "https://fellowproducts.com/products/rebrew-aiden-precision-coffee-maker",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Aiden_Black_1_99a98586-862d-43e8-b0e1-f0bf8adfcf85.png?v=1773421041",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E15",
+   "kind": "product",
+   "sourceKey": "product:refurbished-stagg-ekg-electric-kettle",
+   "title": "Rebrew Stagg EKG Electric Kettle",
+   "detail": "$132.00 (was $165.00). In stock. Whether you're a seasoned barista or coffee curious, Stagg EKG will be your countertop partner in the pursuit of a ridiculously good cup of coffee. With precise temperature control, 1200 watts for a quick heat time, and a world of powerful features, this is the pour-over kettle perfected. Refurbished with quality and the planet in mind, our Rebrew Stagg EKG carries the same thoughtful features as the original. Final Sale: this item may not be returned or exchanged. Thoughtful Features: Precise gooseneck spout for optimal pour-over flow rate To-the-degree temperature control LCD display 60-minute hold mode Brew Stopwatch 0.9 L boiling capacity",
+   "url": "https://fellowproducts.com/products/refurbished-stagg-ekg-electric-kettle",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_ReBrew_Stagg_v1_MB.png?v=1773427094",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E16",
+   "kind": "product",
+   "sourceKey": "product:rebrew-corvo-ekg-electric-kettle",
+   "title": "Rebrew Corvo EKG Electric Kettle",
+   "detail": "$132.00 (was $165.00). In stock. Meet Corvo EKG, the electric kettle at the intersection of beauty and brains. Precision engineered to help you perfect your tea, coffee, hot chocolate, famous oatmeal recipe, or whatever else you need hot water for while maintaining a minimal footprint in your kitchen. Refurbished with quality and the planet in mind, our Rebrew Corvo EKG carries the same thoughtful features as the original. Variable temperature control, 1200 watts for a quick heat time, and a world of features for ultimate control. Final Sale: this item may not be returned or exchanged.",
+   "url": "https://fellowproducts.com/products/rebrew-corvo-ekg-electric-kettle",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_Rebrew_Corvo_MWMaple_Hero.png?v=1774046705",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E17",
+   "kind": "product",
+   "sourceKey": "product:stagg-ekg-0-9l-uk-220v-matte-black",
+   "title": "Stagg EKG (0.9L, UK, 220V, Matte Black)",
+   "detail": "$165.00. Sold out. CX AND INTERNAL USE ONLY",
+   "url": "https://fellowproducts.com/products/stagg-ekg-0-9l-uk-220v-matte-black",
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E18",
+   "kind": "product",
+   "sourceKey": "product:rebrew-espresso-series-1",
+   "title": "Rebrew Espresso Series 1",
+   "detail": "$1,200 (was $1,500). In stock. Series 1 is designed to feel approachable from the first shot. Clear guidance and thoughtful defaults help you get started without intimidation, while the machine’s precision removes much of the variability that makes espresso feel fragile or inconsistent. Over time, that confidence turns into control. Series 1 gives you a stable foundation to refine recipes, repeat your best results, and explore espresso more deeply. Whether you’re learning, dialing in, or settling into a daily routine, the experience stays clear, dependable, and rewarding. Final Sale: this item may not be returned or exchanged, but includes a 1 year limited warranty",
+   "url": "https://fellowproducts.com/products/rebrew-espresso-series-1",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Black_1.png?v=1773352064",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E19",
+   "kind": "product",
+   "sourceKey": "product:peace-in-between-carter-wide-mug",
+   "title": "Peace In Between Carter Wide Mug",
+   "detail": "$35.00. In stock. Our latest Artist Series Carter Wide Mug is by Melissa Koby. Blending watercolor painting and digital illustration, Melissa created this tranquil layered landscape as a reminder to pay attention to simple moments between the hills and valleys of your day. Each mug is limited edition with royalties going directly to the artist. Collect a thoughtful and unique addition to your routine, lovingly customized and designed for uncompromised coffee wherever you go. 12 oz Matte White Carter Wide Mug with digital printing. Available online and in our San Francisco store. Cup Holder Compatibility: Does not fit in most standard cup holders",
+   "url": "https://fellowproducts.com/products/peace-in-between-carter-wide-mug",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/PeaceInBetweenCarterWideMug_MelissaKoby_MatteWhite_1.png?v=1757442719",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E2",
+   "kind": "event",
+   "sourceKey": "event:cmxyvkd0e006zadpidy1ntj5z",
+   "title": "Account note, 10 Dec",
+   "detail": "Holiday Scene Carter mug sold out. The ad is still live.",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E20",
+   "kind": "product",
+   "sourceKey": "product:carter-slide-lock-lid",
+   "title": "The Slide Lid",
+   "detail": "$10.00. In stock. Compatible with our award-winning Carter Move Mug, this uniquely angled lid slides open with the flick of a thumb for mid-commute coffee breaks, then effortlessly slides back securing your drink and locking in heat and flavor.",
+   "url": "https://fellowproducts.com/products/carter-slide-lock-lid",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Carter_Slide_Lid_Smoke_Green_c68410db-8400-4410-b215-7c566928501c.png?v=1757442324",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E21",
+   "kind": "product",
+   "sourceKey": "product:carter-move-mug-matte-black-8oz",
+   "title": "Carter Move Mug (Matte Black, 8oz)",
+   "detail": "$20.63. Sold out. CX AND INTERNAL USE ONLY",
+   "url": "https://fellowproducts.com/products/carter-move-mug-matte-black-8oz",
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E22",
+   "kind": "product",
+   "sourceKey": "product:holiday-scene-carter",
+   "title": "Holiday Scene Carter",
+   "detail": "$39.95. Sold out. A special seasonal edition of our best selling travel mug, available in limited quantities. Designed to amplify the senses and engineered to fit your travel needs, Carter Move Mug keeps your drink tasting as you intended wherever you go. Ideal for gifting or for treating yourself to some holiday cheer. 16 oz Carter Move Mug in Matte White or Stone Blue, with digital printing.",
+   "url": "https://fellowproducts.com/products/holiday-scene-carter",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/110325_Holiday_Custom_Carters_PDP_Lifestyle_White.png?v=1762213609",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E23",
+   "kind": "product",
+   "sourceKey": "product:love-box-carter-cx-only",
+   "title": "Love Box Carter - CX only",
+   "detail": "$0.00. Sold out. ",
+   "url": "https://fellowproducts.com/products/love-box-carter-cx-only",
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E24",
+   "kind": "product",
+   "sourceKey": "product:bigface-x-fellow-espresso-series-1",
+   "title": "BIGFACE x Fellow Espresso Series 1",
+   "detail": "$2,000. In stock. Series 1 is designed to feel approachable from the first shot. Clear guidance and thoughtful defaults help you get started without intimidation, while the machine’s precision removes much of the variability that makes espresso feel fragile or inconsistent. Over time, that confidence turns into control. Series 1 gives you a stable foundation to refine recipes, repeat your best results, and explore espresso more deeply. Whether you’re learning, dialing in, or settling into a daily routine, the experience stays clear, dependable, and rewarding. 2-year standard warranty with option to extend. Grinder sold separately.",
+   "url": "https://fellowproducts.com/products/bigface-x-fellow-espresso-series-1",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_BIGFACE_1.png?v=1775499600",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E25",
+   "kind": "product",
+   "sourceKey": "product:bwt-bestsave-m-limescale",
+   "title": "BWT Bestsave M Limescale Protection Pad",
+   "detail": "$22.95. In stock. Water quality plays an important role in both espresso flavor and machine longevity. The WT Bestsave M Limescale Protection Pad is designed to support Espresso Series 1 by helping reduce scale buildup inside the machine. Suitable for espresso and coffee machines with water tanks between 1–3 liters, the pad contains a high-performance, food-safe ion exchanger with integrated activated carbon and hygiene protection to help reduce limescale, chlorine, and certain heavy metals such as copper and zinc that can affect taste and lead to limescale deposits. To use, rinse the pad briefly under running water and place it in the bottom of the Series 1 water tank. Allow 8–10 hours before brewing so the ",
+   "url": "https://fellowproducts.com/products/bwt-bestsave-m-limescale",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Accessory_LimescalePad.png?v=1775086656",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E26",
+   "kind": "product",
+   "sourceKey": "product:complete-espresso-bundle",
+   "title": "Complete Espresso Bundle",
+   "detail": "$250.45 (was $294.65). In stock. This complete collection of accessories supports every stage of your espresso routine, from preserving freshness to preparation and serving. A vacuum canister helps extend the life of your coffee by reducing exposure to air between sessions. A magnetic dosing funnel keeps grounds contained during prep, while the WDT tool breaks up clumps and supports more even distribution before tamping. A dedicated knock box and tamping mat keep your station stable and contained, and premium microfiber towels help maintain a clean machine between shots. Artisanal espresso glassware enhances aroma and mouthfeel for a more intentional finish. Together, these tools complement Espresso Series 1 and support a f",
+   "url": "https://fellowproducts.com/products/complete-espresso-bundle",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_ThirdLevelBundle_8d5a9da5-a819-4601-bb3b-34ad66377f97.png?v=1774902019",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E27",
+   "kind": "product",
+   "sourceKey": "product:descaling-concentrate",
+   "title": "Descaling Concentrate",
+   "detail": "$14.95. In stock. Great coffee starts with a clean machine. Over time, minerals in water can leave behind buildup that affects flavor and slows performance. Our Descaling Concentrate removes mineral buildup and limescale so your Aiden Precision Coffee Maker, Espresso Series 1, or Fellow kettle stays fresh, reliable, and ready to brew the coffee you love.",
+   "url": "https://fellowproducts.com/products/descaling-concentrate",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100825_Website_PDP_Descaler__2x_6cdbaf63-5a29-4c89-ac77-ca8c9deba663.png?v=1769464882",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E28",
+   "kind": "product",
+   "sourceKey": "product:enhanced-espresso-bundle",
+   "title": "Enhanced Espresso Bundle",
+   "detail": "$149.00 (was $169.75). In stock. This collection of accessories gives you more control from dosing to puck prep to reset between shots. A magnetic dosing funnel keeps grounds where they belong during prep, reducing scatter and keeping your counter clean. The WDT tool breaks up clumps and helps distribute grounds evenly before tamping for more consistent puck prep. A dedicated knock box makes puck disposal quick and contained, keeping your station tidy between shots. A tamping mat protects your surfaces and provides a stable base for consistent tamping. Premium microfiber towels absorb moisture quickly and keep your steam wand and machine clean during use. Together, these tools complement Espresso Series 1 and support a smoo",
+   "url": "https://fellowproducts.com/products/enhanced-espresso-bundle",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_MidLevelBundle_15edba0f-6167-4e66-a70d-3f1c1e7daab6.png?v=1774901986",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E29",
+   "kind": "product",
+   "sourceKey": "product:espresso-knock-box",
+   "title": "Espresso Knock Box",
+   "detail": "$39.95. In stock. The knock box is designed to move in step with your espresso workflow. A silicone-wrapped knock bar absorbs impact while releasing used pucks cleanly, keeping the process smooth and uninterrupted. Its compact, weighted form stays put on the counter and sits comfortably beside Espresso Series 1.",
+   "url": "https://fellowproducts.com/products/espresso-knock-box",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Knockbox_Black.png?v=1773428852",
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E3",
+   "kind": "event",
+   "sourceKey": "event:cmxyvkd0e0070adpiblsrjzp1",
+   "title": "Account note, 14 Dec",
+   "detail": "Last order date for delivery before Christmas passed for standard shipping.",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E30",
+   "kind": "web",
+   "sourceKey": "web:https://www.bloomingdales.com/shop/product/fellow-industries-inc-stagg-ekg-electric-kettle?ID=4084061#Hold temp is a great feature",
+   "title": "www.bloomingdales.com",
+   "detail": "“Hold temp is a great feature” A Bloomingdale's customer praising the hold feature on a Fellow kettle",
+   "url": "https://www.bloomingdales.com/shop/product/fellow-industries-inc-stagg-ekg-electric-kettle?ID=4084061",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E31",
+   "kind": "reference",
+   "sourceKey": "reference:87521822",
+   "title": "Brewing pour over coffee with kettle and scale",
+   "detail": "Photo by HungryHuy. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Brewing_pour_over_coffee_with_kettle_and_scale.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Brewing_pour_over_coffee_with_kettle_and_scale.jpg/960px-Brewing_pour_over_coffee_with_kettle_and_scale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "HungryHuy",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E32",
+   "kind": "reference",
+   "sourceKey": "reference:186683509",
+   "title": "Morning Light in the Kitchen",
+   "detail": "Photo by Kyaw Phyo Kyaw. CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:Morning_Light_in_the_Kitchen.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Morning_Light_in_the_Kitchen.jpg/960px-Morning_Light_in_the_Kitchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "Kyaw Phyo Kyaw",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E33",
+   "kind": "reference",
+   "sourceKey": "reference:147911926",
+   "title": "Breakfast in the garden (1884), by Giuseppe De Nittis",
+   "detail": "Photo by Giuseppe De Nittis. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Breakfast_in_the_garden_(1884),_by_Giuseppe_De_Nittis.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Breakfast_in_the_garden_%281884%29%2C_by_Giuseppe_De_Nittis.jpg/960px-Breakfast_in_the_garden_%281884%29%2C_by_Giuseppe_De_Nittis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Giuseppe De Nittis",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E34",
+   "kind": "reference",
+   "sourceKey": "reference:148649331",
+   "title": "Coffee Pour Over Setup",
+   "detail": "Photo by Cerebral726. CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:Coffee_Pour_Over_Setup.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Coffee_Pour_Over_Setup.jpg/960px-Coffee_Pour_Over_Setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "Cerebral726",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E35",
+   "kind": "reference",
+   "sourceKey": "reference:200054225",
+   "title": "Woman wearing pajamas talking on phone in kitchen during morning",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Woman_wearing_pajamas_talking_on_phone_in_kitchen_during_morning.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Woman_wearing_pajamas_talking_on_phone_in_kitchen_during_morning.jpg/960px-Woman_wearing_pajamas_talking_on_phone_in_kitchen_during_morning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E36",
+   "kind": "reference",
+   "sourceKey": "reference:43842052",
+   "title": "Child life in the colonies - New Amsterdam (1907) (14781142901)",
+   "detail": "Photo by Internet Archive Book Images. No restrictions: Not cleared. Use it to brief a shoot, never in the ad.",
+   "url": "https://commons.wikimedia.org/wiki/File:Child_life_in_the_colonies_-_New_Amsterdam_(1907)_(14781142901).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Child_life_in_the_colonies_-_New_Amsterdam_%281907%29_%2814781142901%29.jpg/960px-Child_life_in_the_colonies_-_New_Amsterdam_%281907%29_%2814781142901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "reference_only",
+    "creator": "Internet Archive Book Images",
+    "licence": "No restrictions",
+    "licenceUrl": "https://www.flickr.com/commons/usage/"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E37",
+   "kind": "reference",
+   "sourceKey": "reference:41910175",
+   "title": "The fun of cooking; a story for boys and girls (1915) (14778389171)",
+   "detail": "Photo by Internet Archive Book Images. No restrictions: Not cleared. Use it to brief a shoot, never in the ad.",
+   "url": "https://commons.wikimedia.org/wiki/File:The_fun_of_cooking;_a_story_for_boys_and_girls_(1915)_(14778389171).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_fun_of_cooking%3B_a_story_for_boys_and_girls_%281915%29_%2814778389171%29.jpg/960px-The_fun_of_cooking%3B_a_story_for_boys_and_girls_%281915%29_%2814778389171%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "reference_only",
+    "creator": "Internet Archive Book Images",
+    "licence": "No restrictions",
+    "licenceUrl": "https://www.flickr.com/commons/usage/"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E38",
+   "kind": "reference",
+   "sourceKey": "reference:200054185",
+   "title": "Woman enjoying drink while standing by kitchen window in morning light",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Woman_enjoying_drink_while_standing_by_kitchen_window_in_morning_light.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Woman_enjoying_drink_while_standing_by_kitchen_window_in_morning_light.jpg/960px-Woman_enjoying_drink_while_standing_by_kitchen_window_in_morning_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E39",
+   "kind": "reference",
+   "sourceKey": "reference:192764068",
+   "title": "Child reaching for a glass of orange juice at a dining table",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Child_reaching_for_a_glass_of_orange_juice_at_a_dining_table.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Child_reaching_for_a_glass_of_orange_juice_at_a_dining_table.jpg/960px-Child_reaching_for_a_glass_of_orange_juice_at_a_dining_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E4",
+   "kind": "performance",
+   "sourceKey": "performance:FE-01",
+   "title": "FE-01 performance",
+   "detail": "Live for 84 days.\nFirst settled week: 1 Oct to 7 Oct, spend $2,669, impressions 199,334, 3-second hook rate 33.9%, CTR 1.82%, clicks 3,632, conversion rate 2.09%, purchases 76, cost per purchase $35.11, ROAS 3.69x, frequency 1.7.\nLatest week: 14 Dec to 20 Dec, spend $2,677, impressions 201,625, 3-second hook rate 17.3%, CTR 0.80%, clicks 1,607, conversion rate 1.99%, purchases 32, cost per purchase $83.66, ROAS 1.58x, frequency 5.0.\nChange: hook rate -49%, CTR -56%, conversion rate -5%, cost per purchase +138%, ROAS -57%, frequency +197%.\nWeek by week:\nweek from 28 Sept: CTR 1.83%, conversion rate 2.12%, frequency 1.5\nweek from 5 Oct: CTR 1.79%, conversion rate 2.30%, frequency 1.9\nweek from 12 Oct: CTR 1.82%, conversion rate 2.09%, frequency 2.1\nweek from 19 Oct: CTR 1.79%, conversion rate 2.21%, frequency 2.5\nweek from 26 Oct: CTR 1.66%, conversion rate 2.24%, frequency 2.8\nweek from 2 Nov: CTR 1.53%, conversion rate 2.11%, frequency 3.1\nweek from 9 Nov: CTR 1.33%, conversion rate 2.05%, frequency 3.4\nweek from 16 Nov: CTR 1.14%, conversion rate 2.24%, frequency 3.8\nweek from 23 Nov: CTR 0.98%, conversion rate 2.01%, frequency 4.0\nweek from 30 Nov: CTR 0.90%, conversion rate 2.08%, frequency 4.3\nweek from 7 Dec: CTR 0.85%, conversion rate 1.81%, frequency 4.6\nweek from 14 Dec: CTR 0.80%, conversion rate 1.99%, frequency 5.0",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "FE-01",
+    "ctr": [
+     0.018534313082272668,
+     0.017298811416458476,
+     0.019572014455678726,
+     0.017429528757185453,
+     0.018978418826591476,
+     0.01851180769463067,
+     0.017649253731343285,
+     0.017583872866391997,
+     0.019297062350119906,
+     0.018182535300149877,
+     0.017137096774193547,
+     0.0178185188999897,
+     0.017274538086407033,
+     0.01812799239793867,
+     0.017657769074856573,
+     0.018132131910336424,
+     0.01777561559763491,
+     0.01864157806379407,
+     0.018162594872182154,
+     0.018269474752600864,
+     0.018900956394877613,
+     0.017005759465630644,
+     0.018577878881880536,
+     0.018036501714845665,
+     0.018139240976842733,
+     0.01694803698950209,
+     0.018166564486463813,
+     0.01833262138687171,
+     0.01624784018915396,
+     0.01611459265890779,
+     0.017811507782854487,
+     0.017098518362474547,
+     0.01622336721905027,
+     0.01577687404459058,
+     0.017165761422056988,
+     0.01657493920389095,
+     0.015071682391863742,
+     0.01538368725868726,
+     0.015028197897974879,
+     0.015126548905879252,
+     0.015315343881789643,
+     0.014730522200502652,
+     0.01438307165179412,
+     0.014838350420911264,
+     0.013759109740240104,
+     0.012439176087513262,
+     0.012485439720442632,
+     0.012280642888299836,
+     0.013144773819236696,
+     0.012663198193776381,
+     0.01238151110013277,
+     0.011752946853243263,
+     0.01093405398689156,
+     0.010861031143679666,
+     0.010905125408942203,
+     0.010439723809838448,
+     0.010329314378261652,
+     0.010326037872173887,
+     0.010262186346286215,
+     0.00948759732029694,
+     0.009203164829344192,
+     0.009154315605928508,
+     0.00958522133147438,
+     0.009839587014516855,
+     0.008738470074207643,
+     0.00872072578943667,
+     0.008464414192001129,
+     0.009071151847302276,
+     0.008910569105691057,
+     0.00904511106022441,
+     0.008695349726966018,
+     0.008911368015414258,
+     0.007901746078721515,
+     0.008904933814681108,
+     0.008280254777070064,
+     0.008629332569464337,
+     0.008122093404074146,
+     0.007731291384604003,
+     0.008280391177100435,
+     0.007676063419703013,
+     0.007627324662696001,
+     0.007760977963648062,
+     0.008180437069066262,
+     0.008610583336702107
+    ],
+    "frequency": [
+     1.36,
+     1.47,
+     1.44,
+     1.57,
+     1.62,
+     1.66,
+     1.62,
+     1.67,
+     1.77,
+     1.85,
+     1.85,
+     1.85,
+     1.97,
+     2.03,
+     2.02,
+     2.04,
+     2.05,
+     2.17,
+     2.14,
+     2.26,
+     2.25,
+     2.29,
+     2.36,
+     2.42,
+     2.46,
+     2.5,
+     2.54,
+     2.67,
+     2.58,
+     2.68,
+     2.74,
+     2.82,
+     2.78,
+     2.84,
+     2.85,
+     2.88,
+     3.01,
+     3.03,
+     3.05,
+     3.05,
+     3.12,
+     3.22,
+     3.27,
+     3.41,
+     3.42,
+     3.4,
+     3.51,
+     3.42,
+     3.49,
+     3.58,
+     3.72,
+     3.66,
+     3.82,
+     3.69,
+     3.9,
+     3.89,
+     3.88,
+     3.9,
+     3.96,
+     4.05,
+     3.96,
+     4.03,
+     4.26,
+     4.18,
+     4.29,
+     4.17,
+     4.33,
+     4.44,
+     4.5,
+     4.38,
+     4.55,
+     4.52,
+     4.56,
+     4.54,
+     4.65,
+     4.68,
+     4.83,
+     4.79,
+     4.89,
+     5.03,
+     4.97,
+     5.01,
+     5.11,
+     5.13
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E40",
+   "kind": "reference",
+   "sourceKey": "reference:43663321",
+   "title": "The fun of cooking; a story for boys and girls (1915) (14594815180)",
+   "detail": "Photo by Internet Archive Book Images. No restrictions: Not cleared. Use it to brief a shoot, never in the ad.",
+   "url": "https://commons.wikimedia.org/wiki/File:The_fun_of_cooking;_a_story_for_boys_and_girls_(1915)_(14594815180).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/The_fun_of_cooking%3B_a_story_for_boys_and_girls_%281915%29_%2814594815180%29.jpg/960px-The_fun_of_cooking%3B_a_story_for_boys_and_girls_%281915%29_%2814594815180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "reference_only",
+    "creator": "Internet Archive Book Images",
+    "licence": "No restrictions",
+    "licenceUrl": "https://www.flickr.com/commons/usage/"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E41",
+   "kind": "reference",
+   "sourceKey": "reference:200054198",
+   "title": "Woman in pajamas talks on the phone while standing in a kitchen during the morning light",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Woman_in_pajamas_talks_on_the_phone_while_standing_in_a_kitchen_during_the_morning_light.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Woman_in_pajamas_talks_on_the_phone_while_standing_in_a_kitchen_during_the_morning_light.jpg/960px-Woman_in_pajamas_talks_on_the_phone_while_standing_in_a_kitchen_during_the_morning_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E42",
+   "kind": "reference",
+   "sourceKey": "reference:90142349",
+   "title": "Flying Breakfast, or the Contents of a Night Coach (BM 1985,0119.117)",
+   "detail": "Photo by Print made by: Thomas Rowlandson Print made by: P J N Published by: S W Fores. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Flying_Breakfast,_or_the_Contents_of_a_Night_Coach_(BM_1985,0119.117).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flying_Breakfast%2C_or_the_Contents_of_a_Night_Coach_%28BM_1985%2C0119.117%29.jpg/960px-Flying_Breakfast%2C_or_the_Contents_of_a_Night_Coach_%28BM_1985%2C0119.117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Print made by: Thomas Rowlandson Print made by: P J N Published by: S W Fores",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E43",
+   "kind": "web",
+   "sourceKey": "web:https://www.bestbuy.com/site/reviews/name/6430878#sometimes there are things you need to do in between preparing the perfect cup o",
+   "title": "www.bestbuy.com",
+   "detail": "“sometimes there are things you need to do in between preparing the perfect cup of coffee and tea that take longer than expected” Best Buy customer explaining why the Stagg EKG hold feature matters to them",
+   "url": "https://www.bestbuy.com/site/reviews/name/6430878",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E44",
+   "kind": "web",
+   "sourceKey": "web:https://fellowproducts.com/products/refurbished-stagg-ekg-electric-kettle#thorough inspection and cleaning process",
+   "title": "Rebrew Stagg EKG Electric Kettle",
+   "detail": "“thorough inspection and cleaning process” Fellow's own page on what Rebrew refurbishment involves",
+   "url": "https://fellowproducts.com/products/refurbished-stagg-ekg-electric-kettle",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E45",
+   "kind": "web",
+   "sourceKey": "web:https://zola.com/shop/product/oxo_adjustable_gooseneck_kettle#30-minute keep-warm period",
+   "title": "zola.com",
+   "detail": "“30-minute keep-warm period” Retail listing for the rival OXO gooseneck kettle: its hold is half as long",
+   "url": "https://zola.com/shop/product/oxo_adjustable_gooseneck_kettle",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E46",
+   "kind": "reference",
+   "sourceKey": "reference:186067221",
+   "title": "Chef prepares red onion at kitchen counter for cooking in the morning",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Chef_prepares_red_onion_at_kitchen_counter_for_cooking_in_the_morning.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Chef_prepares_red_onion_at_kitchen_counter_for_cooking_in_the_morning.jpg/960px-Chef_prepares_red_onion_at_kitchen_counter_for_cooking_in_the_morning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E47",
+   "kind": "reference",
+   "sourceKey": "reference:192409135",
+   "title": "Woman sits on kitchen counter holding a cup in a cozy wooden kitchen",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Woman_sits_on_kitchen_counter_holding_a_cup_in_a_cozy_wooden_kitchen.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Woman_sits_on_kitchen_counter_holding_a_cup_in_a_cozy_wooden_kitchen.jpg/960px-Woman_sits_on_kitchen_counter_holding_a_cup_in_a_cozy_wooden_kitchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E48",
+   "kind": "reference",
+   "sourceKey": "reference:188339482",
+   "title": "HK SKD TKO 寶琳 Po Lam 新都城中心商場 Metro City Plaza MCP Three Discovery mall Maxim's 美心快餐 MX Restaurant kitchen counter morning April 2026 N13P 05",
+   "detail": "Photo by DAHAOI Taoh MINGWHUA. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_%E5%AF%B6%E7%90%B3_Po_Lam_%E6%96%B0%E9%83%BD%E5%9F%8E%E4%B8%AD%E5%BF%83%E5%95%86%E5%A0%B4_Metro_City_Plaza_MCP_Three_Discovery_mall_Maxim%27s_%E7%BE%8E%E5%BF%83%E5%BF%AB%E9%A4%90_MX_Restaurant_kitchen_counter_morning_April_2026_N13P_05.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/HK_SKD_TKO_%E5%AF%B6%E7%90%B3_Po_Lam_%E6%96%B0%E9%83%BD%E5%9F%8E%E4%B8%AD%E5%BF%83%E5%95%86%E5%A0%B4_Metro_City_Plaza_MCP_Three_Discovery_mall_Maxim%27s_%E7%BE%8E%E5%BF%83%E5%BF%AB%E9%A4%90_MX_Restaurant_kitchen_counter_morning_April_2026_N13P_05.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "DAHAOI Taoh MINGWHUA",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E49",
+   "kind": "reference",
+   "sourceKey": "reference:186342674",
+   "title": "Preparing a fresh fruit smoothie with vibrant ingredients on a sunny kitchen counter",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Preparing_a_fresh_fruit_smoothie_with_vibrant_ingredients_on_a_sunny_kitchen_counter.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Preparing_a_fresh_fruit_smoothie_with_vibrant_ingredients_on_a_sunny_kitchen_counter.jpg/960px-Preparing_a_fresh_fruit_smoothie_with_vibrant_ingredients_on_a_sunny_kitchen_counter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E5",
+   "kind": "performance",
+   "sourceKey": "performance:FE-02",
+   "title": "FE-02 performance",
+   "detail": "Live for 52 days.\nFirst settled week: 2 Nov to 8 Nov, spend $2,299, impressions 174,788, 3-second hook rate 27.3%, CTR 1.47%, clicks 2,563, conversion rate 1.37%, purchases 35, cost per purchase $65.69, ROAS 4.59x, frequency 1.3.\nLatest week: 14 Dec to 20 Dec, spend $2,356, impressions 183,335, 3-second hook rate 27.6%, CTR 1.52%, clicks 2,779, conversion rate 1.26%, purchases 35, cost per purchase $67.31, ROAS 4.40x, frequency 1.9.\nChange: hook rate +1%, CTR +3%, conversion rate -8%, cost per purchase +2%, ROAS -4%, frequency +49%.\nWeek by week:\nweek from 30 Oct: CTR 1.44%, conversion rate 1.31%, frequency 1.3\nweek from 6 Nov: CTR 1.48%, conversion rate 1.37%, frequency 1.4\nweek from 13 Nov: CTR 1.50%, conversion rate 1.38%, frequency 1.5\nweek from 20 Nov: CTR 1.54%, conversion rate 1.34%, frequency 1.6\nweek from 27 Nov: CTR 1.51%, conversion rate 1.37%, frequency 1.7\nweek from 4 Dec: CTR 1.52%, conversion rate 1.29%, frequency 1.8\nweek from 11 Dec: CTR 1.52%, conversion rate 1.37%, frequency 1.9\nweek from 18 Dec: CTR 1.51%, conversion rate 1.27%, frequency 1.9",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "FE-02",
+    "ctr": [
+     0.014041277121185395,
+     0.014191071294135361,
+     0.01392511891974835,
+     0.01448465743585651,
+     0.014419178565133087,
+     0.014014141157542657,
+     0.01585014409221902,
+     0.01512965490348996,
+     0.014433919711321606,
+     0.014389939134991333,
+     0.015835149919795993,
+     0.014842226731924715,
+     0.014074188324207603,
+     0.014933077688875779,
+     0.014180354152563508,
+     0.01589332892998679,
+     0.014522253102125494,
+     0.015102122280620052,
+     0.01575013347570742,
+     0.015563848184217712,
+     0.014156285390713477,
+     0.01551460929456456,
+     0.015643299314037143,
+     0.014741420976317062,
+     0.01548025855325456,
+     0.014762336846513575,
+     0.015939683960477846,
+     0.015437981245711671,
+     0.01605191256830601,
+     0.015795761249502233,
+     0.014176301642241696,
+     0.014975959643729803,
+     0.015050380511032694,
+     0.014677406862365424,
+     0.015242528908244481,
+     0.014845266643827794,
+     0.015898488523978353,
+     0.0158635806367723,
+     0.014902164053388622,
+     0.014179274690184748,
+     0.015838339705079193,
+     0.015059349620228191,
+     0.016012954300107952,
+     0.014960280656478083,
+     0.015021117220495657,
+     0.014504630009014178,
+     0.015443478260869566,
+     0.014780701754385965,
+     0.01595677848976002,
+     0.016076436444270526,
+     0.014559721011333914,
+     0.014583890821514584
+    ],
+    "frequency": [
+     1.23,
+     1.22,
+     1.23,
+     1.25,
+     1.28,
+     1.28,
+     1.29,
+     1.31,
+     1.32,
+     1.35,
+     1.35,
+     1.39,
+     1.42,
+     1.37,
+     1.39,
+     1.42,
+     1.42,
+     1.45,
+     1.5,
+     1.51,
+     1.47,
+     1.54,
+     1.59,
+     1.54,
+     1.56,
+     1.58,
+     1.57,
+     1.63,
+     1.66,
+     1.65,
+     1.7,
+     1.68,
+     1.68,
+     1.76,
+     1.78,
+     1.79,
+     1.75,
+     1.78,
+     1.77,
+     1.79,
+     1.8,
+     1.88,
+     1.84,
+     1.87,
+     1.88,
+     1.91,
+     1.92,
+     1.92,
+     2,
+     1.94,
+     1.94,
+     1.94
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E50",
+   "kind": "web",
+   "sourceKey": "web:https://the-gadgeteer.com/2025/09/19/the-cosori-gooseneck-kettle-review-can-a-normal-adult-get-excited-over-a-hot-pot/#for one hour",
+   "title": "COSORI Gooseneck Electric Kettle review - Can a normal adult get excited over a hot pot? - The Gadgeteer",
+   "detail": "“for one hour” Reviewer on the rival Cosori kettle: a one-hour hold is not unique to Fellow",
+   "url": "https://the-gadgeteer.com/2025/09/19/the-cosori-gooseneck-kettle-review-can-a-normal-adult-get-excited-over-a-hot-pot/",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E51",
+   "kind": "web",
+   "sourceKey": "web:https://coffeegeek.com/reviews/fullreview/oxo-brew-pour-over-kettle/#for 30 minutes (unless you cancel it)",
+   "title": "OXO Brew Pour Over Kettle - CoffeeGeek",
+   "detail": "“for 30 minutes (unless you cancel it)” CoffeeGeek on the rival OXO kettle: its hold is half as long as the Stagg EKG's",
+   "url": "https://coffeegeek.com/reviews/fullreview/oxo-brew-pour-over-kettle/",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E52",
+   "kind": "reference",
+   "sourceKey": "reference:139271066",
+   "title": "Café coado",
+   "detail": "Photo by Melsj. CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_coado.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Caf%C3%A9_coado.jpg/960px-Caf%C3%A9_coado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "Melsj",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E53",
+   "kind": "reference",
+   "sourceKey": "reference:79664266",
+   "title": "Melitta Ceramic Coffee Dripper",
+   "detail": "Photo by Olga Ernst. CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:Melitta_Ceramic_Coffee_Dripper.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Melitta_Ceramic_Coffee_Dripper.jpg/960px-Melitta_Ceramic_Coffee_Dripper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "Olga Ernst",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E54",
+   "kind": "reference",
+   "sourceKey": "reference:153693217",
+   "title": "Drip filter coffee after pouring water",
+   "detail": "Photo by Suginami. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Drip_filter_coffee_after_pouring_water.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Drip_filter_coffee_after_pouring_water.jpg/960px-Drip_filter_coffee_after_pouring_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Suginami",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E55",
+   "kind": "reference",
+   "sourceKey": "reference:153693184",
+   "title": "Drip filter coffee Before pouring water",
+   "detail": "Photo by Suginami. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Drip_filter_coffee_Before_pouring_water.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Drip_filter_coffee_Before_pouring_water.jpg/960px-Drip_filter_coffee_Before_pouring_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Suginami",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E6",
+   "kind": "performance",
+   "sourceKey": "performance:FE-03",
+   "title": "FE-03 performance",
+   "detail": "Live for 64 days.\nFirst settled week: 21 Oct to 27 Oct, spend $3,740, impressions 287,586, 3-second hook rate 35.6%, CTR 1.65%, clicks 4,740, conversion rate 0.36%, purchases 17, cost per purchase $220.01, ROAS 6.70x, frequency 1.5.\nLatest week: 14 Dec to 20 Dec, spend $3,582, impressions 277,036, 3-second hook rate 27.0%, CTR 1.29%, clicks 3,582, conversion rate 0.45%, purchases 16, cost per purchase $223.85, ROAS 6.64x, frequency 3.3.\nChange: hook rate -24%, CTR -22%, conversion rate +25%, cost per purchase +2%, ROAS -1%, frequency +119%.\nWeek by week:\nweek from 18 Oct: CTR 1.64%, conversion rate 0.37%, frequency 1.4\nweek from 25 Oct: CTR 1.72%, conversion rate 0.41%, frequency 1.6\nweek from 1 Nov: CTR 1.71%, conversion rate 0.41%, frequency 1.9\nweek from 8 Nov: CTR 1.67%, conversion rate 0.43%, frequency 2.1\nweek from 15 Nov: CTR 1.55%, conversion rate 0.41%, frequency 2.3\nweek from 22 Nov: CTR 1.44%, conversion rate 0.42%, frequency 2.6\nweek from 29 Nov: CTR 1.39%, conversion rate 0.46%, frequency 2.8\nweek from 6 Dec: CTR 1.32%, conversion rate 0.41%, frequency 3.1\nweek from 13 Dec: CTR 1.31%, conversion rate 0.45%, frequency 3.3\nweek from 20 Dec: CTR 1.30%, conversion rate 0.41%, frequency 3.4",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "FE-03",
+    "ctr": [
+     0.016327953241460667,
+     0.017243687578654243,
+     0.01611092125176976,
+     0.016890492090960052,
+     0.016241737488196413,
+     0.01596486152389469,
+     0.016149550443088467,
+     0.016544710405556246,
+     0.016421382344135056,
+     0.017275323739012284,
+     0.016768142983403712,
+     0.017356445399982084,
+     0.018086086613136765,
+     0.017983083298999055,
+     0.015985033272550738,
+     0.017931356525799674,
+     0.01778828562582679,
+     0.015948243436395095,
+     0.017816179844012847,
+     0.01645463775906349,
+     0.017787518157029638,
+     0.017303333517607385,
+     0.01726341043627924,
+     0.015665067154137152,
+     0.016454646017699116,
+     0.01707163295989136,
+     0.01632407741315062,
+     0.016572745901639343,
+     0.016990225908075068,
+     0.015170292848618379,
+     0.01625078369905956,
+     0.015826252100021913,
+     0.014775397747224549,
+     0.015124991247111547,
+     0.014397814865396635,
+     0.014827632104352456,
+     0.014678198237524896,
+     0.013873676524278934,
+     0.014350744541316256,
+     0.015069748498116282,
+     0.013412531136232995,
+     0.014309785478962856,
+     0.01429843776328142,
+     0.014359245718683857,
+     0.014347782156208952,
+     0.01375624288092526,
+     0.014366796736431358,
+     0.012838762660826718,
+     0.013486896098922143,
+     0.013708080201170527,
+     0.012996996996996997,
+     0.012566196930257607,
+     0.013673507289441916,
+     0.013879284796996938,
+     0.013248893717374598,
+     0.012201628430258182,
+     0.013891209893048128,
+     0.012563248179686536,
+     0.012159598065154067,
+     0.012636596663218959,
+     0.013225419358133123,
+     0.013332702945487211,
+     0.013646380742498729,
+     0.01300145637495035
+    ],
+    "frequency": [
+     1.33,
+     1.36,
+     1.37,
+     1.38,
+     1.44,
+     1.43,
+     1.49,
+     1.56,
+     1.57,
+     1.6,
+     1.65,
+     1.63,
+     1.69,
+     1.74,
+     1.74,
+     1.84,
+     1.86,
+     1.84,
+     1.95,
+     1.88,
+     2.01,
+     1.97,
+     2.01,
+     2.01,
+     2.12,
+     2.12,
+     2.16,
+     2.26,
+     2.17,
+     2.33,
+     2.24,
+     2.31,
+     2.42,
+     2.36,
+     2.51,
+     2.48,
+     2.52,
+     2.58,
+     2.52,
+     2.53,
+     2.68,
+     2.73,
+     2.75,
+     2.75,
+     2.69,
+     2.72,
+     2.81,
+     2.88,
+     2.94,
+     2.98,
+     3.03,
+     2.93,
+     3.12,
+     3.05,
+     3.18,
+     3.17,
+     3.17,
+     3.18,
+     3.16,
+     3.18,
+     3.34,
+     3.35,
+     3.39,
+     3.35
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E7",
+   "kind": "performance",
+   "sourceKey": "performance:FE-04",
+   "title": "FE-04 performance",
+   "detail": "Live for 42 days.\nFirst settled week: 12 Nov to 18 Nov, spend $2,002, impressions 154,950, 3-second hook rate 25.4%, CTR 1.40%, clicks 2,163, conversion rate 1.85%, purchases 40, cost per purchase $50.04, ROAS 4.03x, frequency 1.3.\nLatest week: 14 Dec to 20 Dec, spend $1,952, impressions 148,370, 3-second hook rate 26.3%, CTR 1.43%, clicks 2,122, conversion rate 1.79%, purchases 38, cost per purchase $51.38, ROAS 3.87x, frequency 1.8.\nChange: hook rate +3%, CTR +2%, conversion rate -3%, cost per purchase +3%, ROAS -4%, frequency +36%.\nWeek by week:\nweek from 9 Nov: CTR 1.37%, conversion rate 1.93%, frequency 1.3\nweek from 16 Nov: CTR 1.42%, conversion rate 1.72%, frequency 1.3\nweek from 23 Nov: CTR 1.39%, conversion rate 1.64%, frequency 1.4\nweek from 30 Nov: CTR 1.39%, conversion rate 1.88%, frequency 1.5\nweek from 7 Dec: CTR 1.45%, conversion rate 1.84%, frequency 1.7\nweek from 14 Dec: CTR 1.43%, conversion rate 1.79%, frequency 1.8",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "FE-04",
+    "ctr": [
+     0.01392972477948619,
+     0.01345565749235474,
+     0.014458198051948052,
+     0.01328039430449069,
+     0.01403021202205388,
+     0.013297733102978902,
+     0.01356270256793817,
+     0.013960383807602027,
+     0.014770442702991014,
+     0.01457433346424052,
+     0.014169509315140383,
+     0.013199217149879386,
+     0.014503430176343294,
+     0.01439268695905864,
+     0.01323596531264263,
+     0.012937958581166153,
+     0.01401018922852984,
+     0.014557462443607274,
+     0.014593180670919187,
+     0.014331347664680997,
+     0.01347549237375981,
+     0.014448029176602609,
+     0.014097065941998216,
+     0.014370569074535352,
+     0.013228096476916971,
+     0.01366284910588708,
+     0.014097744360902255,
+     0.013490882024562709,
+     0.014096715328467154,
+     0.015129588212077359,
+     0.015014107214832728,
+     0.013565280093740141,
+     0.01427404238958043,
+     0.014522821576763486,
+     0.01468061846009683,
+     0.014996591683708248,
+     0.014080592867068087,
+     0.013499813243690305,
+     0.015355279004415898,
+     0.014337244874663257,
+     0.013565664834522278,
+     0.01443628552874769
+    ],
+    "frequency": [
+     1.21,
+     1.22,
+     1.26,
+     1.23,
+     1.29,
+     1.25,
+     1.31,
+     1.28,
+     1.31,
+     1.33,
+     1.35,
+     1.34,
+     1.4,
+     1.39,
+     1.41,
+     1.41,
+     1.4,
+     1.43,
+     1.47,
+     1.46,
+     1.48,
+     1.5,
+     1.5,
+     1.49,
+     1.52,
+     1.53,
+     1.61,
+     1.6,
+     1.59,
+     1.65,
+     1.67,
+     1.62,
+     1.7,
+     1.7,
+     1.65,
+     1.7,
+     1.74,
+     1.79,
+     1.75,
+     1.76,
+     1.76,
+     1.77
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E8",
+   "kind": "performance",
+   "sourceKey": "performance:FE-05",
+   "title": "FE-05 performance",
+   "detail": "Live for 35 days.\nFirst settled week: 19 Nov to 25 Nov, spend $1,122, impressions 88,123, 3-second hook rate 30.1%, CTR 2.17%, clicks 1,916, conversion rate 3.91%, purchases 75, cost per purchase $14.96, ROAS 2.69x, frequency 1.3.\nLatest week: 14 Dec to 20 Dec, spend $1,137, impressions 83,867, 3-second hook rate 30.3%, CTR 2.02%, clicks 1,698, conversion rate 0.41%, purchases 7, cost per purchase $162.48, ROAS 0.25x, frequency 2.0.\nChange: hook rate +1%, CTR -7%, conversion rate -89%, cost per purchase +986%, ROAS -91%, frequency +50%.\nWeek by week:\nweek from 16 Nov: CTR 2.16%, conversion rate 3.97%, frequency 1.3\nweek from 23 Nov: CTR 2.15%, conversion rate 4.07%, frequency 1.5\nweek from 30 Nov: CTR 2.11%, conversion rate 4.15%, frequency 1.6\nweek from 7 Dec: CTR 2.03%, conversion rate 2.08%, frequency 1.8\nweek from 14 Dec: CTR 2.02%, conversion rate 0.41%, frequency 2.0",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "FE-05",
+    "ctr": [
+     0.02127659574468085,
+     0.020751439802541367,
+     0.02093649552601859,
+     0.02127659574468085,
+     0.02226980728051392,
+     0.02217184954310406,
+     0.022456669178598343,
+     0.02186623948738486,
+     0.020982355746304245,
+     0.021060775380383392,
+     0.021521647751155948,
+     0.021658415841584157,
+     0.021432681242807824,
+     0.02206119162640902,
+     0.021688729339615586,
+     0.02191027926322044,
+     0.02101545253863135,
+     0.01971090670170828,
+     0.020968740328071805,
+     0.021795374362994904,
+     0.02020618556701031,
+     0.019919757865840784,
+     0.0213258785942492,
+     0.019596249683250275,
+     0.020512820512820513,
+     0.019441712686284893,
+     0.021241970021413276,
+     0.019817351598173515,
+     0.020014127619496114,
+     0.019663403743774687,
+     0.019212746016869727,
+     0.02139835780044787,
+     0.01932883697976641,
+     0.021628901917287276,
+     0.020295665246805313
+    ],
+    "frequency": [
+     1.22,
+     1.24,
+     1.28,
+     1.29,
+     1.29,
+     1.32,
+     1.33,
+     1.35,
+     1.4,
+     1.41,
+     1.5,
+     1.5,
+     1.52,
+     1.5,
+     1.54,
+     1.59,
+     1.59,
+     1.69,
+     1.66,
+     1.69,
+     1.7,
+     1.76,
+     1.79,
+     1.77,
+     1.78,
+     1.84,
+     1.94,
+     1.93,
+     1.89,
+     1.94,
+     2.03,
+     2.03,
+     2.1,
+     2.09,
+     2.05
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "ref": "E9",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:FE-01",
+   "title": "FE-01 as people see it",
+   "detail": "Headline: “A slower pour, on purpose” Primary text: “Stagg EKG, now as a Rebrew: refurbished, tested, ready to pour.” Angle: Ritual and calm. Product page: https://fellowproducts.com/products/refurbished-stagg-ekg-electric-kettle",
+   "url": null,
+   "imageUrl": "/ads/fellow/FE-01.jpg",
+   "data": null
+  }
+ ],
+ "diagnoses": [
+  {
+   "id": "cmxyvnc5l0001dwpiw4u8pigy",
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "createdAt": "2026-12-22T15:47:14.121Z",
+   "content": {
+    "ad": "FE-01",
+    "verdict": "worn_out",
+    "headline": "People have seen this ad too often; the kettle offer itself still converts.",
+    "nextStep": "Replace it with a new idea for the same kettle. Reduce spend on this ad while the replacement is made.",
+    "ruledOut": "Stock, price or Christmas timing. The kettle is in stock, conversion held, and CTR began falling in late October, well before the 14 Dec delivery cutoff.",
+    "reasoning": [
+     {
+      "text": "CTR fell from 1.82% to 0.80% and the hook rate fell from 33.9% to 17.3%.",
+      "evidence": [
+       "E4"
+      ]
+     },
+     {
+      "text": "Frequency rose from 1.7 to 5.0 over the same period, and CTR slid as it climbed.",
+      "evidence": [
+       "E4"
+      ]
+     },
+     {
+      "text": "Conversion rate barely moved, from 2.09% to 1.99%, so people who click still buy at about the same rate.",
+      "evidence": [
+       "E4"
+      ]
+     },
+     {
+      "text": "The ad is one still kettle on a plain background, so I infer there is little new to notice on a repeat view.",
+      "evidence": [
+       "E9"
+      ]
+     }
+    ],
+    "confidence": "high"
+   },
+   "ad": "FE-01"
+  },
+  {
+   "id": "cmxyvnefz0002dwpiuwt6o1yo",
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "createdAt": "2026-12-22T15:47:17.087Z",
+   "content": {
+    "ad": "FE-02",
+    "verdict": "healthy",
+    "headline": "This ad is steady and should be left alone.",
+    "nextStep": "Keep it running. Look again if CTR falls for two or three weeks in a row as frequency rises.",
+    "ruledOut": "Early wear. Conversion rate dipped 8%, but purchases were 35 in both weeks and neither CTR nor hook rate has fallen.",
+    "reasoning": [
+     {
+      "text": "CTR is 1.52% against 1.47% in its first settled week, and the hook rate is level at 27.6%.",
+      "evidence": [
+       "E5"
+      ]
+     },
+     {
+      "text": "ROAS moved only from 4.59x to 4.40x, on 35 purchases in each of the two weeks.",
+      "evidence": [
+       "E5"
+      ]
+     },
+     {
+      "text": "Frequency is still low at 1.9.",
+      "evidence": [
+       "E5"
+      ]
+     }
+    ],
+    "confidence": "high"
+   },
+   "ad": "FE-02"
+  },
+  {
+   "id": "cmxyvngxf0003dwpiqzfp865e",
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "createdAt": "2026-12-22T15:47:20.307Z",
+   "content": {
+    "ad": "FE-03",
+    "verdict": "wearing_out",
+    "headline": "Attention is slipping, but the ad still earns its money for now.",
+    "nextStep": "Keep it live and plan a new version next, after the FE-01 replacement. Move sooner if ROAS starts to fall.",
+    "ruledOut": "A price or page problem. That would show up as weaker conversion after the click, but conversion rate rose from 0.36% to 0.45%.",
+    "reasoning": [
+     {
+      "text": "CTR fell from 1.65% to 1.29% and the hook rate fell from 35.6% to 27.0% as frequency rose from 1.5 to 3.3.",
+      "evidence": [
+       "E6"
+      ]
+     },
+     {
+      "text": "ROAS is almost unchanged, at 6.64x against 6.70x.",
+      "evidence": [
+       "E6"
+      ]
+     },
+     {
+      "text": "A higher conversion rate is hiding the lost clicks, but it rests on only 16 purchases in the latest week, so it could easily move.",
+      "evidence": [
+       "E6"
+      ]
+     }
+    ],
+    "confidence": "medium"
+   },
+   "ad": "FE-03"
+  },
+  {
+   "id": "cmxyvnj3l0004dwpi3lbs2hd1",
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "createdAt": "2026-12-22T15:47:23.121Z",
+   "content": {
+    "ad": "FE-04",
+    "verdict": "healthy",
+    "headline": "This ad is holding steady and needs no new creative.",
+    "nextStep": "Keep it running and check it again as frequency rises.",
+    "ruledOut": "A slow decline. ROAS slipped from 4.03x to 3.87x, but weekly CTR and conversion move up and down without a clear downward trend.",
+    "reasoning": [
+     {
+      "text": "CTR is 1.43% against 1.40% at the start, and the hook rate is 26.3% against 25.4%.",
+      "evidence": [
+       "E7"
+      ]
+     },
+     {
+      "text": "Cost per purchase is close to where it began, at $51.38 against $50.04.",
+      "evidence": [
+       "E7"
+      ]
+     },
+     {
+      "text": "Frequency is only 1.8, so the audience has not seen it often.",
+      "evidence": [
+       "E7"
+      ]
+     }
+    ],
+    "confidence": "high"
+   },
+   "ad": "FE-04"
+  },
+  {
+   "id": "cmxyvnlwi0005dwpiba49goxh",
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "createdAt": "2026-12-22T15:47:26.754Z",
+   "content": {
+    "ad": "FE-05",
+    "verdict": "other_cause",
+    "headline": "The mug sold out; people still click, but they cannot buy it.",
+    "nextStep": "Pause it now. Do not make a new ad for this mug. Keep the layout in mind for a future limited run that is in stock.",
+    "ruledOut": "A tired creative, because hook rate and CTR held. The 14 Dec delivery cutoff may have hurt too, but conversion had already dropped in the week from 7 Dec.",
+    "reasoning": [
+     {
+      "text": "The Holiday Scene Carter sold out on 10 Dec while the ad stayed live.",
+      "evidence": [
+       "E2"
+      ]
+     },
+     {
+      "text": "The store catalogue also lists the mug as sold out.",
+      "evidence": [
+       "E22"
+      ]
+     },
+     {
+      "text": "Conversion rate fell from 3.91% to 0.41%, while CTR only eased from 2.17% to 2.02%.",
+      "evidence": [
+       "E8"
+      ]
+     },
+     {
+      "text": "The hook rate held at 30.3%, so the picture still gets attention.",
+      "evidence": [
+       "E8"
+      ]
+     },
+     {
+      "text": "The latest week spent $1,137 for 7 purchases.",
+      "evidence": [
+       "E8"
+      ]
+     }
+    ],
+    "confidence": "high"
+   },
+   "ad": "FE-05"
+  }
+ ],
+ "dossiers": [
+  {
+   "id": "cmxyvo0u00006dwpiskmpatki",
+   "number": 1,
+   "status": "awaiting_review",
+   "createdAt": "2026-12-22T15:47:46.104Z"
+  }
+ ],
+ "versions": [
+  {
+   "id": "cmxyvo0u10007dwpi304vs1qa",
+   "dossierId": "cmxyvo0u00006dwpiskmpatki",
+   "runId": "cmxyvkgr30000dwpiq5l6wxw6",
+   "number": 1,
+   "content": {
+    "test": {
+     "metric": "CTR first, then conversion rate and cost per purchase",
+     "decision": "Run both new ads for two weeks from early January. If this one does not beat the new calm ad on CTR, or converts clearly worse, the thesis is wrong. Keep the calm message with new pictures.",
+     "hypothesis": "With the same audience, budget and offer, the interrupted morning will earn a higher CTR than a newly shot ad with the old calm message, without lowering conversion."
+    },
+    "proof": [
+     {
+      "text": "The calm ad has lost its pull: CTR fell from 1.82% to 0.80% as frequency reached 5.0.",
+      "evidence": [
+       "E4"
+      ]
+     },
+     {
+      "text": "The kettle offer still works after the click, with conversion at 1.99% against 2.09% at the start, so the message is what needs to change.",
+      "evidence": [
+       "E4"
+      ]
+     },
+     {
+      "text": "The Rebrew Stagg EKG has a 60-minute hold mode and to-the-degree temperature control, and is in stock at $132.00.",
+      "evidence": [
+       "E15"
+      ]
+     },
+     {
+      "text": "The current ad asks for a slower pour and never mentions the hold, so this is a new argument for the same kettle.",
+      "evidence": [
+       "E9",
+       "E15"
+      ]
+     },
+     {
+      "text": "The hold is useful but not unique: a reviewer describes a rival Cosori kettle holding for one hour, while CoffeeGeek gives 30 minutes for an OXO.",
+      "evidence": [
+       "E50",
+       "E51"
+      ]
+     },
+     {
+      "text": "A Best Buy comment, not confirmed on the page, says things you need to do between steps can take longer than expected. I treat it as a clue, not proof.",
+      "evidence": [
+       "E43"
+      ]
+     }
+    ],
+    "risks": [
+     "Evidence that interruptions stop people buying is thin. It rests on inference and one customer comment that could not be confirmed.",
+     "Rivals also offer a hold, so the feature can be copied. The situation and the picture must make the ad feel like Fellow's.",
+     "The Rebrew kettle is final sale. Some people may click and then hesitate, so watch conversion.",
+     "A child in the scene may make people without children feel the ad is not for them."
+    ],
+    "story": {
+     "hook": "The coffee is ground and the filter is ready. Nobody is there to pour, because a child has lost a shoe.",
+     "turn": "The parent is busy in the hallway. On the counter, the kettle is holding the temperature they set.",
+     "payoff": "Shoe on, parent back, first pour. The coffee did not need a quiet morning, only a kettle that waited."
+    },
+    "title": "The water will wait",
+    "thesis": "People drawn to pour-over already like the idea of a calm coffee. What stops them is doubt that their morning will allow it. Show the kettle holding its heat through an interruption, and it will win clicks that another calm picture cannot.",
+    "audience": {
+     "who": "Parents of young children who like pour-over, or want to start, and make coffee before the house leaves.",
+     "moment": "A weekday in early January. School and work are back, and they check their phone between small jobs.",
+     "tension": "They want one properly made cup, but expect to be called away between heating the water and pouring it."
+    },
+    "variants": [
+     {
+      "visual": "Counter-height photo. Matte black Stagg EKG on its base at right, display lit, beside a dripper with dry grounds and an empty mug. Through the doorway at left, in soft focus, a parent kneels to help a child in a yellow raincoat who is wearing one shoe. The child is well away from the counter. Text sits on the plain wall above.",
+      "channel": "meta_feed",
+      "headline": "The kettle that waits for you",
+      "imageText": "Go find the other shoe. The water will wait.",
+      "primaryText": "Called away mid-coffee? Stagg EKG holds your temperature for up to 60 minutes. Rebrew: refurbished, $132."
+     },
+     {
+      "frames": [
+       {
+        "text": "Water's ready. You're not.",
+        "visual": "Fixed counter-height shot. Kettle on its base, dry grounds in the dripper. A parent's hand reaches for the handle, stops, then leaves the frame.",
+        "seconds": 2
+       },
+       {
+        "text": "One shoe is missing.",
+        "visual": "Same fixed shot. The kettle stays sharp in front. Behind it, parent and child cross the hallway twice, looking for the shoe.",
+        "seconds": 3
+       },
+       {
+        "text": "Stagg EKG holds your temperature for up to 60 minutes.",
+        "visual": "Close view of the kettle base with its display lit. Hallway movement continues as a blur behind.",
+        "seconds": 3
+       },
+       {
+        "text": "Found it. Now pour. Rebrew Stagg EKG, refurbished, $132.",
+        "visual": "Back to the first shot. The child is gone from view. The parent lifts the kettle and starts a thin, steady pour over the grounds.",
+        "seconds": 4
+       }
+      ],
+      "channel": "meta_story"
+     },
+     {
+      "channel": "google_search",
+      "headlines": [
+       "Rebrew Stagg EKG Kettle",
+       "60-Minute Hold Mode",
+       "Refurbished Stagg EKG, $132",
+       "Called Away? It Holds the Heat",
+       "Gooseneck Pour-Over Kettle",
+       "To-the-Degree Control"
+      ],
+      "descriptions": [
+       "Set your temperature, get called away, pour when you're back. Holds up to 60 minutes.",
+       "Rebrew Stagg EKG: refurbished, inspected and cleaned. $132. Final sale, no returns.",
+       "Gooseneck spout, 0.9 L capacity and a built-in brew stopwatch for pour-over."
+      ]
+     }
+    ],
+    "territory": {
+     "name": "The unattended counter",
+     "avoid": "Plain studio backgrounds like FE-01. Chaos, spills or a parent who looks foolish. Children near the kettle or hot water. Heavy steam. Any suggestion that the kettle is new.",
+     "direction": "Real family kitchen, weekday, soft window light from one side. Camera at counter height. Matte black kettle on its base, sharp, in the right third, beside a dripper with dry grounds. Through a doorway behind, slightly soft, a parent kneels to help a child with a shoe. Warm wood, off-white walls, one yellow child's raincoat. Still foreground, movement behind.",
+     "references": [
+      {
+       "take": "Take the kettle waiting beside an unused dripper on a real counter. Leave the books, scales, hard light and wood handle.",
+       "evidence": "E34"
+      },
+      {
+       "take": "Take the view through a doorway and the soft window light. Leave the posed smile, phone and pyjamas.",
+       "evidence": "E41"
+      },
+      {
+       "take": "Take the thin stream and side light for the final pour. Leave the grey studio mood and the other brand's kettle.",
+       "evidence": "E31"
+      }
+     ]
+    },
+    "productUrl": "https://fellowproducts.com/products/refurbished-stagg-ekg-electric-kettle",
+    "replacesAd": "FE-01"
+   },
+   "createdAt": "2026-12-22T15:47:46.104Z"
+  }
+ ],
+ "decisions": []
+}

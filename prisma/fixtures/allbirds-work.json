@@ -1,0 +1,4730 @@
+{
+ "runs": [
+  {
+   "id": "cmxyv6at10000yipic9m6bb0a",
+   "instruction": "Go through the ad account. Tell me which ads are genuinely worn out and which are struggling for another reason, then make the case for the one new creative we should make first.",
+   "status": "finished",
+   "model": "claude-opus-5-6",
+   "startedAt": "2026-12-22T15:33:59.221Z",
+   "endedAt": "2026-12-22T15:38:10.234Z",
+   "error": null,
+   "revisesDossierId": null
+  },
+  {
+   "id": "cmxyvgqdq0002yypiw3no8qvm",
+   "instruction": "Many of our customers take their shoes off at the door, so shoes on the sofa will annoy them. Keep the idea that behaviour proves comfort, but move it out of the living room to a moment where keeping your shoes on is normal.",
+   "status": "finished",
+   "model": "claude-opus-5-6",
+   "startedAt": "2026-12-22T15:42:05.966Z",
+   "endedAt": "2026-12-22T15:45:18.472Z",
+   "error": null,
+   "revisesDossierId": "cmxyvbgwl0007yipiu4ocf4fd"
+  }
+ ],
+ "events": [
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 1,
+   "at": "2026-12-22T15:34:01.071Z",
+   "data": {
+    "text": "I'll start with the account overview and what has already been approved or turned down.",
+    "type": "note"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 2,
+   "at": "2026-12-22T15:34:01.322Z",
+   "data": {
+    "name": "read_past_decisions",
+    "refs": [],
+    "type": "tool",
+    "label": "Reading what the team decided before",
+    "failed": false,
+    "outcome": "0 earlier decisions"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 3,
+   "at": "2026-12-22T15:34:01.325Z",
+   "data": {
+    "name": "list_ads",
+    "refs": [
+     "E1",
+     "E2",
+     "E3",
+     "E4"
+    ],
+    "type": "tool",
+    "label": "Reading the ad account",
+    "failed": false,
+    "outcome": "6 ads, 3 account notes"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 4,
+   "at": "2026-12-22T15:34:02.493Z",
+   "data": {
+    "text": "No past decisions to work around. The stock-out already suggests AB-02 is not a creative problem. Next I'll check every ad's trend and look at every image.",
+    "type": "note"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 5,
+   "at": "2026-12-22T15:34:02.888Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E5"
+    ],
+    "type": "tool",
+    "label": "Comparing AB-01 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate -49%, CTR -54%, conversion rate -14%, cost per purchase +156%, ROAS -60%, frequency +174%."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 6,
+   "at": "2026-12-22T15:34:03.222Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E6"
+    ],
+    "type": "tool",
+    "label": "Comparing AB-02 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate -5%, CTR +1%, conversion rate -76%, cost per purchase +309%, ROAS -76%, frequency +54%."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 7,
+   "at": "2026-12-22T15:34:03.607Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E7"
+    ],
+    "type": "tool",
+    "label": "Comparing AB-03 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate -6%, CTR -2%, conversion rate +4%, cost per purchase -4%, ROAS +1%, frequency +46%."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 8,
+   "at": "2026-12-22T15:34:03.940Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E8"
+    ],
+    "type": "tool",
+    "label": "Comparing AB-04 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate -22%, CTR -24%, conversion rate +6%, cost per purchase +23%, ROAS -20%, frequency +98%."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 9,
+   "at": "2026-12-22T15:34:04.327Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E9"
+    ],
+    "type": "tool",
+    "label": "Comparing AB-05 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate -25%, CTR -48%, conversion rate -56%, cost per purchase +336%, ROAS -77%, frequency +20%."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 10,
+   "at": "2026-12-22T15:34:04.670Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E10"
+    ],
+    "type": "tool",
+    "label": "Comparing AB-06 then and now",
+    "failed": false,
+    "outcome": "Live for 9 days. A before-and-after comparison needs 17. So far: 12 Dec to 20 Dec, spend $1,544, impressions 116,996, 3-second hook rate 33.0%, CTR 2.02%, clicks 2,364, conversion rate 2.58%, purchases 61, cost per purchase $25.31, ROAS 3.80x, frequency 1.2."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 11,
+   "at": "2026-12-22T15:34:05.014Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E11"
+    ],
+    "type": "tool",
+    "label": "Looking at AB-01",
+    "failed": false,
+    "outcome": "“The original, rethought”"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 12,
+   "at": "2026-12-22T15:34:05.398Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E12"
+    ],
+    "type": "tool",
+    "label": "Looking at AB-02",
+    "failed": false,
+    "outcome": "“Rain? Walk anyway”"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 13,
+   "at": "2026-12-22T15:34:05.737Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E13"
+    ],
+    "type": "tool",
+    "label": "Looking at AB-03",
+    "failed": false,
+    "outcome": "“Pack one pair”"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 14,
+   "at": "2026-12-22T15:34:06.107Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E14"
+    ],
+    "type": "tool",
+    "label": "Looking at AB-04",
+    "failed": false,
+    "outcome": "“Court style, commute pace”"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 15,
+   "at": "2026-12-22T15:34:06.450Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E15"
+    ],
+    "type": "tool",
+    "label": "Looking at AB-05",
+    "failed": false,
+    "outcome": "“No laces. No plans”"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 16,
+   "at": "2026-12-22T15:34:06.646Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E16"
+    ],
+    "type": "tool",
+    "label": "Looking at AB-06",
+    "failed": false,
+    "outcome": "“For days that change their mind”"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 17,
+   "at": "2026-12-22T15:34:10.806Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E18",
+     "E20",
+     "E22"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “mizzle”",
+    "failed": false,
+    "outcome": "3 products"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 18,
+   "at": "2026-12-22T15:34:10.807Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E17",
+     "E19",
+     "E21",
+     "E18",
+     "E23",
+     "E24"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “wool runner”",
+    "failed": false,
+    "outcome": "6 products"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 19,
+   "at": "2026-12-22T15:34:11.111Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E25",
+     "E26",
+     "E27",
+     "E28",
+     "E29",
+     "E30"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “canvas slip”",
+    "failed": false,
+    "outcome": "6 products"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 20,
+   "at": "2026-12-22T15:34:11.441Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E31",
+     "E32"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “cruiser rugged”",
+    "failed": false,
+    "outcome": "2 products"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 21,
+   "at": "2026-12-22T15:34:12.060Z",
+   "data": {
+    "type": "web_search",
+    "query": "Allbirds Wool Runner NZ review wearing without socks smell warm feet"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 22,
+   "at": "2026-12-22T15:34:12.722Z",
+   "data": {
+    "type": "web_search",
+    "query": "Allbirds wool runners reddit slippers around the house comfortable durability holes complaint"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 23,
+   "at": "2026-12-22T15:34:13.218Z",
+   "data": {
+    "type": "web_search",
+    "query": "merino wool sneakers sockless odor claim brand product page"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 24,
+   "at": "2026-12-22T15:34:26.630Z",
+   "data": {
+    "type": "web_search",
+    "query": "Allbirds wool runners review \"slippers\" \"forget\" wearing them at home and outside, first thing I put on"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 25,
+   "at": "2026-12-22T15:34:27.349Z",
+   "data": {
+    "type": "web_search",
+    "query": "Allbirds Wool Runner NZ review comfort all day slipper refined shape 2025 2026"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 26,
+   "at": "2026-12-22T15:34:28.071Z",
+   "data": {
+    "type": "web_search",
+    "query": "wool sneakers brand \"feels like slippers\" indoor outdoor shoe wool Glerups Giesswein product page"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 27,
+   "at": "2026-12-22T15:34:28.410Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E33",
+     "E34",
+     "E35",
+     "E36",
+     "E37",
+     "E38"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “runner NZ”",
+    "failed": false,
+    "outcome": "6 products"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 28,
+   "at": "2026-12-22T15:34:28.764Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E39",
+     "E18",
+     "E22"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “slipper”",
+    "failed": false,
+    "outcome": "3 products"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 29,
+   "at": "2026-12-22T15:34:34.211Z",
+   "data": {
+    "name": "search_references",
+    "refs": [],
+    "type": "tool",
+    "label": "Looking for pictures of “shoes hallway front door”",
+    "failed": false,
+    "outcome": "0 photographs"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 30,
+   "at": "2026-12-22T15:35:07.386Z",
+   "data": {
+    "name": "search_references",
+    "refs": [],
+    "type": "tool",
+    "label": "Looking for pictures of “feet on sofa window light”",
+    "failed": true,
+    "outcome": "Wikimedia Commons is too busy right now. Do something else first, then search again."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 31,
+   "at": "2026-12-22T15:35:13.940Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E40"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on www.neverendingvoyage.com",
+    "failed": false,
+    "outcome": "Found on the page: “more like a pair of slippers”"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 32,
+   "at": "2026-12-22T15:35:15.674Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E41"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on runrepeat.com",
+    "failed": false,
+    "outcome": "Saved, but the page could not be opened"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 33,
+   "at": "2026-12-22T15:35:18.691Z",
+   "data": {
+    "type": "web_search",
+    "query": "Allbirds Wool Runner NZ Zappos customer review slippers \"NZ\" comfortable house work"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 34,
+   "at": "2026-12-22T15:35:19.067Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E42"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on uk.giesswein.com",
+    "failed": false,
+    "outcome": "Found on the page: “Temperature regulating, no moisture, no odor”"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 35,
+   "at": "2026-12-22T15:35:26.276Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E43"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on settingmind.com",
+    "failed": false,
+    "outcome": "Saved, but the page could not be opened"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 36,
+   "at": "2026-12-22T15:35:28.703Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E44"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on settingmind.com",
+    "failed": false,
+    "outcome": "Saved, but the page could not be opened"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 37,
+   "at": "2026-12-22T15:36:27.159Z",
+   "data": {
+    "name": "search_references",
+    "refs": [],
+    "type": "tool",
+    "label": "Looking for pictures of “kitchen evening lamp”",
+    "failed": true,
+    "outcome": "Wikimedia Commons is too busy right now. Do something else first, then search again."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 38,
+   "at": "2026-12-22T15:36:30.971Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E45",
+     "E46",
+     "E47",
+     "E48"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “reading on sofa”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 39,
+   "at": "2026-12-22T15:36:39.856Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up AB-01",
+    "failed": false,
+    "outcome": "Worn out: Worn out: the same people have seen it too often and stopped clicking."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 40,
+   "at": "2026-12-22T15:36:43.542Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up AB-02",
+    "failed": false,
+    "outcome": "Not the creative: Not tired: people still click, but the shoe it sells is sold out."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 41,
+   "at": "2026-12-22T15:36:46.551Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up AB-03",
+    "failed": false,
+    "outcome": "Healthy: Healthy: clicks, sales and return have held steady since launch."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 42,
+   "at": "2026-12-22T15:36:50.004Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up AB-04",
+    "failed": false,
+    "outcome": "Wearing out: Wearing out: clicks are sliding as the same people see it more often."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 43,
+   "at": "2026-12-22T15:36:53.692Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up AB-05",
+    "failed": false,
+    "outcome": "Not the creative: Wrong season: a warm-weather canvas shoe is being advertised in December."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 44,
+   "at": "2026-12-22T15:36:56.460Z",
+   "data": {
+    "name": "save_diagnosis",
+    "refs": [],
+    "type": "tool",
+    "label": "Writing up AB-06",
+    "failed": false,
+    "outcome": "Too early to say: Too early to judge: a strong start, but only nine days of data."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 45,
+   "at": "2026-12-22T15:36:58.472Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [],
+    "type": "tool",
+    "label": "Checking a quote on www.zappos.com",
+    "failed": true,
+    "outcome": "Not saved. The page opened, but that passage is not on it. Copy the words exactly, or use another source."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 46,
+   "at": "2026-12-22T15:36:59.336Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E49"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on www.zappos.com",
+    "failed": false,
+    "outcome": "Found on the page: “daily driver for everything now”"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 47,
+   "at": "2026-12-22T15:37:00.639Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E50"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on runrepeat.com",
+    "failed": false,
+    "outcome": "Saved, but the page could not be opened"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 48,
+   "at": "2026-12-22T15:37:33.288Z",
+   "data": {
+    "name": "search_references",
+    "refs": [],
+    "type": "tool",
+    "label": "Looking for pictures of “feet up shoes”",
+    "failed": true,
+    "outcome": "Wikimedia Commons is too busy right now. Do something else first, then search again."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 49,
+   "at": "2026-12-22T15:38:00.407Z",
+   "data": {
+    "name": "save_dossier",
+    "refs": [],
+    "type": "tool",
+    "label": "Building the case for “Still on”",
+    "failed": false,
+    "outcome": "People discount any brand that says its shoes are comfortable. They believe behaviour. Most of us shed our shoes soon after getting home, so a woman who has not bothered hours later proves comfort to someone who has never worn the Wool Runner."
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "seq": 50,
+   "at": "2026-12-22T15:38:09.814Z",
+   "data": {
+    "text": "Only AB-01 is worn out, and AB-04 is on its way. AB-02 and AB-05 are struggling for reasons a new creative won't fix. All six readings and one creative proposal are saved for your review. The ad results are simulated demo data; the products are real.\n\n| Ad | Verdict | Why | What to do |\n|---|---|---|---|\n| **AB-01** The original, rethought | **Worn out** | CTR fell from 1.92% to 0.88% as frequency rose from 1.7 to 4.6. Conversion only slipped from 3.32% to 2.86%. | Replace first |\n| **AB-04** Court style, commute pace | **Wearing out** | CTR fell from 1.58% to 1.20% as frequency doubled. Conversion is steady. | Replace second |\n| **AB-02** Rain? Walk anyway | **Sold out, not tired** | CTR is steady at 1.74%, but conversion fell from 3.45% to 0.81% after the stock-out. | Pause today; restart with the in-stock black Mizzle after checking sizes |\n| **AB-05** No laces. No plans | **Wrong season** | It is a warm-weather canvas shoe running in December. Frequency is only 1.6. | Pause until warm weather |\n| **AB-03** Pack one pair | **Healthy** | Clicks, conversion and return have held steady. | Leave running |\n| **AB-06** For days that change their mind | **Too early** | It has nine days of data and needs 17. | Leave alone |\n\n## Make first: \"Still on\", replacing AB-01\n**The line:** \"Home since six. Shoes still on.\"\n\n**The picture:** A woman is on her sofa at night, with her coat hung up and her bag on the floor. She is still wearing her Wool Runner NZs.\n\n**The argument:** People discount brands that say their shoes are comfortable, but they believe behaviour. AB-01 promises \"Same wool comfort you know\", which gives someone who has never owned a pair little reason to care. All six current ads also show a cut-out shoe on a plain background, so a real room would stand out.\n\n**The test:** Run the new line against the old one on the same new picture. That shows whether the argument works, not just the change of image. The proposal includes a Meta feed version and a Story version.\n\nI'm confident AB-01 should be replaced first, because its clicks collapsed while its buyers kept buying. I'm least sure of the \"shoes still on\" idea: I verified only two short review quotes, and neither says the owner forgot to take the shoes off. Shoes-off households may also dislike it, so test it before putting the full budget behind it.\n\nSources:\n- [Never Ending Voyage: review of the original Wool Runner](https://www.neverendingvoyage.com/allbirds-review/)\n- [Zappos: Wool Runner NZ customer reviews](https://www.zappos.com/product/review/10005852/page/1/orderBy/best)\n- [Giesswein: wool sneaker collection, for the rival \"no odor\" claim](https://uk.giesswein.com/collections/wool-sneaker-men)",
+    "type": "note"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 1,
+   "at": "2026-12-22T15:42:12.069Z",
+   "data": {
+    "text": "I'll check the past decisions, the original ad and the product again, and look for a behaviour that happens outside the home.",
+    "type": "note"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 2,
+   "at": "2026-12-22T15:42:12.267Z",
+   "data": {
+    "name": "read_past_decisions",
+    "refs": [
+     "E51"
+    ],
+    "type": "tool",
+    "label": "Reading what the team decided before",
+    "failed": false,
+    "outcome": "1 earlier decisions"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 3,
+   "at": "2026-12-22T15:42:12.462Z",
+   "data": {
+    "name": "list_ads",
+    "refs": [
+     "E1",
+     "E2",
+     "E3",
+     "E4"
+    ],
+    "type": "tool",
+    "label": "Reading the ad account",
+    "failed": false,
+    "outcome": "6 ads, 3 account notes"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 4,
+   "at": "2026-12-22T15:42:12.849Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E11"
+    ],
+    "type": "tool",
+    "label": "Looking at AB-01",
+    "failed": false,
+    "outcome": "“The original, rethought”"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 5,
+   "at": "2026-12-22T15:42:13.187Z",
+   "data": {
+    "name": "read_ad_performance",
+    "refs": [
+     "E5"
+    ],
+    "type": "tool",
+    "label": "Comparing AB-01 then and now",
+    "failed": false,
+    "outcome": "Change: hook rate -49%, CTR -54%, conversion rate -14%, cost per purchase +156%, ROAS -60%, frequency +174%."
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 6,
+   "at": "2026-12-22T15:42:13.510Z",
+   "data": {
+    "name": "find_products",
+    "refs": [
+     "E17",
+     "E19",
+     "E21",
+     "E18",
+     "E23",
+     "E24"
+    ],
+    "type": "tool",
+    "label": "Searching the store for “Wool Runner”",
+    "failed": false,
+    "outcome": "6 products"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 7,
+   "at": "2026-12-22T15:42:14.181Z",
+   "data": {
+    "type": "web_search",
+    "query": "Allbirds Wool Runner review walked all day on feet travel \"miles\" comfortable women"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 8,
+   "at": "2026-12-22T15:42:14.872Z",
+   "data": {
+    "type": "web_search",
+    "query": "women take shoes off under desk at work feet hurt commute change shoes survey"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 9,
+   "at": "2026-12-22T15:42:58.203Z",
+   "data": {
+    "name": "search_references",
+    "refs": [],
+    "type": "tool",
+    "label": "Looking for pictures of “woman walking sneakers”",
+    "failed": true,
+    "outcome": "Wikimedia Commons is too busy right now. Do something else first, then search again."
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 10,
+   "at": "2026-12-22T15:43:01.999Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E52",
+     "E53",
+     "E54",
+     "E55"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “feet train seat”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 11,
+   "at": "2026-12-22T15:43:09.882Z",
+   "data": {
+    "type": "web_search",
+    "query": "Allbirds Wool Runner review museum standing all day feet didn't hurt"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 12,
+   "at": "2026-12-22T15:43:10.472Z",
+   "data": {
+    "type": "web_search",
+    "query": "museum fatigue feet hurt benches visitors need to sit down gallery seating blog"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 13,
+   "at": "2026-12-22T15:43:11.238Z",
+   "data": {
+    "type": "web_search",
+    "query": "best shoes for museum days standing hard floors comfortable wool sneakers brand all-day comfort"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 14,
+   "at": "2026-12-22T15:43:11.996Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E13"
+    ],
+    "type": "tool",
+    "label": "Looking at AB-03",
+    "failed": false,
+    "outcome": "“Pack one pair”"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 15,
+   "at": "2026-12-22T15:43:12.256Z",
+   "data": {
+    "name": "look_at_ad",
+    "refs": [
+     "E16"
+    ],
+    "type": "tool",
+    "label": "Looking at AB-06",
+    "failed": false,
+    "outcome": "“For days that change their mind”"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 16,
+   "at": "2026-12-22T15:43:20.146Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E56",
+     "E57",
+     "E58",
+     "E59"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “museum bench visitors”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 17,
+   "at": "2026-12-22T15:43:22.903Z",
+   "data": {
+    "text": "The museum idea holds up so far. The British Museum photo shows the exact behaviour: tired visitors have taken over the bench. Now I need checked quotes and a picture closer to the finished frame.",
+    "type": "note"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 18,
+   "at": "2026-12-22T15:43:24.855Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E60"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on en.wikipedia.org",
+    "failed": false,
+    "outcome": "Found on the page: “providing adequate seating in the galleries”"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 19,
+   "at": "2026-12-22T15:43:26.157Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E61"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on www.aam-us.org",
+    "failed": false,
+    "outcome": "Found on the page: “scarce throughout exhibition galleries”"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 20,
+   "at": "2026-12-22T15:43:26.205Z",
+   "data": {
+    "type": "web_search",
+    "query": "Allbirds Wool Runner Zappos review \"standing\" \"three hours\" OR \"hours\" no foot pain exact customer quote"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 21,
+   "at": "2026-12-22T15:43:26.957Z",
+   "data": {
+    "type": "web_search",
+    "query": "\"museum\" \"my feet\" hurt always looking for a bench to sit gallery visitor what to wear shoes"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 22,
+   "at": "2026-12-22T15:43:43.074Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E62",
+     "E64",
+     "E66",
+     "E68"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “woman looking painting museum”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 23,
+   "at": "2026-12-22T15:43:44.318Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E63",
+     "E65",
+     "E67",
+     "E69"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “gallery bench painting”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 24,
+   "at": "2026-12-22T15:43:47.945Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [],
+    "type": "tool",
+    "label": "Checking a quote on www.zappos.com",
+    "failed": true,
+    "outcome": "Not saved. The page opened, but that passage is not on it. Copy the words exactly, or use another source."
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 25,
+   "at": "2026-12-22T15:43:49.066Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E70"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on www.zappos.com",
+    "failed": false,
+    "outcome": "Found on the page: “I come home from being on my feet all day and I'm not tired or in pain!”"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 26,
+   "at": "2026-12-22T15:43:49.789Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [],
+    "type": "tool",
+    "label": "Checking a quote on www.zappos.com",
+    "failed": true,
+    "outcome": "Not saved. The page opened, but that passage is not on it. Copy the words exactly, or use another source."
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 27,
+   "at": "2026-12-22T15:43:51.597Z",
+   "data": {
+    "name": "save_web_source",
+    "refs": [
+     "E71"
+    ],
+    "type": "tool",
+    "label": "Checking a quote on us.giesswein.com",
+    "failed": false,
+    "outcome": "Found on the page: “4 comfortable shoes for long periods of standing”"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 28,
+   "at": "2026-12-22T15:44:37.466Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E72",
+     "E75",
+     "E78",
+     "E81"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “museum visitor standing”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 29,
+   "at": "2026-12-22T15:44:38.618Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E73",
+     "E76",
+     "E79",
+     "E82"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “art gallery visitors”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 30,
+   "at": "2026-12-22T15:44:39.668Z",
+   "data": {
+    "name": "search_references",
+    "refs": [
+     "E74",
+     "E77",
+     "E80",
+     "E83"
+    ],
+    "type": "tool",
+    "label": "Looking for pictures of “museum gallery bench”",
+    "failed": false,
+    "outcome": "4 photographs"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 31,
+   "at": "2026-12-22T15:45:14.018Z",
+   "data": {
+    "name": "save_dossier",
+    "refs": [],
+    "type": "tool",
+    "label": "Rewriting “The empty bench”",
+    "failed": false,
+    "outcome": "People discount shoe brands that promise comfort, but they trust behaviour. Late in a museum visit, tired feet look for a seat. A woman who stays standing beside a free bench proves comfort to someone who has never worn the Wool Runner."
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "seq": 32,
+   "at": "2026-12-22T15:45:18.069Z",
+   "data": {
+    "text": "I've reworked the dossier and submitted it for review as version 2, now called \"The empty bench\". Shoes left on only prove comfort where people would normally take them off, so I changed the behaviour as well as the room. She is now on the third floor of a museum, still standing beside a free bench. I kept the shoe, the time-stamped story, the unposed style and the test against AB-01's current line.\n\nI'm least sure viewers will credit the shoes rather than the art for her standing, so the bench has to be obvious in the picture. Customer proof is also thin: the best quote about a full day on her feet comes from a teacher reviewing a sister model, the Wool Runner Go. I'd ask Wool Runner NZ owners about long days standing before launch.\n\nSources:\n- [Wikipedia: Museum fatigue](https://en.wikipedia.org/wiki/Museum_fatigue)\n- [American Alliance of Museums: In Defense of Museum Benches](https://www.aam-us.org/2018/10/19/where-the-seats-have-no-name-in-defense-of-museum-benches/)\n- [Zappos: Wool Runner Go reviews](https://www.zappos.com/product/review/9973584/page/2)\n- [Giesswein: Shoes for long periods of standing](https://us.giesswein.com/blogs/news/shoes-for-long-standing)",
+    "type": "note"
+   }
+  }
+ ],
+ "evidence": [
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E1",
+   "kind": "account",
+   "sourceKey": "account",
+   "title": "All ads, latest week",
+   "detail": "Latest 7 days to 20 Dec:\nAB-01 | meta_feed | live since 5 Oct | \"The original, rethought\" | angle: Icon, improved | CTR 0.88%, conversion rate 2.86%, ROAS 2.37x, spend $2,848, frequency 4.6\nAB-02 | meta_feed | live since 26 Oct | \"Rain? Walk anyway\" | angle: Bad weather, no fuss | CTR 1.74%, conversion rate 0.81%, ROAS 0.69x, spend $2,158, frequency 2.2\nAB-03 | meta_feed | live since 2 Nov | \"Pack one pair\" | angle: Travel light | CTR 1.63%, conversion rate 3.01%, ROAS 3.59x, spend $1,859, frequency 1.9\nAB-04 | meta_story | live since 5 Nov | \"Court style, commute pace\" | angle: Smart enough for work | CTR 1.20%, conversion rate 2.74%, ROAS 2.07x, spend $1,712, frequency 3.1\nAB-05 | meta_feed | live since 21 Sept | \"No laces. No plans\" | angle: Lazy summer | CTR 0.94%, conversion rate 1.14%, ROAS 0.64x, spend $604.04, frequency 1.6\nAB-06 | meta_story | live since 12 Dec | \"For days that change their mind\" | angle: Spontaneous days | CTR 2.04%, conversion rate 2.52%, ROAS 3.78x, spend $1,180, frequency 1.3",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E10",
+   "kind": "performance",
+   "sourceKey": "performance:AB-06",
+   "title": "AB-06 performance",
+   "detail": "Live for 9 days. A before-and-after comparison needs 17. So far: 12 Dec to 20 Dec, spend $1,544, impressions 116,996, 3-second hook rate 33.0%, CTR 2.02%, clicks 2,364, conversion rate 2.58%, purchases 61, cost per purchase $25.31, ROAS 3.80x, frequency 1.2.\nWeek by week:\nweek from 12 Dec: CTR 2.02%, conversion rate 2.62%, frequency 1.2\nweek from 19 Dec: CTR 2.01%, conversion rate 2.45%, frequency 1.4",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-06",
+    "ctr": [
+     0.019515265974189486,
+     0.01933404940923738,
+     0.021597021100537857,
+     0.021504576233350697,
+     0.019068122405043825,
+     0.02084363157027517,
+     0.019988624360120257,
+     0.020269737360990615,
+     0.01994467899257534
+    ],
+    "frequency": [
+     1.09,
+     1.11,
+     1.17,
+     1.24,
+     1.26,
+     1.25,
+     1.31,
+     1.37,
+     1.44
+    ]
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E11",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-01",
+   "title": "AB-01 as people see it",
+   "detail": "Headline: “The original, rethought” Primary text: “Same wool comfort you know, with a more refined shape. Meet the Wool Runner NZ.” Angle: Icon, improved. Product page: https://www.allbirds.com/products/womens-wool-runner-nz-shadow-blue-natural-white-sole",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-01.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E12",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-02",
+   "title": "AB-02 as people see it",
+   "detail": "Headline: “Rain? Walk anyway” Primary text: “Merino wool with a water repellent shield, and grip for slippery streets.” Angle: Bad weather, no fuss. Product page: https://www.allbirds.com/products/womens-wool-runner-mizzles-light-grey-natural-white",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-02.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E13",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-03",
+   "title": "AB-03 as people see it",
+   "detail": "Headline: “Pack one pair” Primary text: “Tree Runner NZ was designed for all-day wear. Leave the second pair at home.” Angle: Travel light. Product page: https://www.allbirds.com/products/womens-tree-runner-nz-blizzard-soft-eucalyptus-blizzard-sole",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-03.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E14",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-04",
+   "title": "AB-04 as people see it",
+   "detail": "Headline: “Court style, commute pace” Primary text: “The Cruiser: a classic court shape, light enough for the whole day.” Angle: Smart enough for work. Product page: https://www.allbirds.com/products/mens-cruiser-rugged-beige",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-04.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E15",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-05",
+   "title": "AB-05 as people see it",
+   "detail": "Headline: “No laces. No plans” Primary text: “Slip on, head out. Light hemp canvas made for warm days on repeat.” Angle: Lazy summer. Product page: https://www.allbirds.com/products/mens-cruiser-canvas-slip-on-sea-spray-natural-white-sole",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-05.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E16",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-06",
+   "title": "AB-06 as people see it",
+   "detail": "Headline: “For days that change their mind” Primary text: “Dasher NZ. Fast when you want. Comfortable always.” Angle: Spontaneous days. Product page: https://www.allbirds.com/products/mens-dasher-nz-light-burnt-olive",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-06.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E17",
+   "kind": "product",
+   "sourceKey": "product:mens-wool-runner-nz-shadow-blue-natural-white-sole",
+   "title": "Men's Wool Runner NZ - Shadow Blue (Natural White Sole)",
+   "detail": "$120.00. In stock. Rethinking a classic isn’t easy, but breaking new ground rarely is. The Wool Runner NZ manages both, combining the original Wool Runner’s DNA with next-level comfort and more refined styling, while nodding to our New Zealand roots.",
+   "url": "https://www.allbirds.com/products/mens-wool-runner-nz-shadow-blue-natural-white-sole",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12789M080-SHADOWBLUE_SIDE_TRANSPARENT.png?v=1793834185",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E18",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-runner-mizzles-natural-black-1",
+   "title": "Women's Wool Runner Mizzles - Natural Black (Natural Black Sole)",
+   "detail": "$111.50 (was $125.00). In stock. The Wool Runner Mizzle is our rain-ready sneaker that keeps your feet warm, cozy, and dry in unpredictable weather. Cozy ZQ Merino Wool is combined with our bio-based water repellent shield so you can walk comfortably in the rain. These shoes are great everyday shoes, with all condition traction to grip slippery surfaces.",
+   "url": "https://www.allbirds.com/products/womens-wool-runner-mizzles-natural-black-1",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/AB006YM_SHOE_ANGLE_GLOBAL_MENS_WOOL_RUNNER_MIZZLE2_NATURAL_BLACK_RUGGED_KHAKI.png?v=1776206836",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E19",
+   "kind": "product",
+   "sourceKey": "product:womens-superlight-wool-runners-natural-black",
+   "title": "Women's SuperLight Wool Runners - Natural Black (Blizzard Sole)",
+   "detail": "$96.00 (was $120.00). In stock. Lighter by nature. Meet the SuperLight Wool Runner – an everyday sneaker engineered with an ultralight upper and our new revolutionary SuperLight Foam technology for a barely-there feel, and light-as-air fit that’s our lightest and lowest carbon footprint to date. And we’re just getting started….",
+   "url": "https://www.allbirds.com/products/womens-superlight-wool-runners-natural-black",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A10561M080_Natural_Black_Blizzard_LEFT_7e4d4cf2-e0b4-4017-8f48-939a37865595.png?v=1781889545",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E2",
+   "kind": "event",
+   "sourceKey": "event:cmxyuvqzu00709rpih3fn6loq",
+   "title": "Account note, 1 Dec",
+   "detail": "Holiday sale started on selected styles. Wool Runner NZ was not included.",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E20",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-runner-up-mizzles-medium-grey",
+   "title": "Women's Wool Runner-up Mizzle - Medium Grey (Light Grey Sole)",
+   "detail": "$101.50 (was $145.00). In stock. The Wool Runner-up Mizzle is a wet-weather high top made with ZQ Merino wool and a bio-based water repellent shield, so your feet stay dry and cozy no matter what the weather is.",
+   "url": "https://www.allbirds.com/products/womens-wool-runner-up-mizzles-medium-grey",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/AB008UM_SHOE_LEFT_GLOBAL_MENS_WOOL_RUNNER-UP_MIZZLE_MEDIUM_LIGHT_GREY.png?v=1781886951",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E21",
+   "kind": "product",
+   "sourceKey": "product:womens-superlight-wool-runners-natural-black-light-grey",
+   "title": "Women's SuperLight Wool Runners - Natural Black (Light Grey Sole)",
+   "detail": "$84.00 (was $120.00). In stock. Lighter by nature. Meet the SuperLight Wool Runner – an everyday sneaker engineered with an ultralight upper and our new revolutionary SuperLight Foam technology for a barely-there feel, and light-as-air fit that’s our lightest and lowest carbon footprint to date. And we’re just getting started….",
+   "url": "https://www.allbirds.com/products/womens-superlight-wool-runners-natural-black-light-grey",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/products/SKU_SHOE_PROFILE_GLOBAL_MENS_SUPERLIGHT_WR_NATURAL_BLACK_LIGHT_GREY_ded33994-29a2-45d0-bc5f-9124d93098a8.png?v=1698105625",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E22",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-runner-mizzles-light-grey-natural-white",
+   "title": "Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1",
+   "detail": "$62.00 (was $125.00). Sold out. The Wool Runner Mizzle is our rain-ready sneaker that keeps your feet warm, cozy, and dry in unpredictable weather. Cozy ZQ Merino Wool is combined with our bio-based water repellent shield so you can walk comfortably in the rain. These shoes are great everyday shoes, with all condition traction to grip slippery surfaces.",
+   "url": "https://www.allbirds.com/products/womens-wool-runner-mizzles-light-grey-natural-white",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/AB006VM_SHOE_LEFT_GLOBAL_MENS_WOOL_RUNNER_MIZZLE2_LIGHT_GREY_NATURAL_WHITE_532196c4-7c69-4dba-a4ba-c1056eed1c9e.png?v=1797872416",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E23",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-runner-nz-natural-white",
+   "title": "Women's Wool Runner NZ - Natural White (Natural White Sole)",
+   "detail": "$88.00 (was $110.00). In stock. Rethinking a classic isn’t easy, but breaking new ground rarely is. The Wool Runner NZ manages both, combining the original Wool Runner’s DNA with next-level comfort and more refined styling, while nodding to our New Zealand roots.",
+   "url": "https://www.allbirds.com/products/womens-wool-runner-nz-natural-white",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12035_25Q3_Wool_Runner_NZ_Natural_White_Natural_White_Sole_PDP_LEFT_7b11b9eb-8dc9-49ac-b83a-b264a86a7d7c.png?v=1753734151",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E24",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-runner-nz-shadow-blue-natural-white-sole",
+   "title": "Women's Wool Runner NZ - Shadow Blue (Natural White Sole)",
+   "detail": "$120.00. In stock. Rethinking a classic isn’t easy, but breaking new ground rarely is. The Wool Runner NZ manages both, combining the original Wool Runner’s DNA with next-level comfort and more refined styling, while nodding to our New Zealand roots.",
+   "url": "https://www.allbirds.com/products/womens-wool-runner-nz-shadow-blue-natural-white-sole",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12799W-SHADOWBLUE_SIDE_TRANSPARENT.png?v=1793835066",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E25",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-slip-on-canvas",
+   "title": "Men's Canvas Cruiser Slip On - Anthracite (Natural White Sole)",
+   "detail": "$52.50 (was $75.00). In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12406_26Q1_Cruiser-Slip-On-Canvas-Anthracite-Natural-White-sole_PDP_LEFT.png?v=1768946698",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E26",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-slip-on-canvas-auburn",
+   "title": "Men's Canvas Cruiser Slip On - Auburn (Warm White Sole)",
+   "detail": "$75.00. In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-auburn",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12448_26Q1_Cruiser-Slip-On-Canvas-Auburn-Warm-White-Sole_PDP_LEFT.png?v=1768946729",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E27",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-slip-on-canvas-blizzard",
+   "title": "Men's Canvas Cruiser Slip On - Blizzard (Blizzard Sole)",
+   "detail": "$30.00 (was $75.00). In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-blizzard",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12697_26Q1_Cruiser-Slip-On-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946765",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E28",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-slip-on-canvas-deep-navy-stripes",
+   "title": "Men's Canvas Cruiser Slip On - Deep Navy Stripes (Blizzard Sole)",
+   "detail": "$75.00. In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-deep-navy-stripes",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12492_26Q1_Cruiser-Slip-On-Canvas-Stripes-Deep-Navy-Blizzard-Sole_PDP_LEFT.png?v=1774560014",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E29",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-slip-on-canvas-warm-white",
+   "title": "Men's Canvas Cruiser Slip On - Warm White (Natural White Sole)",
+   "detail": "$52.50 (was $75.00). In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-warm-white",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12364_26Q1_Cruiser-Slip-On-Canvas-Warm-White-Natural-White_PDP_LEFT.png?v=1768946797",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E3",
+   "kind": "event",
+   "sourceKey": "event:cmxyuvqzu006z9rpi9xt1xizg",
+   "title": "Account note, 8 Dec",
+   "detail": "Wool Runner Mizzle, Light Grey: most sizes sold out. The ad still points at it.",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E30",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-canvas-slip-on-sea-spray-natural-white-sole",
+   "title": "Men's Cruiser Canvas Slip On - Sea Spray (Natural White Sole)",
+   "detail": "$77.00 (was $110.00). In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-canvas-slip-on-sea-spray-natural-white-sole",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0005_43458c4f-246f-41b5-8016-db9cca7dae6d.png?v=1793829121",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E31",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-rugged-beige",
+   "title": "Men's Cruiser - Rugged Beige (Rugged Beige Sole)",
+   "detail": "$84.00 (was $105.00). In stock. Inspired by a classic court style, this signature shoe delivers the right balance of style and comfort. Its lightweight build and supple softness make this your new pick for life on the go.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-rugged-beige",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11838_25Q3_Cruiser_Rugged_Beige_Rugged_Beige_PDP_LEFT-2000x2000.png?v=1751901318",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E32",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-cruiser-slip-on-rugged-beige",
+   "title": "Women's Wool Cruiser Slip On - Rugged Beige (Stony Cream Sole)",
+   "detail": "$80.00 (was $100.00). In stock. Inspired by our Wool Lounger, but reimagined through the lens of the Cruiser, this modern update to the classic slip on features an ultra comfy Merino wool and recycled nylon blend upper. Its easy style and all-day wearability make this a go-to choice for wherever your day might lead.",
+   "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-rugged-beige",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11845_25Q3_Wool_Cruiser_Slip_On_Rugged_Beige_Stony_Cream_Sole_PDP_LEFT_085d5695-f1d9-4ff4-95f2-e01a8e76ca5b.png?v=1753742151",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E33",
+   "kind": "product",
+   "sourceKey": "product:mens-canvas-runner-nz",
+   "title": "Men's Canvas Runner NZ - Deep Navy Stripes (Blizzard Sole)",
+   "detail": "$80.00 (was $100.00). In stock. ",
+   "url": "https://www.allbirds.com/products/mens-canvas-runner-nz",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12500_26Q1_Runner-NZ-Canvas-Stripes-Deep-Navy-Blizzard-Sole_PDP_LEFT.png?v=1774550585",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E34",
+   "kind": "product",
+   "sourceKey": "product:mens-runner-nz-jersey",
+   "title": "Men's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
+   "detail": "$88.00 (was $110.00). In stock. ",
+   "url": "https://www.allbirds.com/products/mens-runner-nz-jersey",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774551567",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E35",
+   "kind": "product",
+   "sourceKey": "product:mens-runner-nz-jersey-light-grey-verdant-green",
+   "title": "Men's Runner NZ Jersey - Light Grey/Verdant Green (Blizzard Sole)",
+   "detail": "$77.00 (was $110.00). In stock. ",
+   "url": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-verdant-green",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12554_26Q1_Runner-NZ-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1774551569",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E36",
+   "kind": "product",
+   "sourceKey": "product:mens-runner-nz-terralux",
+   "title": "Men's Runner NZ Terralux™ - Anthracite (Dark Anthracite Sole)",
+   "detail": "$108.00 (was $135.00). In stock. This elevated take on our bestselling sneaker features our new Terralux™ upper, a bio-fabricated leather alternative that looks and feels just like the real thing. Built to move, but ready for work, this is the Runner NZ you’ve been waiting for.",
+   "url": "https://www.allbirds.com/products/mens-runner-nz-terralux",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12422_26Q1_Runner-NZ-Terralux-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768955022",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E37",
+   "kind": "product",
+   "sourceKey": "product:mens-runner-nz-terralux-toasted-coconut",
+   "title": "Men's Runner NZ Terralux™ - Toasted Coconut (Natural White Sole)",
+   "detail": "$108.00 (was $135.00). In stock. This elevated take on our bestselling sneaker features our new Terralux™ upper, a bio-fabricated leather alternative that looks and feels just like the real thing. Built to move, but ready for work, this is the Runner NZ you’ve been waiting for.",
+   "url": "https://www.allbirds.com/products/mens-runner-nz-terralux-toasted-coconut",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12312_26Q1_Runner-NZ-Terralux-Toasted-Coconut-Natural-White_PDP_LEFT.png?v=1768955118",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E38",
+   "kind": "product",
+   "sourceKey": "product:mens-trail-runners-parchment-seagrass",
+   "title": "Men's Trail Runners - Parchment/Seagrass (Parchment Sole)",
+   "detail": "$145.00. In stock. The Trail Runner is a trail running shoe build to handle off-road terrain. With a durable outsole, stable upper, and strong traction, you'll have the protection you need to run free.",
+   "url": "https://www.allbirds.com/products/mens-trail-runners-parchment-seagrass",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12280_26Q1_Trail-Runner-Parchment-Seagrass-Parchment_PDP_LEFT.png?v=1774480540",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E39",
+   "kind": "product",
+   "sourceKey": "product:womens-kiwi-slipper-medium-grey",
+   "title": "Women's Kiwi Slipper - Medium Grey (Pebble Grey Sole)",
+   "detail": "$95.00. In stock. Forget everything you knew about what a slipper can be. This exceptionally cozy choice goes from the couch to the cafe with ease, cushioning your foot in cloud-like comfort no matter where the day might lead.",
+   "url": "https://www.allbirds.com/products/womens-kiwi-slipper-medium-grey",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12153_25Q4_Kiwi-Slipper-Medium-Grey-Dark-Grey-Sole_PDP_LEFT.png?v=1761687927",
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E4",
+   "kind": "event",
+   "sourceKey": "event:cmxyuvqzu00719rpiujb9f6ce",
+   "title": "Account note, 14 Dec",
+   "detail": "Last order date for delivery before Christmas passed for standard shipping.",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E40",
+   "kind": "web",
+   "sourceKey": "web:https://www.neverendingvoyage.com/allbirds-review/#more like a pair of slippers",
+   "title": "Allbirds Wool Runners Review: Are They The Most Comfortable Shoes?",
+   "detail": "“more like a pair of slippers” Long-term reviewer of the original Wool Runner, describing how it feels from the first wear",
+   "url": "https://www.neverendingvoyage.com/allbirds-review/",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E41",
+   "kind": "web",
+   "sourceKey": "web:https://runrepeat.com/allbirds-wool-runners#almost felt like we were wearing slippers",
+   "title": "runrepeat.com",
+   "detail": "“almost felt like we were wearing slippers” Independent shoe testers on the original Wool Runner, using the same comparison as owners",
+   "url": "https://runrepeat.com/allbirds-wool-runners",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E42",
+   "kind": "web",
+   "sourceKey": "web:https://uk.giesswein.com/collections/wool-sneaker-men#Temperature regulating, no moisture, no odor",
+   "title": "Wool Sneaker Men",
+   "detail": "“Temperature regulating, no moisture, no odor” Rival wool sneaker brand's own page: the claim that is already taken",
+   "url": "https://uk.giesswein.com/collections/wool-sneaker-men",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E43",
+   "kind": "web",
+   "sourceKey": "web:https://settingmind.com/wool-runner-nz-review-is-it-any-better/#not the most comfortable shoes ever",
+   "title": "settingmind.com",
+   "detail": "“not the most comfortable shoes ever” Owner of the original reviewing the NZ after a week: a check on overclaiming comfort",
+   "url": "https://settingmind.com/wool-runner-nz-review-is-it-any-better/",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E44",
+   "kind": "web",
+   "sourceKey": "web:https://settingmind.com/wool-runner-nz-review-is-it-any-better/#much more cushioned",
+   "title": "settingmind.com",
+   "detail": "“much more cushioned” Owner of the original comparing the insole of the newer NZ version",
+   "url": "https://settingmind.com/wool-runner-nz-review-is-it-any-better/",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E45",
+   "kind": "reference",
+   "sourceKey": "reference:194387668",
+   "title": "Senior couple sitting on sofa and reading a book in living closeup",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Senior_couple_sitting_on_sofa_and_reading_a_book_in_living_closeup.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Senior_couple_sitting_on_sofa_and_reading_a_book_in_living_closeup.jpg/960px-Senior_couple_sitting_on_sofa_and_reading_a_book_in_living_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E46",
+   "kind": "reference",
+   "sourceKey": "reference:66314701",
+   "title": "Albert Edelfelt - Artist’s Wife Reading on the Sofa - A III 2022-41 - Finnish National Gallery",
+   "detail": "Photo by Albert Edelfelt. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Artist%E2%80%99s_Wife_Reading_on_the_Sofa_-_A_III_2022-41_-_Finnish_National_Gallery.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Albert_Edelfelt_-_Artist%E2%80%99s_Wife_Reading_on_the_Sofa_-_A_III_2022-41_-_Finnish_National_Gallery.jpg/960px-Albert_Edelfelt_-_Artist%E2%80%99s_Wife_Reading_on_the_Sofa_-_A_III_2022-41_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Albert Edelfelt",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E47",
+   "kind": "reference",
+   "sourceKey": "reference:174293840",
+   "title": "Young Girl Reading on Sofa - DPLA - 8866c1ebb9efd47e3eea050d43b8b394",
+   "detail": "Photo by Unknown creator. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Young_Girl_Reading_on_Sofa_-_DPLA_-_8866c1ebb9efd47e3eea050d43b8b394.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Young_Girl_Reading_on_Sofa_-_DPLA_-_8866c1ebb9efd47e3eea050d43b8b394.jpg/960px-Young_Girl_Reading_on_Sofa_-_DPLA_-_8866c1ebb9efd47e3eea050d43b8b394.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Unknown creator",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E48",
+   "kind": "reference",
+   "sourceKey": "reference:196605108",
+   "title": "Individual reading a book on a comfortable sofa in a modern living room",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Individual_reading_a_book_on_a_comfortable_sofa_in_a_modern_living_room.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Individual_reading_a_book_on_a_comfortable_sofa_in_a_modern_living_room.jpg/960px-Individual_reading_a_book_on_a_comfortable_sofa_in_a_modern_living_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E49",
+   "kind": "web",
+   "sourceKey": "web:https://www.zappos.com/product/review/10005852/page/1/orderBy/best#daily driver for everything now",
+   "title": "Allbirds Wool Runner NZ Reviews | Zappos.com",
+   "detail": "“daily driver for everything now” Zappos customer who owns the Wool Runner NZ itself, on how widely they wear it",
+   "url": "https://www.zappos.com/product/review/10005852/page/1/orderBy/best",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E5",
+   "kind": "performance",
+   "sourceKey": "performance:AB-01",
+   "title": "AB-01 performance",
+   "detail": "Live for 77 days.\nFirst settled week: 8 Oct to 14 Oct, spend $3,011, impressions 233,603, 3-second hook rate 30.6%, CTR 1.92%, clicks 4,487, conversion rate 3.32%, purchases 149, cost per purchase $20.20, ROAS 5.98x, frequency 1.7.\nLatest week: 14 Dec to 20 Dec, spend $2,848, impressions 217,891, 3-second hook rate 15.5%, CTR 0.88%, clicks 1,920, conversion rate 2.86%, purchases 55, cost per purchase $51.78, ROAS 2.37x, frequency 4.6.\nChange: hook rate -49%, CTR -54%, conversion rate -14%, cost per purchase +156%, ROAS -60%, frequency +174%.\nWeek by week:\nweek from 5 Oct: CTR 1.94%, conversion rate 3.31%, frequency 1.6\nweek from 12 Oct: CTR 1.90%, conversion rate 3.10%, frequency 1.8\nweek from 19 Oct: CTR 1.84%, conversion rate 3.08%, frequency 2.2\nweek from 26 Oct: CTR 1.83%, conversion rate 2.95%, frequency 2.5\nweek from 2 Nov: CTR 1.70%, conversion rate 3.14%, frequency 2.8\nweek from 9 Nov: CTR 1.53%, conversion rate 3.23%, frequency 3.1\nweek from 16 Nov: CTR 1.26%, conversion rate 2.95%, frequency 3.4\nweek from 23 Nov: CTR 1.09%, conversion rate 2.94%, frequency 3.7\nweek from 30 Nov: CTR 0.94%, conversion rate 2.82%, frequency 4.0\nweek from 7 Dec: CTR 0.90%, conversion rate 2.94%, frequency 4.3\nweek from 14 Dec: CTR 0.88%, conversion rate 2.86%, frequency 4.6",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-01",
+    "ctr": [
+     0.019273158876391795,
+     0.019825315402745045,
+     0.01919147938506883,
+     0.020109527735249086,
+     0.02032458204712858,
+     0.01897742975587287,
+     0.01808066759388039,
+     0.018220106207654276,
+     0.019729373139823876,
+     0.019051209186336484,
+     0.018644957983193277,
+     0.01773685186329646,
+     0.01991883539967981,
+     0.0200889978073004,
+     0.018236229308893667,
+     0.018615944961554026,
+     0.019827163520470703,
+     0.01783009341075486,
+     0.01771659018217216,
+     0.018452701489858194,
+     0.018282467768956225,
+     0.018965764217160865,
+     0.01829583656581329,
+     0.018979404141467628,
+     0.01876710973317062,
+     0.018463642580351037,
+     0.01658169833668057,
+     0.018205257200352157,
+     0.018212085899783587,
+     0.017760880667309766,
+     0.01764781656576066,
+     0.016872489212914746,
+     0.017136808376723694,
+     0.01596120495857152,
+     0.015424305631792732,
+     0.016562935754854947,
+     0.016040329972502293,
+     0.015670966281964245,
+     0.015724047089816416,
+     0.014861816130851664,
+     0.013559129719456501,
+     0.014629258517034067,
+     0.014474491938871119,
+     0.012533368057816264,
+     0.012549675800041833,
+     0.012314308053166537,
+     0.01248713550600343,
+     0.0123748146803425,
+     0.01159556180653227,
+     0.011369189171580285,
+     0.011812929671109964,
+     0.010715295448119876,
+     0.010740728971368648,
+     0.010246994017650892,
+     0.010777676737058367,
+     0.010518332893695595,
+     0.009710556717769383,
+     0.009411217939408023,
+     0.009119256339354004,
+     0.00969794304774847,
+     0.009880154087601655,
+     0.009078716599607965,
+     0.009039627202971164,
+     0.008634787728135017,
+     0.009053001207066827,
+     0.008587249415178704,
+     0.009288326483057704,
+     0.009164782794647768,
+     0.00926074793401717,
+     0.008977939919056033,
+     0.008861597293719665,
+     0.008757135443694863,
+     0.009147776955673639,
+     0.008624641833810889,
+     0.009167607785823423,
+     0.008974071343867183,
+     0.008254230293025175
+    ],
+    "frequency": [
+     1.42,
+     1.48,
+     1.52,
+     1.56,
+     1.55,
+     1.66,
+     1.7,
+     1.68,
+     1.78,
+     1.83,
+     1.81,
+     1.89,
+     1.95,
+     1.96,
+     2.08,
+     2.03,
+     2.16,
+     2.22,
+     2.16,
+     2.3,
+     2.3,
+     2.34,
+     2.45,
+     2.42,
+     2.54,
+     2.52,
+     2.6,
+     2.65,
+     2.6,
+     2.76,
+     2.8,
+     2.73,
+     2.87,
+     2.83,
+     2.9,
+     3.04,
+     2.93,
+     3.01,
+     3.14,
+     3.12,
+     3.25,
+     3.21,
+     3.28,
+     3.3,
+     3.46,
+     3.32,
+     3.51,
+     3.43,
+     3.49,
+     3.5,
+     3.68,
+     3.66,
+     3.73,
+     3.78,
+     3.87,
+     3.82,
+     3.87,
+     3.9,
+     4.01,
+     4.02,
+     4.09,
+     4.12,
+     4.24,
+     4.21,
+     4.19,
+     4.43,
+     4.35,
+     4.34,
+     4.37,
+     4.41,
+     4.42,
+     4.5,
+     4.59,
+     4.6,
+     4.81,
+     4.62,
+     4.7
+    ]
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E50",
+   "kind": "web",
+   "sourceKey": "web:https://runrepeat.com/uk/allbirds-wool-runners#almost felt like we were wearing slippers",
+   "title": "runrepeat.com",
+   "detail": "“almost felt like we were wearing slippers” Independent shoe testers on the original Wool Runner, using the same comparison as owners",
+   "url": "https://runrepeat.com/uk/allbirds-wool-runners",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E6",
+   "kind": "performance",
+   "sourceKey": "performance:AB-02",
+   "title": "AB-02 performance",
+   "detail": "Live for 56 days.\nFirst settled week: 29 Oct to 4 Nov, spend $2,307, impressions 177,732, 3-second hook rate 28.3%, CTR 1.72%, clicks 3,058, conversion rate 3.43%, purchases 105, cost per purchase $21.98, ROAS 2.83x, frequency 1.4.\nLatest week: 14 Dec to 20 Dec, spend $2,158, impressions 170,946, 3-second hook rate 26.9%, CTR 1.74%, clicks 2,974, conversion rate 0.81%, purchases 24, cost per purchase $89.92, ROAS 0.69x, frequency 2.2.\nChange: hook rate -5%, CTR +1%, conversion rate -76%, cost per purchase +309%, ROAS -76%, frequency +54%.\nWeek by week:\nweek from 26 Oct: CTR 1.76%, conversion rate 3.47%, frequency 1.3\nweek from 2 Nov: CTR 1.73%, conversion rate 3.45%, frequency 1.5\nweek from 9 Nov: CTR 1.73%, conversion rate 3.39%, frequency 1.6\nweek from 16 Nov: CTR 1.68%, conversion rate 3.61%, frequency 1.7\nweek from 23 Nov: CTR 1.73%, conversion rate 3.30%, frequency 1.8\nweek from 30 Nov: CTR 1.69%, conversion rate 3.45%, frequency 1.9\nweek from 7 Dec: CTR 1.68%, conversion rate 1.42%, frequency 2.1\nweek from 14 Dec: CTR 1.74%, conversion rate 0.81%, frequency 2.2",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-02",
+    "ctr": [
+     0.017591447604611274,
+     0.018390179825157404,
+     0.017909781152300134,
+     0.016347501167678656,
+     0.01823523089599828,
+     0.017087122323261955,
+     0.017595804077489213,
+     0.018269837928857082,
+     0.01640342685452109,
+     0.016472673083893833,
+     0.018642622151821615,
+     0.018597936393359094,
+     0.016757865937072503,
+     0.016399694889397406,
+     0.016299838953686984,
+     0.016486550445689044,
+     0.017865837671822916,
+     0.018461832791276066,
+     0.017000854109895474,
+     0.018039824625502375,
+     0.01703037744069072,
+     0.016515590147596224,
+     0.016403262221812653,
+     0.01680476678149148,
+     0.016360822462967058,
+     0.017935087946756557,
+     0.017303699146350843,
+     0.016339720540712758,
+     0.018079825658824003,
+     0.016739772625548294,
+     0.01805869074492099,
+     0.016348339247976396,
+     0.016567593480345158,
+     0.0172962501729625,
+     0.018245682505610303,
+     0.018152583252232048,
+     0.016254391879902047,
+     0.017203603018745437,
+     0.01699704765921552,
+     0.01601170398667046,
+     0.017779477130430626,
+     0.016201093991398387,
+     0.016418385761296485,
+     0.0174494386746836,
+     0.01690737697829283,
+     0.016637638646988726,
+     0.016641889659729105,
+     0.015930910158051398,
+     0.01789700848340527,
+     0.01754007929667299,
+     0.01725752508361204,
+     0.01825645457491628,
+     0.01697785681019518,
+     0.01603648109443283,
+     0.017743830787309046,
+     0.01797844398152341
+    ],
+    "frequency": [
+     1.34,
+     1.3,
+     1.29,
+     1.33,
+     1.36,
+     1.38,
+     1.37,
+     1.45,
+     1.47,
+     1.48,
+     1.47,
+     1.5,
+     1.46,
+     1.53,
+     1.52,
+     1.53,
+     1.53,
+     1.58,
+     1.59,
+     1.59,
+     1.6,
+     1.64,
+     1.65,
+     1.65,
+     1.65,
+     1.69,
+     1.71,
+     1.69,
+     1.76,
+     1.75,
+     1.76,
+     1.83,
+     1.83,
+     1.8,
+     1.8,
+     1.92,
+     1.84,
+     1.85,
+     1.9,
+     1.96,
+     1.99,
+     1.97,
+     2.04,
+     2.02,
+     1.97,
+     2.07,
+     2.09,
+     2.11,
+     2.1,
+     2.06,
+     2.13,
+     2.12,
+     2.17,
+     2.21,
+     2.23,
+     2.19
+    ]
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E7",
+   "kind": "performance",
+   "sourceKey": "performance:AB-03",
+   "title": "AB-03 performance",
+   "detail": "Live for 49 days.\nFirst settled week: 5 Nov to 11 Nov, spend $1,859, impressions 141,323, 3-second hook rate 26.9%, CTR 1.66%, clicks 2,347, conversion rate 2.90%, purchases 68, cost per purchase $27.34, ROAS 3.55x, frequency 1.3.\nLatest week: 14 Dec to 20 Dec, spend $1,859, impressions 144,493, 3-second hook rate 25.3%, CTR 1.63%, clicks 2,356, conversion rate 3.01%, purchases 71, cost per purchase $26.18, ROAS 3.59x, frequency 1.9.\nChange: hook rate -6%, CTR -2%, conversion rate +4%, cost per purchase -4%, ROAS +1%, frequency +46%.\nWeek by week:\nweek from 2 Nov: CTR 1.64%, conversion rate 2.84%, frequency 1.2\nweek from 9 Nov: CTR 1.68%, conversion rate 2.97%, frequency 1.3\nweek from 16 Nov: CTR 1.66%, conversion rate 2.77%, frequency 1.4\nweek from 23 Nov: CTR 1.64%, conversion rate 2.76%, frequency 1.6\nweek from 30 Nov: CTR 1.65%, conversion rate 3.06%, frequency 1.7\nweek from 7 Dec: CTR 1.61%, conversion rate 3.07%, frequency 1.8\nweek from 14 Dec: CTR 1.63%, conversion rate 3.01%, frequency 1.9",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-03",
+    "ctr": [
+     0.01588725852422675,
+     0.016555560460906803,
+     0.016407525126707328,
+     0.01637296453267901,
+     0.016531241244045952,
+     0.01696507515473033,
+     0.016069091860769432,
+     0.016411598872331856,
+     0.016719005705692423,
+     0.01728395061728395,
+     0.01731867302156576,
+     0.016331773557207083,
+     0.016753698868581374,
+     0.016819349522563132,
+     0.01730378303336804,
+     0.016221775513066243,
+     0.01676987998027073,
+     0.016578638497652582,
+     0.017183770883054894,
+     0.016672658637425848,
+     0.01570466132556446,
+     0.016699361199134854,
+     0.016172914147521162,
+     0.01702909343660014,
+     0.016636738143023133,
+     0.015493685149537537,
+     0.015727766657134688,
+     0.017241379310344827,
+     0.017010495837857402,
+     0.015843429636533086,
+     0.016323554159421102,
+     0.01692531295419382,
+     0.01563834089785647,
+     0.01749211837689413,
+     0.01607398981156338,
+     0.016086755409364238,
+     0.015895443306252206,
+     0.017542972699696662,
+     0.015933646185747025,
+     0.016185301687160425,
+     0.015670148921982662,
+     0.015498433956150772,
+     0.01678050879363201,
+     0.015754488950276244,
+     0.016051364365971106,
+     0.01720604099244876,
+     0.016239850093691444,
+     0.016227095475701288,
+     0.016073530743457395
+    ],
+    "frequency": [
+     1.18,
+     1.22,
+     1.25,
+     1.24,
+     1.27,
+     1.24,
+     1.31,
+     1.32,
+     1.28,
+     1.31,
+     1.37,
+     1.35,
+     1.33,
+     1.39,
+     1.41,
+     1.45,
+     1.4,
+     1.41,
+     1.44,
+     1.47,
+     1.47,
+     1.52,
+     1.53,
+     1.57,
+     1.55,
+     1.55,
+     1.55,
+     1.61,
+     1.61,
+     1.6,
+     1.66,
+     1.65,
+     1.7,
+     1.73,
+     1.72,
+     1.72,
+     1.73,
+     1.79,
+     1.81,
+     1.74,
+     1.75,
+     1.76,
+     1.77,
+     1.85,
+     1.84,
+     1.9,
+     1.91,
+     1.94,
+     1.86
+    ]
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E8",
+   "kind": "performance",
+   "sourceKey": "performance:AB-04",
+   "title": "AB-04 performance",
+   "detail": "Live for 46 days.\nFirst settled week: 8 Nov to 14 Nov, spend $1,618, impressions 122,663, 3-second hook rate 28.9%, CTR 1.58%, clicks 1,938, conversion rate 2.58%, purchases 50, cost per purchase $32.36, ROAS 2.59x, frequency 1.6.\nLatest week: 14 Dec to 20 Dec, spend $1,712, impressions 130,491, 3-second hook rate 22.4%, CTR 1.20%, clicks 1,570, conversion rate 2.74%, purchases 43, cost per purchase $39.81, ROAS 2.07x, frequency 3.1.\nChange: hook rate -22%, CTR -24%, conversion rate +6%, cost per purchase +23%, ROAS -20%, frequency +98%.\nWeek by week:\nweek from 5 Nov: CTR 1.61%, conversion rate 2.60%, frequency 1.4\nweek from 12 Nov: CTR 1.54%, conversion rate 2.61%, frequency 1.7\nweek from 19 Nov: CTR 1.51%, conversion rate 2.52%, frequency 2.0\nweek from 26 Nov: CTR 1.41%, conversion rate 2.66%, frequency 2.3\nweek from 3 Dec: CTR 1.29%, conversion rate 2.60%, frequency 2.6\nweek from 10 Dec: CTR 1.20%, conversion rate 2.75%, frequency 2.9\nweek from 17 Dec: CTR 1.22%, conversion rate 2.75%, frequency 3.2",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-04",
+    "ctr": [
+     0.016711858779259587,
+     0.01622540434737818,
+     0.016320084232692815,
+     0.015526647083508182,
+     0.014670958889651168,
+     0.016462173993464457,
+     0.01662215924573546,
+     0.014756517461878997,
+     0.016715660845005476,
+     0.015993816517034305,
+     0.014904291072037407,
+     0.015680017605633804,
+     0.015499514041638959,
+     0.014617044228694713,
+     0.014866448707667634,
+     0.014952914227538814,
+     0.015550730590927762,
+     0.015496284348176738,
+     0.014291425144913052,
+     0.015739931073504448,
+     0.014981061676748262,
+     0.015601083245025314,
+     0.014490367199077885,
+     0.014537807442625948,
+     0.01400727780270176,
+     0.014169171318162302,
+     0.012780082987551867,
+     0.012705353977071268,
+     0.013054698173354248,
+     0.01368800221668052,
+     0.013290831487384516,
+     0.01284962328413665,
+     0.013084010249141362,
+     0.012162675788673508,
+     0.01223128243143069,
+     0.01293790984817156,
+     0.011722272317403066,
+     0.01175118817569332,
+     0.012283159142333801,
+     0.01144444967738897,
+     0.012212688670382664,
+     0.011866581141757537,
+     0.011999575236274823,
+     0.011924756466241183,
+     0.012287945873339635,
+     0.012594175193972788
+    ],
+    "frequency": [
+     1.26,
+     1.34,
+     1.4,
+     1.44,
+     1.5,
+     1.47,
+     1.58,
+     1.64,
+     1.65,
+     1.68,
+     1.73,
+     1.72,
+     1.79,
+     1.81,
+     1.88,
+     1.98,
+     1.93,
+     2.06,
+     2.02,
+     2.16,
+     2.13,
+     2.18,
+     2.18,
+     2.24,
+     2.36,
+     2.37,
+     2.44,
+     2.46,
+     2.49,
+     2.54,
+     2.61,
+     2.57,
+     2.62,
+     2.76,
+     2.77,
+     2.82,
+     2.78,
+     2.82,
+     2.9,
+     3.02,
+     3,
+     3,
+     3.11,
+     3.11,
+     3.19,
+     3.3
+    ]
+   }
+  },
+  {
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "ref": "E9",
+   "kind": "performance",
+   "sourceKey": "performance:AB-05",
+   "title": "AB-05 performance",
+   "detail": "Live for 91 days.\nFirst settled week: 24 Sept to 30 Sept, spend $637.22, impressions 49,518, 3-second hook rate 27.0%, CTR 1.80%, clicks 889, conversion rate 2.59%, purchases 23, cost per purchase $27.71, ROAS 2.75x, frequency 1.3.\nLatest week: 14 Dec to 20 Dec, spend $604.04, impressions 46,670, 3-second hook rate 20.3%, CTR 0.94%, clicks 438, conversion rate 1.14%, purchases 5, cost per purchase $120.81, ROAS 0.64x, frequency 1.6.\nChange: hook rate -25%, CTR -48%, conversion rate -56%, cost per purchase +336%, ROAS -77%, frequency +20%.\nWeek by week:\nweek from 21 Sept: CTR 1.79%, conversion rate 2.71%, frequency 1.3\nweek from 28 Sept: CTR 1.84%, conversion rate 2.76%, frequency 1.3\nweek from 5 Oct: CTR 1.80%, conversion rate 2.67%, frequency 1.3\nweek from 12 Oct: CTR 1.69%, conversion rate 2.58%, frequency 1.4\nweek from 19 Oct: CTR 1.65%, conversion rate 2.31%, frequency 1.4\nweek from 26 Oct: CTR 1.64%, conversion rate 2.51%, frequency 1.4\nweek from 2 Nov: CTR 1.44%, conversion rate 2.14%, frequency 1.5\nweek from 9 Nov: CTR 1.30%, conversion rate 2.10%, frequency 1.5\nweek from 16 Nov: CTR 1.15%, conversion rate 1.60%, frequency 1.5\nweek from 23 Nov: CTR 1.04%, conversion rate 1.75%, frequency 1.5\nweek from 30 Nov: CTR 0.99%, conversion rate 1.21%, frequency 1.6\nweek from 7 Dec: CTR 0.97%, conversion rate 1.30%, frequency 1.5\nweek from 14 Dec: CTR 0.94%, conversion rate 1.14%, frequency 1.6",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-05",
+    "ctr": [
+     0.017795778105056455,
+     0.019058582757738553,
+     0.017070979335130278,
+     0.017585692995529062,
+     0.017503513478983008,
+     0.016969285593076533,
+     0.01875094510812037,
+     0.01785954075466631,
+     0.018722018722018723,
+     0.018153323756040226,
+     0.01830084808808213,
+     0.018728567660247955,
+     0.0190547824996866,
+     0.017487834549878345,
+     0.01876876876876877,
+     0.017767137096774195,
+     0.017063957274977205,
+     0.017469954156857887,
+     0.017857142857142856,
+     0.018687924725561945,
+     0.018358367470793505,
+     0.016464959189417393,
+     0.016649008627213562,
+     0.01656524678837052,
+     0.01658670322138451,
+     0.017296434273549762,
+     0.01683402244536326,
+     0.01812382195157315,
+     0.01690340909090909,
+     0.016756896107244134,
+     0.01679813029506281,
+     0.016370890081166597,
+     0.01564806613522291,
+     0.017171988194258116,
+     0.015475313190862197,
+     0.016398117781263367,
+     0.016696217494089834,
+     0.016857314870559904,
+     0.015363759602349751,
+     0.016051364365971106,
+     0.016648013430330164,
+     0.016437579708091257,
+     0.01487603305785124,
+     0.01438528844727866,
+     0.01455386289445049,
+     0.013886879791696803,
+     0.014927579071829736,
+     0.015052455526835944,
+     0.013515286707781132,
+     0.01386274174225569,
+     0.014084507042253521,
+     0.012828904306846446,
+     0.013820492454328832,
+     0.012274704785581106,
+     0.011859768017724488,
+     0.012853143293458895,
+     0.011953892130354348,
+     0.012616109801746846,
+     0.011650485436893204,
+     0.011423278789749922,
+     0.010685011709601873,
+     0.010970048070997164,
+     0.011042097998619738,
+     0.010556232237109216,
+     0.011087803416242133,
+     0.011073515841279606,
+     0.010896057347670251,
+     0.009871534820824882,
+     0.009888751545117428,
+     0.009749303621169917,
+     0.010098215520818923,
+     0.010486177311725452,
+     0.009971098265895954,
+     0.009292260692464359,
+     0.009715883998233475,
+     0.010292524377031419,
+     0.009779304876437162,
+     0.010351153039832285,
+     0.009553158705701078,
+     0.01015942482025633,
+     0.009145868857541466,
+     0.009906291834002677,
+     0.008905109489051094,
+     0.009500459699662888,
+     0.009805256707067956,
+     0.009638196915776987,
+     0.009783071033602722,
+     0.008982035928143712,
+     0.008769080870412472,
+     0.009113001215066828,
+     0.009495743287491814
+    ],
+    "frequency": [
+     1.26,
+     1.32,
+     1.31,
+     1.3,
+     1.32,
+     1.33,
+     1.35,
+     1.31,
+     1.36,
+     1.32,
+     1.3,
+     1.34,
+     1.34,
+     1.36,
+     1.38,
+     1.35,
+     1.34,
+     1.36,
+     1.32,
+     1.35,
+     1.34,
+     1.35,
+     1.4,
+     1.35,
+     1.38,
+     1.42,
+     1.42,
+     1.39,
+     1.4,
+     1.37,
+     1.43,
+     1.44,
+     1.44,
+     1.45,
+     1.37,
+     1.45,
+     1.45,
+     1.44,
+     1.43,
+     1.44,
+     1.41,
+     1.44,
+     1.48,
+     1.45,
+     1.49,
+     1.48,
+     1.45,
+     1.45,
+     1.46,
+     1.44,
+     1.51,
+     1.5,
+     1.49,
+     1.45,
+     1.51,
+     1.51,
+     1.52,
+     1.5,
+     1.51,
+     1.49,
+     1.51,
+     1.54,
+     1.47,
+     1.51,
+     1.54,
+     1.53,
+     1.48,
+     1.48,
+     1.57,
+     1.49,
+     1.58,
+     1.54,
+     1.58,
+     1.54,
+     1.57,
+     1.5,
+     1.56,
+     1.52,
+     1.52,
+     1.56,
+     1.52,
+     1.58,
+     1.57,
+     1.54,
+     1.56,
+     1.63,
+     1.62,
+     1.55,
+     1.58,
+     1.57,
+     1.61
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E1",
+   "kind": "account",
+   "sourceKey": "account",
+   "title": "All ads, latest week",
+   "detail": "Latest 7 days to 20 Dec:\nAB-01 | meta_feed | live since 5 Oct | \"The original, rethought\" | angle: Icon, improved | CTR 0.88%, conversion rate 2.86%, ROAS 2.37x, spend $2,848, frequency 4.6\nAB-02 | meta_feed | live since 26 Oct | \"Rain? Walk anyway\" | angle: Bad weather, no fuss | CTR 1.74%, conversion rate 0.81%, ROAS 0.69x, spend $2,158, frequency 2.2\nAB-03 | meta_feed | live since 2 Nov | \"Pack one pair\" | angle: Travel light | CTR 1.63%, conversion rate 3.01%, ROAS 3.59x, spend $1,859, frequency 1.9\nAB-04 | meta_story | live since 5 Nov | \"Court style, commute pace\" | angle: Smart enough for work | CTR 1.20%, conversion rate 2.74%, ROAS 2.07x, spend $1,712, frequency 3.1\nAB-05 | meta_feed | live since 21 Sept | \"No laces. No plans\" | angle: Lazy summer | CTR 0.94%, conversion rate 1.14%, ROAS 0.64x, spend $604.04, frequency 1.6\nAB-06 | meta_story | live since 12 Dec | \"For days that change their mind\" | angle: Spontaneous days | CTR 2.04%, conversion rate 2.52%, ROAS 3.78x, spend $1,180, frequency 1.3",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E10",
+   "kind": "performance",
+   "sourceKey": "performance:AB-06",
+   "title": "AB-06 performance",
+   "detail": "Live for 9 days. A before-and-after comparison needs 17. So far: 12 Dec to 20 Dec, spend $1,544, impressions 116,996, 3-second hook rate 33.0%, CTR 2.02%, clicks 2,364, conversion rate 2.58%, purchases 61, cost per purchase $25.31, ROAS 3.80x, frequency 1.2.\nWeek by week:\nweek from 12 Dec: CTR 2.02%, conversion rate 2.62%, frequency 1.2\nweek from 19 Dec: CTR 2.01%, conversion rate 2.45%, frequency 1.4",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-06",
+    "ctr": [
+     0.019515265974189486,
+     0.01933404940923738,
+     0.021597021100537857,
+     0.021504576233350697,
+     0.019068122405043825,
+     0.02084363157027517,
+     0.019988624360120257,
+     0.020269737360990615,
+     0.01994467899257534
+    ],
+    "frequency": [
+     1.09,
+     1.11,
+     1.17,
+     1.24,
+     1.26,
+     1.25,
+     1.31,
+     1.37,
+     1.44
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E11",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-01",
+   "title": "AB-01 as people see it",
+   "detail": "Headline: “The original, rethought” Primary text: “Same wool comfort you know, with a more refined shape. Meet the Wool Runner NZ.” Angle: Icon, improved. Product page: https://www.allbirds.com/products/womens-wool-runner-nz-shadow-blue-natural-white-sole",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-01.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E12",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-02",
+   "title": "AB-02 as people see it",
+   "detail": "Headline: “Rain? Walk anyway” Primary text: “Merino wool with a water repellent shield, and grip for slippery streets.” Angle: Bad weather, no fuss. Product page: https://www.allbirds.com/products/womens-wool-runner-mizzles-light-grey-natural-white",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-02.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E13",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-03",
+   "title": "AB-03 as people see it",
+   "detail": "Headline: “Pack one pair” Primary text: “Tree Runner NZ was designed for all-day wear. Leave the second pair at home.” Angle: Travel light. Product page: https://www.allbirds.com/products/womens-tree-runner-nz-blizzard-soft-eucalyptus-blizzard-sole",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-03.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E14",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-04",
+   "title": "AB-04 as people see it",
+   "detail": "Headline: “Court style, commute pace” Primary text: “The Cruiser: a classic court shape, light enough for the whole day.” Angle: Smart enough for work. Product page: https://www.allbirds.com/products/mens-cruiser-rugged-beige",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-04.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E15",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-05",
+   "title": "AB-05 as people see it",
+   "detail": "Headline: “No laces. No plans” Primary text: “Slip on, head out. Light hemp canvas made for warm days on repeat.” Angle: Lazy summer. Product page: https://www.allbirds.com/products/mens-cruiser-canvas-slip-on-sea-spray-natural-white-sole",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-05.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E16",
+   "kind": "ad_image",
+   "sourceKey": "ad_image:AB-06",
+   "title": "AB-06 as people see it",
+   "detail": "Headline: “For days that change their mind” Primary text: “Dasher NZ. Fast when you want. Comfortable always.” Angle: Spontaneous days. Product page: https://www.allbirds.com/products/mens-dasher-nz-light-burnt-olive",
+   "url": null,
+   "imageUrl": "/ads/allbirds/AB-06.jpg",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E17",
+   "kind": "product",
+   "sourceKey": "product:mens-wool-runner-nz-shadow-blue-natural-white-sole",
+   "title": "Men's Wool Runner NZ - Shadow Blue (Natural White Sole)",
+   "detail": "$120.00. In stock. Rethinking a classic isn’t easy, but breaking new ground rarely is. The Wool Runner NZ manages both, combining the original Wool Runner’s DNA with next-level comfort and more refined styling, while nodding to our New Zealand roots.",
+   "url": "https://www.allbirds.com/products/mens-wool-runner-nz-shadow-blue-natural-white-sole",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12789M080-SHADOWBLUE_SIDE_TRANSPARENT.png?v=1793834185",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E18",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-runner-mizzles-natural-black-1",
+   "title": "Women's Wool Runner Mizzles - Natural Black (Natural Black Sole)",
+   "detail": "$111.50 (was $125.00). In stock. The Wool Runner Mizzle is our rain-ready sneaker that keeps your feet warm, cozy, and dry in unpredictable weather. Cozy ZQ Merino Wool is combined with our bio-based water repellent shield so you can walk comfortably in the rain. These shoes are great everyday shoes, with all condition traction to grip slippery surfaces.",
+   "url": "https://www.allbirds.com/products/womens-wool-runner-mizzles-natural-black-1",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/AB006YM_SHOE_ANGLE_GLOBAL_MENS_WOOL_RUNNER_MIZZLE2_NATURAL_BLACK_RUGGED_KHAKI.png?v=1776206836",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E19",
+   "kind": "product",
+   "sourceKey": "product:womens-superlight-wool-runners-natural-black",
+   "title": "Women's SuperLight Wool Runners - Natural Black (Blizzard Sole)",
+   "detail": "$96.00 (was $120.00). In stock. Lighter by nature. Meet the SuperLight Wool Runner – an everyday sneaker engineered with an ultralight upper and our new revolutionary SuperLight Foam technology for a barely-there feel, and light-as-air fit that’s our lightest and lowest carbon footprint to date. And we’re just getting started….",
+   "url": "https://www.allbirds.com/products/womens-superlight-wool-runners-natural-black",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A10561M080_Natural_Black_Blizzard_LEFT_7e4d4cf2-e0b4-4017-8f48-939a37865595.png?v=1781889545",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E2",
+   "kind": "event",
+   "sourceKey": "event:cmxyuvqzu00709rpih3fn6loq",
+   "title": "Account note, 1 Dec",
+   "detail": "Holiday sale started on selected styles. Wool Runner NZ was not included.",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E20",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-runner-up-mizzles-medium-grey",
+   "title": "Women's Wool Runner-up Mizzle - Medium Grey (Light Grey Sole)",
+   "detail": "$101.50 (was $145.00). In stock. The Wool Runner-up Mizzle is a wet-weather high top made with ZQ Merino wool and a bio-based water repellent shield, so your feet stay dry and cozy no matter what the weather is.",
+   "url": "https://www.allbirds.com/products/womens-wool-runner-up-mizzles-medium-grey",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/AB008UM_SHOE_LEFT_GLOBAL_MENS_WOOL_RUNNER-UP_MIZZLE_MEDIUM_LIGHT_GREY.png?v=1781886951",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E21",
+   "kind": "product",
+   "sourceKey": "product:womens-superlight-wool-runners-natural-black-light-grey",
+   "title": "Women's SuperLight Wool Runners - Natural Black (Light Grey Sole)",
+   "detail": "$84.00 (was $120.00). In stock. Lighter by nature. Meet the SuperLight Wool Runner – an everyday sneaker engineered with an ultralight upper and our new revolutionary SuperLight Foam technology for a barely-there feel, and light-as-air fit that’s our lightest and lowest carbon footprint to date. And we’re just getting started….",
+   "url": "https://www.allbirds.com/products/womens-superlight-wool-runners-natural-black-light-grey",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/products/SKU_SHOE_PROFILE_GLOBAL_MENS_SUPERLIGHT_WR_NATURAL_BLACK_LIGHT_GREY_ded33994-29a2-45d0-bc5f-9124d93098a8.png?v=1698105625",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E22",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-runner-mizzles-light-grey-natural-white",
+   "title": "Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1",
+   "detail": "$62.00 (was $125.00). Sold out. The Wool Runner Mizzle is our rain-ready sneaker that keeps your feet warm, cozy, and dry in unpredictable weather. Cozy ZQ Merino Wool is combined with our bio-based water repellent shield so you can walk comfortably in the rain. These shoes are great everyday shoes, with all condition traction to grip slippery surfaces.",
+   "url": "https://www.allbirds.com/products/womens-wool-runner-mizzles-light-grey-natural-white",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/AB006VM_SHOE_LEFT_GLOBAL_MENS_WOOL_RUNNER_MIZZLE2_LIGHT_GREY_NATURAL_WHITE_532196c4-7c69-4dba-a4ba-c1056eed1c9e.png?v=1797872416",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E23",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-runner-nz-natural-white",
+   "title": "Women's Wool Runner NZ - Natural White (Natural White Sole)",
+   "detail": "$88.00 (was $110.00). In stock. Rethinking a classic isn’t easy, but breaking new ground rarely is. The Wool Runner NZ manages both, combining the original Wool Runner’s DNA with next-level comfort and more refined styling, while nodding to our New Zealand roots.",
+   "url": "https://www.allbirds.com/products/womens-wool-runner-nz-natural-white",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12035_25Q3_Wool_Runner_NZ_Natural_White_Natural_White_Sole_PDP_LEFT_7b11b9eb-8dc9-49ac-b83a-b264a86a7d7c.png?v=1753734151",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E24",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-runner-nz-shadow-blue-natural-white-sole",
+   "title": "Women's Wool Runner NZ - Shadow Blue (Natural White Sole)",
+   "detail": "$120.00. In stock. Rethinking a classic isn’t easy, but breaking new ground rarely is. The Wool Runner NZ manages both, combining the original Wool Runner’s DNA with next-level comfort and more refined styling, while nodding to our New Zealand roots.",
+   "url": "https://www.allbirds.com/products/womens-wool-runner-nz-shadow-blue-natural-white-sole",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12799W-SHADOWBLUE_SIDE_TRANSPARENT.png?v=1793835066",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E25",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-slip-on-canvas",
+   "title": "Men's Canvas Cruiser Slip On - Anthracite (Natural White Sole)",
+   "detail": "$52.50 (was $75.00). In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12406_26Q1_Cruiser-Slip-On-Canvas-Anthracite-Natural-White-sole_PDP_LEFT.png?v=1768946698",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E26",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-slip-on-canvas-auburn",
+   "title": "Men's Canvas Cruiser Slip On - Auburn (Warm White Sole)",
+   "detail": "$75.00. In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-auburn",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12448_26Q1_Cruiser-Slip-On-Canvas-Auburn-Warm-White-Sole_PDP_LEFT.png?v=1768946729",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E27",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-slip-on-canvas-blizzard",
+   "title": "Men's Canvas Cruiser Slip On - Blizzard (Blizzard Sole)",
+   "detail": "$30.00 (was $75.00). In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-blizzard",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12697_26Q1_Cruiser-Slip-On-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946765",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E28",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-slip-on-canvas-deep-navy-stripes",
+   "title": "Men's Canvas Cruiser Slip On - Deep Navy Stripes (Blizzard Sole)",
+   "detail": "$75.00. In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-deep-navy-stripes",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12492_26Q1_Cruiser-Slip-On-Canvas-Stripes-Deep-Navy-Blizzard-Sole_PDP_LEFT.png?v=1774560014",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E29",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-slip-on-canvas-warm-white",
+   "title": "Men's Canvas Cruiser Slip On - Warm White (Natural White Sole)",
+   "detail": "$52.50 (was $75.00). In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-warm-white",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12364_26Q1_Cruiser-Slip-On-Canvas-Warm-White-Natural-White_PDP_LEFT.png?v=1768946797",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E3",
+   "kind": "event",
+   "sourceKey": "event:cmxyuvqzu006z9rpi9xt1xizg",
+   "title": "Account note, 8 Dec",
+   "detail": "Wool Runner Mizzle, Light Grey: most sizes sold out. The ad still points at it.",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E30",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-canvas-slip-on-sea-spray-natural-white-sole",
+   "title": "Men's Cruiser Canvas Slip On - Sea Spray (Natural White Sole)",
+   "detail": "$77.00 (was $110.00). In stock. Slip in and go. Cruiser Canvas Slip On keeps the classic Cruiser look, drops the laces, and turns up the ease. A breathable blend of hemp canvas and organic cotton makes it light, comfortable, and ready for warm-weather days on repeat.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-canvas-slip-on-sea-spray-natural-white-sole",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0005_43458c4f-246f-41b5-8016-db9cca7dae6d.png?v=1793829121",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E31",
+   "kind": "product",
+   "sourceKey": "product:mens-cruiser-rugged-beige",
+   "title": "Men's Cruiser - Rugged Beige (Rugged Beige Sole)",
+   "detail": "$84.00 (was $105.00). In stock. Inspired by a classic court style, this signature shoe delivers the right balance of style and comfort. Its lightweight build and supple softness make this your new pick for life on the go.",
+   "url": "https://www.allbirds.com/products/mens-cruiser-rugged-beige",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11838_25Q3_Cruiser_Rugged_Beige_Rugged_Beige_PDP_LEFT-2000x2000.png?v=1751901318",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E32",
+   "kind": "product",
+   "sourceKey": "product:womens-wool-cruiser-slip-on-rugged-beige",
+   "title": "Women's Wool Cruiser Slip On - Rugged Beige (Stony Cream Sole)",
+   "detail": "$80.00 (was $100.00). In stock. Inspired by our Wool Lounger, but reimagined through the lens of the Cruiser, this modern update to the classic slip on features an ultra comfy Merino wool and recycled nylon blend upper. Its easy style and all-day wearability make this a go-to choice for wherever your day might lead.",
+   "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-rugged-beige",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11845_25Q3_Wool_Cruiser_Slip_On_Rugged_Beige_Stony_Cream_Sole_PDP_LEFT_085d5695-f1d9-4ff4-95f2-e01a8e76ca5b.png?v=1753742151",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E33",
+   "kind": "product",
+   "sourceKey": "product:mens-canvas-runner-nz",
+   "title": "Men's Canvas Runner NZ - Deep Navy Stripes (Blizzard Sole)",
+   "detail": "$80.00 (was $100.00). In stock. ",
+   "url": "https://www.allbirds.com/products/mens-canvas-runner-nz",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12500_26Q1_Runner-NZ-Canvas-Stripes-Deep-Navy-Blizzard-Sole_PDP_LEFT.png?v=1774550585",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E34",
+   "kind": "product",
+   "sourceKey": "product:mens-runner-nz-jersey",
+   "title": "Men's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
+   "detail": "$88.00 (was $110.00). In stock. ",
+   "url": "https://www.allbirds.com/products/mens-runner-nz-jersey",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774551567",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E35",
+   "kind": "product",
+   "sourceKey": "product:mens-runner-nz-jersey-light-grey-verdant-green",
+   "title": "Men's Runner NZ Jersey - Light Grey/Verdant Green (Blizzard Sole)",
+   "detail": "$77.00 (was $110.00). In stock. ",
+   "url": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-verdant-green",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12554_26Q1_Runner-NZ-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1774551569",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E36",
+   "kind": "product",
+   "sourceKey": "product:mens-runner-nz-terralux",
+   "title": "Men's Runner NZ Terralux™ - Anthracite (Dark Anthracite Sole)",
+   "detail": "$108.00 (was $135.00). In stock. This elevated take on our bestselling sneaker features our new Terralux™ upper, a bio-fabricated leather alternative that looks and feels just like the real thing. Built to move, but ready for work, this is the Runner NZ you’ve been waiting for.",
+   "url": "https://www.allbirds.com/products/mens-runner-nz-terralux",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12422_26Q1_Runner-NZ-Terralux-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768955022",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E37",
+   "kind": "product",
+   "sourceKey": "product:mens-runner-nz-terralux-toasted-coconut",
+   "title": "Men's Runner NZ Terralux™ - Toasted Coconut (Natural White Sole)",
+   "detail": "$108.00 (was $135.00). In stock. This elevated take on our bestselling sneaker features our new Terralux™ upper, a bio-fabricated leather alternative that looks and feels just like the real thing. Built to move, but ready for work, this is the Runner NZ you’ve been waiting for.",
+   "url": "https://www.allbirds.com/products/mens-runner-nz-terralux-toasted-coconut",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12312_26Q1_Runner-NZ-Terralux-Toasted-Coconut-Natural-White_PDP_LEFT.png?v=1768955118",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E38",
+   "kind": "product",
+   "sourceKey": "product:mens-trail-runners-parchment-seagrass",
+   "title": "Men's Trail Runners - Parchment/Seagrass (Parchment Sole)",
+   "detail": "$145.00. In stock. The Trail Runner is a trail running shoe build to handle off-road terrain. With a durable outsole, stable upper, and strong traction, you'll have the protection you need to run free.",
+   "url": "https://www.allbirds.com/products/mens-trail-runners-parchment-seagrass",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12280_26Q1_Trail-Runner-Parchment-Seagrass-Parchment_PDP_LEFT.png?v=1774480540",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E39",
+   "kind": "product",
+   "sourceKey": "product:womens-kiwi-slipper-medium-grey",
+   "title": "Women's Kiwi Slipper - Medium Grey (Pebble Grey Sole)",
+   "detail": "$95.00. In stock. Forget everything you knew about what a slipper can be. This exceptionally cozy choice goes from the couch to the cafe with ease, cushioning your foot in cloud-like comfort no matter where the day might lead.",
+   "url": "https://www.allbirds.com/products/womens-kiwi-slipper-medium-grey",
+   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12153_25Q4_Kiwi-Slipper-Medium-Grey-Dark-Grey-Sole_PDP_LEFT.png?v=1761687927",
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E4",
+   "kind": "event",
+   "sourceKey": "event:cmxyuvqzu00719rpiujb9f6ce",
+   "title": "Account note, 14 Dec",
+   "detail": "Last order date for delivery before Christmas passed for standard shipping.",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E40",
+   "kind": "web",
+   "sourceKey": "web:https://www.neverendingvoyage.com/allbirds-review/#more like a pair of slippers",
+   "title": "Allbirds Wool Runners Review: Are They The Most Comfortable Shoes?",
+   "detail": "“more like a pair of slippers” Long-term reviewer of the original Wool Runner, describing how it feels from the first wear",
+   "url": "https://www.neverendingvoyage.com/allbirds-review/",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E41",
+   "kind": "web",
+   "sourceKey": "web:https://runrepeat.com/allbirds-wool-runners#almost felt like we were wearing slippers",
+   "title": "runrepeat.com",
+   "detail": "“almost felt like we were wearing slippers” Independent shoe testers on the original Wool Runner, using the same comparison as owners",
+   "url": "https://runrepeat.com/allbirds-wool-runners",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E42",
+   "kind": "web",
+   "sourceKey": "web:https://uk.giesswein.com/collections/wool-sneaker-men#Temperature regulating, no moisture, no odor",
+   "title": "Wool Sneaker Men",
+   "detail": "“Temperature regulating, no moisture, no odor” Rival wool sneaker brand's own page: the claim that is already taken",
+   "url": "https://uk.giesswein.com/collections/wool-sneaker-men",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E43",
+   "kind": "web",
+   "sourceKey": "web:https://settingmind.com/wool-runner-nz-review-is-it-any-better/#not the most comfortable shoes ever",
+   "title": "settingmind.com",
+   "detail": "“not the most comfortable shoes ever” Owner of the original reviewing the NZ after a week: a check on overclaiming comfort",
+   "url": "https://settingmind.com/wool-runner-nz-review-is-it-any-better/",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E44",
+   "kind": "web",
+   "sourceKey": "web:https://settingmind.com/wool-runner-nz-review-is-it-any-better/#much more cushioned",
+   "title": "settingmind.com",
+   "detail": "“much more cushioned” Owner of the original comparing the insole of the newer NZ version",
+   "url": "https://settingmind.com/wool-runner-nz-review-is-it-any-better/",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E45",
+   "kind": "reference",
+   "sourceKey": "reference:194387668",
+   "title": "Senior couple sitting on sofa and reading a book in living closeup",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Senior_couple_sitting_on_sofa_and_reading_a_book_in_living_closeup.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Senior_couple_sitting_on_sofa_and_reading_a_book_in_living_closeup.jpg/960px-Senior_couple_sitting_on_sofa_and_reading_a_book_in_living_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E46",
+   "kind": "reference",
+   "sourceKey": "reference:66314701",
+   "title": "Albert Edelfelt - Artist’s Wife Reading on the Sofa - A III 2022-41 - Finnish National Gallery",
+   "detail": "Photo by Albert Edelfelt. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Artist%E2%80%99s_Wife_Reading_on_the_Sofa_-_A_III_2022-41_-_Finnish_National_Gallery.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Albert_Edelfelt_-_Artist%E2%80%99s_Wife_Reading_on_the_Sofa_-_A_III_2022-41_-_Finnish_National_Gallery.jpg/960px-Albert_Edelfelt_-_Artist%E2%80%99s_Wife_Reading_on_the_Sofa_-_A_III_2022-41_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Albert Edelfelt",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E47",
+   "kind": "reference",
+   "sourceKey": "reference:174293840",
+   "title": "Young Girl Reading on Sofa - DPLA - 8866c1ebb9efd47e3eea050d43b8b394",
+   "detail": "Photo by Unknown creator. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Young_Girl_Reading_on_Sofa_-_DPLA_-_8866c1ebb9efd47e3eea050d43b8b394.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Young_Girl_Reading_on_Sofa_-_DPLA_-_8866c1ebb9efd47e3eea050d43b8b394.jpg/960px-Young_Girl_Reading_on_Sofa_-_DPLA_-_8866c1ebb9efd47e3eea050d43b8b394.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Unknown creator",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E48",
+   "kind": "reference",
+   "sourceKey": "reference:196605108",
+   "title": "Individual reading a book on a comfortable sofa in a modern living room",
+   "detail": "Photo by Shixart1985. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Individual_reading_a_book_on_a_comfortable_sofa_in_a_modern_living_room.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Individual_reading_a_book_on_a_comfortable_sofa_in_a_modern_living_room.jpg/960px-Individual_reading_a_book_on_a_comfortable_sofa_in_a_modern_living_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E49",
+   "kind": "web",
+   "sourceKey": "web:https://www.zappos.com/product/review/10005852/page/1/orderBy/best#daily driver for everything now",
+   "title": "Allbirds Wool Runner NZ Reviews | Zappos.com",
+   "detail": "“daily driver for everything now” Zappos customer who owns the Wool Runner NZ itself, on how widely they wear it",
+   "url": "https://www.zappos.com/product/review/10005852/page/1/orderBy/best",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E5",
+   "kind": "performance",
+   "sourceKey": "performance:AB-01",
+   "title": "AB-01 performance",
+   "detail": "Live for 77 days.\nFirst settled week: 8 Oct to 14 Oct, spend $3,011, impressions 233,603, 3-second hook rate 30.6%, CTR 1.92%, clicks 4,487, conversion rate 3.32%, purchases 149, cost per purchase $20.20, ROAS 5.98x, frequency 1.7.\nLatest week: 14 Dec to 20 Dec, spend $2,848, impressions 217,891, 3-second hook rate 15.5%, CTR 0.88%, clicks 1,920, conversion rate 2.86%, purchases 55, cost per purchase $51.78, ROAS 2.37x, frequency 4.6.\nChange: hook rate -49%, CTR -54%, conversion rate -14%, cost per purchase +156%, ROAS -60%, frequency +174%.\nWeek by week:\nweek from 5 Oct: CTR 1.94%, conversion rate 3.31%, frequency 1.6\nweek from 12 Oct: CTR 1.90%, conversion rate 3.10%, frequency 1.8\nweek from 19 Oct: CTR 1.84%, conversion rate 3.08%, frequency 2.2\nweek from 26 Oct: CTR 1.83%, conversion rate 2.95%, frequency 2.5\nweek from 2 Nov: CTR 1.70%, conversion rate 3.14%, frequency 2.8\nweek from 9 Nov: CTR 1.53%, conversion rate 3.23%, frequency 3.1\nweek from 16 Nov: CTR 1.26%, conversion rate 2.95%, frequency 3.4\nweek from 23 Nov: CTR 1.09%, conversion rate 2.94%, frequency 3.7\nweek from 30 Nov: CTR 0.94%, conversion rate 2.82%, frequency 4.0\nweek from 7 Dec: CTR 0.90%, conversion rate 2.94%, frequency 4.3\nweek from 14 Dec: CTR 0.88%, conversion rate 2.86%, frequency 4.6",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-01",
+    "ctr": [
+     0.019273158876391795,
+     0.019825315402745045,
+     0.01919147938506883,
+     0.020109527735249086,
+     0.02032458204712858,
+     0.01897742975587287,
+     0.01808066759388039,
+     0.018220106207654276,
+     0.019729373139823876,
+     0.019051209186336484,
+     0.018644957983193277,
+     0.01773685186329646,
+     0.01991883539967981,
+     0.0200889978073004,
+     0.018236229308893667,
+     0.018615944961554026,
+     0.019827163520470703,
+     0.01783009341075486,
+     0.01771659018217216,
+     0.018452701489858194,
+     0.018282467768956225,
+     0.018965764217160865,
+     0.01829583656581329,
+     0.018979404141467628,
+     0.01876710973317062,
+     0.018463642580351037,
+     0.01658169833668057,
+     0.018205257200352157,
+     0.018212085899783587,
+     0.017760880667309766,
+     0.01764781656576066,
+     0.016872489212914746,
+     0.017136808376723694,
+     0.01596120495857152,
+     0.015424305631792732,
+     0.016562935754854947,
+     0.016040329972502293,
+     0.015670966281964245,
+     0.015724047089816416,
+     0.014861816130851664,
+     0.013559129719456501,
+     0.014629258517034067,
+     0.014474491938871119,
+     0.012533368057816264,
+     0.012549675800041833,
+     0.012314308053166537,
+     0.01248713550600343,
+     0.0123748146803425,
+     0.01159556180653227,
+     0.011369189171580285,
+     0.011812929671109964,
+     0.010715295448119876,
+     0.010740728971368648,
+     0.010246994017650892,
+     0.010777676737058367,
+     0.010518332893695595,
+     0.009710556717769383,
+     0.009411217939408023,
+     0.009119256339354004,
+     0.00969794304774847,
+     0.009880154087601655,
+     0.009078716599607965,
+     0.009039627202971164,
+     0.008634787728135017,
+     0.009053001207066827,
+     0.008587249415178704,
+     0.009288326483057704,
+     0.009164782794647768,
+     0.00926074793401717,
+     0.008977939919056033,
+     0.008861597293719665,
+     0.008757135443694863,
+     0.009147776955673639,
+     0.008624641833810889,
+     0.009167607785823423,
+     0.008974071343867183,
+     0.008254230293025175
+    ],
+    "frequency": [
+     1.42,
+     1.48,
+     1.52,
+     1.56,
+     1.55,
+     1.66,
+     1.7,
+     1.68,
+     1.78,
+     1.83,
+     1.81,
+     1.89,
+     1.95,
+     1.96,
+     2.08,
+     2.03,
+     2.16,
+     2.22,
+     2.16,
+     2.3,
+     2.3,
+     2.34,
+     2.45,
+     2.42,
+     2.54,
+     2.52,
+     2.6,
+     2.65,
+     2.6,
+     2.76,
+     2.8,
+     2.73,
+     2.87,
+     2.83,
+     2.9,
+     3.04,
+     2.93,
+     3.01,
+     3.14,
+     3.12,
+     3.25,
+     3.21,
+     3.28,
+     3.3,
+     3.46,
+     3.32,
+     3.51,
+     3.43,
+     3.49,
+     3.5,
+     3.68,
+     3.66,
+     3.73,
+     3.78,
+     3.87,
+     3.82,
+     3.87,
+     3.9,
+     4.01,
+     4.02,
+     4.09,
+     4.12,
+     4.24,
+     4.21,
+     4.19,
+     4.43,
+     4.35,
+     4.34,
+     4.37,
+     4.41,
+     4.42,
+     4.5,
+     4.59,
+     4.6,
+     4.81,
+     4.62,
+     4.7
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E50",
+   "kind": "web",
+   "sourceKey": "web:https://runrepeat.com/uk/allbirds-wool-runners#almost felt like we were wearing slippers",
+   "title": "runrepeat.com",
+   "detail": "“almost felt like we were wearing slippers” Independent shoe testers on the original Wool Runner, using the same comparison as owners",
+   "url": "https://runrepeat.com/uk/allbirds-wool-runners",
+   "imageUrl": null,
+   "data": {
+    "isVerified": false
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E51",
+   "kind": "decision",
+   "sourceKey": "decision:cmxyvgqdl0001yypis8awcjdi",
+   "title": "Team decision on “Still on”",
+   "detail": "request changes: Many of our customers take their shoes off at the door, so shoes on the sofa will annoy them. Keep the idea that behaviour proves comfort, but move it out of the living room to a moment where keeping your shoes on is normal.",
+   "url": null,
+   "imageUrl": null,
+   "data": null
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E52",
+   "kind": "reference",
+   "sourceKey": "reference:176348031",
+   "title": "Feet on the seat Greater Anglia train London England",
+   "detail": "Photo by Acabashi. CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:Feet_on_the_seat_Greater_Anglia_train_London_England.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Feet_on_the_seat_Greater_Anglia_train_London_England.jpg/960px-Feet_on_the_seat_Greater_Anglia_train_London_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "Acabashi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E53",
+   "kind": "reference",
+   "sourceKey": "reference:149556652",
+   "title": "Selfish feet on a train seat",
+   "detail": "Photo by Colin McLaughlin. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Selfish_feet_on_a_train_seat.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Selfish_feet_on_a_train_seat.jpg/960px-Selfish_feet_on_a_train_seat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Colin McLaughlin",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E54",
+   "kind": "reference",
+   "sourceKey": "reference:30354840",
+   "title": "Nostalgia Train Returns (8269993082)",
+   "detail": "Photo by Metropolitan Transportation Authority of the State of New York. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Nostalgia_Train_Returns_(8269993082).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Nostalgia_Train_Returns_%288269993082%29.jpg/960px-Nostalgia_Train_Returns_%288269993082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E55",
+   "kind": "reference",
+   "sourceKey": "reference:112574554",
+   "title": "The-Problem-With-Transverse-Seats-Is-Feet-P1350896 (33706627625)",
+   "detail": "Photo by citytransportinfo. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:The-Problem-With-Transverse-Seats-Is-Feet-P1350896_(33706627625).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/The-Problem-With-Transverse-Seats-Is-Feet-P1350896_%2833706627625%29.jpg/960px-The-Problem-With-Transverse-Seats-Is-Feet-P1350896_%2833706627625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "citytransportinfo",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E56",
+   "kind": "reference",
+   "sourceKey": "reference:181844765",
+   "title": "Brekov Castle - Local castle museum, tourist shelter, seating and related ammenities for visitors, on the meadow beneath the castle hill summit, winter (January 2026)",
+   "detail": "Photo by ZemplinTemplar. CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:Brekov_Castle_-_Local_castle_museum,_tourist_shelter,_seating_and_related_ammenities_for_visitors,_on_the_meadow_beneath_the_castle_hill_summit,_winter_(January_2026).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Brekov_Castle_-_Local_castle_museum%2C_tourist_shelter%2C_seating_and_related_ammenities_for_visitors%2C_on_the_meadow_beneath_the_castle_hill_summit%2C_winter_%28January_2026%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "ZemplinTemplar",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E57",
+   "kind": "reference",
+   "sourceKey": "reference:130617899",
+   "title": "Fatigue at the British Museum, 13th July 2011",
+   "detail": "Photo by Jeremy Weate. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Fatigue_at_the_British_Museum,_13th_July_2011.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Fatigue_at_the_British_Museum%2C_13th_July_2011.jpg/960px-Fatigue_at_the_British_Museum%2C_13th_July_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Jeremy Weate",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E58",
+   "kind": "reference",
+   "sourceKey": "reference:114313828",
+   "title": "Visitors at Rainbow Falls (81ed2777ae39440093c9940acffecdc0)",
+   "detail": "Photo by NPS Staff. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Visitors_at_Rainbow_Falls_(81ed2777ae39440093c9940acffecdc0).JPG",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Visitors_at_Rainbow_Falls_%2881ed2777ae39440093c9940acffecdc0%29.JPG/960px-Visitors_at_Rainbow_Falls_%2881ed2777ae39440093c9940acffecdc0%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "NPS Staff",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E59",
+   "kind": "reference",
+   "sourceKey": "reference:50073648",
+   "title": "FT KSTBB 2010 VS Museum Treffen Bruno Rottenbach",
+   "detail": "Photo by TBB-Bilder. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:FT_KSTBB_2010_VS_Museum_Treffen_Bruno_Rottenbach.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/FT_KSTBB_2010_VS_Museum_Treffen_Bruno_Rottenbach.jpg/960px-FT_KSTBB_2010_VS_Museum_Treffen_Bruno_Rottenbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "TBB-Bilder",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E6",
+   "kind": "performance",
+   "sourceKey": "performance:AB-02",
+   "title": "AB-02 performance",
+   "detail": "Live for 56 days.\nFirst settled week: 29 Oct to 4 Nov, spend $2,307, impressions 177,732, 3-second hook rate 28.3%, CTR 1.72%, clicks 3,058, conversion rate 3.43%, purchases 105, cost per purchase $21.98, ROAS 2.83x, frequency 1.4.\nLatest week: 14 Dec to 20 Dec, spend $2,158, impressions 170,946, 3-second hook rate 26.9%, CTR 1.74%, clicks 2,974, conversion rate 0.81%, purchases 24, cost per purchase $89.92, ROAS 0.69x, frequency 2.2.\nChange: hook rate -5%, CTR +1%, conversion rate -76%, cost per purchase +309%, ROAS -76%, frequency +54%.\nWeek by week:\nweek from 26 Oct: CTR 1.76%, conversion rate 3.47%, frequency 1.3\nweek from 2 Nov: CTR 1.73%, conversion rate 3.45%, frequency 1.5\nweek from 9 Nov: CTR 1.73%, conversion rate 3.39%, frequency 1.6\nweek from 16 Nov: CTR 1.68%, conversion rate 3.61%, frequency 1.7\nweek from 23 Nov: CTR 1.73%, conversion rate 3.30%, frequency 1.8\nweek from 30 Nov: CTR 1.69%, conversion rate 3.45%, frequency 1.9\nweek from 7 Dec: CTR 1.68%, conversion rate 1.42%, frequency 2.1\nweek from 14 Dec: CTR 1.74%, conversion rate 0.81%, frequency 2.2",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-02",
+    "ctr": [
+     0.017591447604611274,
+     0.018390179825157404,
+     0.017909781152300134,
+     0.016347501167678656,
+     0.01823523089599828,
+     0.017087122323261955,
+     0.017595804077489213,
+     0.018269837928857082,
+     0.01640342685452109,
+     0.016472673083893833,
+     0.018642622151821615,
+     0.018597936393359094,
+     0.016757865937072503,
+     0.016399694889397406,
+     0.016299838953686984,
+     0.016486550445689044,
+     0.017865837671822916,
+     0.018461832791276066,
+     0.017000854109895474,
+     0.018039824625502375,
+     0.01703037744069072,
+     0.016515590147596224,
+     0.016403262221812653,
+     0.01680476678149148,
+     0.016360822462967058,
+     0.017935087946756557,
+     0.017303699146350843,
+     0.016339720540712758,
+     0.018079825658824003,
+     0.016739772625548294,
+     0.01805869074492099,
+     0.016348339247976396,
+     0.016567593480345158,
+     0.0172962501729625,
+     0.018245682505610303,
+     0.018152583252232048,
+     0.016254391879902047,
+     0.017203603018745437,
+     0.01699704765921552,
+     0.01601170398667046,
+     0.017779477130430626,
+     0.016201093991398387,
+     0.016418385761296485,
+     0.0174494386746836,
+     0.01690737697829283,
+     0.016637638646988726,
+     0.016641889659729105,
+     0.015930910158051398,
+     0.01789700848340527,
+     0.01754007929667299,
+     0.01725752508361204,
+     0.01825645457491628,
+     0.01697785681019518,
+     0.01603648109443283,
+     0.017743830787309046,
+     0.01797844398152341
+    ],
+    "frequency": [
+     1.34,
+     1.3,
+     1.29,
+     1.33,
+     1.36,
+     1.38,
+     1.37,
+     1.45,
+     1.47,
+     1.48,
+     1.47,
+     1.5,
+     1.46,
+     1.53,
+     1.52,
+     1.53,
+     1.53,
+     1.58,
+     1.59,
+     1.59,
+     1.6,
+     1.64,
+     1.65,
+     1.65,
+     1.65,
+     1.69,
+     1.71,
+     1.69,
+     1.76,
+     1.75,
+     1.76,
+     1.83,
+     1.83,
+     1.8,
+     1.8,
+     1.92,
+     1.84,
+     1.85,
+     1.9,
+     1.96,
+     1.99,
+     1.97,
+     2.04,
+     2.02,
+     1.97,
+     2.07,
+     2.09,
+     2.11,
+     2.1,
+     2.06,
+     2.13,
+     2.12,
+     2.17,
+     2.21,
+     2.23,
+     2.19
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E60",
+   "kind": "web",
+   "sourceKey": "web:https://en.wikipedia.org/wiki/Museum_fatigue#providing adequate seating in the galleries",
+   "title": "Museum fatigue - Wikipedia",
+   "detail": "“providing adequate seating in the galleries” Reference article on museum fatigue: museums use seating to help tired visitors",
+   "url": "https://en.wikipedia.org/wiki/Museum_fatigue",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E61",
+   "kind": "web",
+   "sourceKey": "web:https://www.aam-us.org/2018/10/19/where-the-seats-have-no-name-in-defense-of-museum-benches/#scarce throughout exhibition galleries",
+   "title": "Where the Seats Have No Name: In Defense of Museum Benches - American Alliance of Museums",
+   "detail": "“scarce throughout exhibition galleries” American Alliance of Museums article: visitors want benches and struggle to find them",
+   "url": "https://www.aam-us.org/2018/10/19/where-the-seats-have-no-name-in-defense-of-museum-benches/",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E62",
+   "kind": "reference",
+   "sourceKey": "reference:18951352",
+   "title": "Woman looking in a mirror, Crafts Museum, New Delhi",
+   "detail": "Photo by Yann (talk). CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:Woman_looking_in_a_mirror,_Crafts_Museum,_New_Delhi.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Woman_looking_in_a_mirror%2C_Crafts_Museum%2C_New_Delhi.jpg/960px-Woman_looking_in_a_mirror%2C_Crafts_Museum%2C_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "Yann (talk)",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E63",
+   "kind": "reference",
+   "sourceKey": "reference:8947755",
+   "title": "WLA metmuseum Camille Monet on a Garden Bench by Claude Monet",
+   "detail": "Photo by Claude Monet. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:WLA_metmuseum_Camille_Monet_on_a_Garden_Bench_by_Claude_Monet.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/WLA_metmuseum_Camille_Monet_on_a_Garden_Bench_by_Claude_Monet.jpg/960px-WLA_metmuseum_Camille_Monet_on_a_Garden_Bench_by_Claude_Monet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Claude Monet",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E64",
+   "kind": "reference",
+   "sourceKey": "reference:18277924",
+   "title": "Portrait of a Woman, oil painting by Edmond François Aman-Jean, 1891, Cleveland Museum of Art",
+   "detail": "Photo by Edmond Aman-Jean. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Woman,_oil_painting_by_Edmond_Fran%C3%A7ois_Aman-Jean,_1891,_Cleveland_Museum_of_Art.JPG",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Portrait_of_a_Woman%2C_oil_painting_by_Edmond_Fran%C3%A7ois_Aman-Jean%2C_1891%2C_Cleveland_Museum_of_Art.JPG/960px-Portrait_of_a_Woman%2C_oil_painting_by_Edmond_Fran%C3%A7ois_Aman-Jean%2C_1891%2C_Cleveland_Museum_of_Art.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Edmond Aman-Jean",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E65",
+   "kind": "reference",
+   "sourceKey": "reference:202357713",
+   "title": "Album of Chinese Watercolours – 1986.486 – Manchester Art Gallery – Leaf 05, detail of pavilion",
+   "detail": "Photo by DigitalAsianart. CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:Album_of_Chinese_Watercolours_%E2%80%93_1986.486_%E2%80%93_Manchester_Art_Gallery_%E2%80%93_Leaf_05,_detail_of_pavilion.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Album_of_Chinese_Watercolours_%E2%80%93_1986.486_%E2%80%93_Manchester_Art_Gallery_%E2%80%93_Leaf_05%2C_detail_of_pavilion.jpg/960px-Album_of_Chinese_Watercolours_%E2%80%93_1986.486_%E2%80%93_Manchester_Art_Gallery_%E2%80%93_Leaf_05%2C_detail_of_pavilion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "DigitalAsianart",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E66",
+   "kind": "reference",
+   "sourceKey": "reference:76166094",
+   "title": "Teisai Hokuba - Woman Looking at the Moon - 1985.260 - Cleveland Museum of Art",
+   "detail": "Photo by Teisai Hokuba. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Teisai_Hokuba_-_Woman_Looking_at_the_Moon_-_1985.260_-_Cleveland_Museum_of_Art.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Teisai_Hokuba_-_Woman_Looking_at_the_Moon_-_1985.260_-_Cleveland_Museum_of_Art.jpg/960px-Teisai_Hokuba_-_Woman_Looking_at_the_Moon_-_1985.260_-_Cleveland_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Teisai Hokuba",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E67",
+   "kind": "reference",
+   "sourceKey": "reference:68757557",
+   "title": "Helene Schjerfbeck - Shadow on the Wall II (Green Bench) - A-2002-454 - Finnish National Gallery",
+   "detail": "Photo by Helene Schjerfbeck. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Helene_Schjerfbeck_-_Shadow_on_the_Wall_II_(Green_Bench)_-_A-2002-454_-_Finnish_National_Gallery.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Helene_Schjerfbeck_-_Shadow_on_the_Wall_II_%28Green_Bench%29_-_A-2002-454_-_Finnish_National_Gallery.jpg/960px-Helene_Schjerfbeck_-_Shadow_on_the_Wall_II_%28Green_Bench%29_-_A-2002-454_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Helene Schjerfbeck",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E68",
+   "kind": "reference",
+   "sourceKey": "reference:164105787",
+   "title": "British (English) School - Cavalier with His Mount with a Woman Looking on - YORCM , DA1467 - York Castle Museum",
+   "detail": "Photo by anonymous. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:British_(English)_School_-_Cavalier_with_His_Mount_with_a_Woman_Looking_on_-_YORCM_,_DA1467_-_York_Castle_Museum.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/British_%28English%29_School_-_Cavalier_with_His_Mount_with_a_Woman_Looking_on_-_YORCM_%2C_DA1467_-_York_Castle_Museum.jpg/960px-British_%28English%29_School_-_Cavalier_with_His_Mount_with_a_Woman_Looking_on_-_YORCM_%2C_DA1467_-_York_Castle_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "anonymous",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E69",
+   "kind": "reference",
+   "sourceKey": "reference:34825449",
+   "title": "Martin Schongauer - Madonna und Kind in einem Garten (National Gallery, London)",
+   "detail": "Photo by Manner of Martin Schongauer. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Martin_Schongauer_-_Madonna_und_Kind_in_einem_Garten_(National_Gallery,_London).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Martin_Schongauer_-_Madonna_und_Kind_in_einem_Garten_%28National_Gallery%2C_London%29.jpg/960px-Martin_Schongauer_-_Madonna_und_Kind_in_einem_Garten_%28National_Gallery%2C_London%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Manner of Martin Schongauer",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E7",
+   "kind": "performance",
+   "sourceKey": "performance:AB-03",
+   "title": "AB-03 performance",
+   "detail": "Live for 49 days.\nFirst settled week: 5 Nov to 11 Nov, spend $1,859, impressions 141,323, 3-second hook rate 26.9%, CTR 1.66%, clicks 2,347, conversion rate 2.90%, purchases 68, cost per purchase $27.34, ROAS 3.55x, frequency 1.3.\nLatest week: 14 Dec to 20 Dec, spend $1,859, impressions 144,493, 3-second hook rate 25.3%, CTR 1.63%, clicks 2,356, conversion rate 3.01%, purchases 71, cost per purchase $26.18, ROAS 3.59x, frequency 1.9.\nChange: hook rate -6%, CTR -2%, conversion rate +4%, cost per purchase -4%, ROAS +1%, frequency +46%.\nWeek by week:\nweek from 2 Nov: CTR 1.64%, conversion rate 2.84%, frequency 1.2\nweek from 9 Nov: CTR 1.68%, conversion rate 2.97%, frequency 1.3\nweek from 16 Nov: CTR 1.66%, conversion rate 2.77%, frequency 1.4\nweek from 23 Nov: CTR 1.64%, conversion rate 2.76%, frequency 1.6\nweek from 30 Nov: CTR 1.65%, conversion rate 3.06%, frequency 1.7\nweek from 7 Dec: CTR 1.61%, conversion rate 3.07%, frequency 1.8\nweek from 14 Dec: CTR 1.63%, conversion rate 3.01%, frequency 1.9",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-03",
+    "ctr": [
+     0.01588725852422675,
+     0.016555560460906803,
+     0.016407525126707328,
+     0.01637296453267901,
+     0.016531241244045952,
+     0.01696507515473033,
+     0.016069091860769432,
+     0.016411598872331856,
+     0.016719005705692423,
+     0.01728395061728395,
+     0.01731867302156576,
+     0.016331773557207083,
+     0.016753698868581374,
+     0.016819349522563132,
+     0.01730378303336804,
+     0.016221775513066243,
+     0.01676987998027073,
+     0.016578638497652582,
+     0.017183770883054894,
+     0.016672658637425848,
+     0.01570466132556446,
+     0.016699361199134854,
+     0.016172914147521162,
+     0.01702909343660014,
+     0.016636738143023133,
+     0.015493685149537537,
+     0.015727766657134688,
+     0.017241379310344827,
+     0.017010495837857402,
+     0.015843429636533086,
+     0.016323554159421102,
+     0.01692531295419382,
+     0.01563834089785647,
+     0.01749211837689413,
+     0.01607398981156338,
+     0.016086755409364238,
+     0.015895443306252206,
+     0.017542972699696662,
+     0.015933646185747025,
+     0.016185301687160425,
+     0.015670148921982662,
+     0.015498433956150772,
+     0.01678050879363201,
+     0.015754488950276244,
+     0.016051364365971106,
+     0.01720604099244876,
+     0.016239850093691444,
+     0.016227095475701288,
+     0.016073530743457395
+    ],
+    "frequency": [
+     1.18,
+     1.22,
+     1.25,
+     1.24,
+     1.27,
+     1.24,
+     1.31,
+     1.32,
+     1.28,
+     1.31,
+     1.37,
+     1.35,
+     1.33,
+     1.39,
+     1.41,
+     1.45,
+     1.4,
+     1.41,
+     1.44,
+     1.47,
+     1.47,
+     1.52,
+     1.53,
+     1.57,
+     1.55,
+     1.55,
+     1.55,
+     1.61,
+     1.61,
+     1.6,
+     1.66,
+     1.65,
+     1.7,
+     1.73,
+     1.72,
+     1.72,
+     1.73,
+     1.79,
+     1.81,
+     1.74,
+     1.75,
+     1.76,
+     1.77,
+     1.85,
+     1.84,
+     1.9,
+     1.91,
+     1.94,
+     1.86
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E70",
+   "kind": "web",
+   "sourceKey": "web:https://www.zappos.com/product/review/9973584/page/2#I come home from being on my feet all day and I'm not tired or in pain!",
+   "title": "Allbirds Wool Runner Go Reviews | Zappos.com",
+   "detail": "“I come home from being on my feet all day and I'm not tired or in pain!” Teacher reviewing the Wool Runner Go, a sister model, on Zappos",
+   "url": "https://www.zappos.com/product/review/9973584/page/2",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E71",
+   "kind": "web",
+   "sourceKey": "web:https://us.giesswein.com/blogs/news/shoes-for-long-standing#4 comfortable shoes for long periods of standing",
+   "title": "4 comfortable shoes for long periods of standing",
+   "detail": "“4 comfortable shoes for long periods of standing” Rival wool sneaker brand already states standing comfort as a claim",
+   "url": "https://us.giesswein.com/blogs/news/shoes-for-long-standing",
+   "imageUrl": null,
+   "data": {
+    "isVerified": true
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E72",
+   "kind": "reference",
+   "sourceKey": "reference:176724756",
+   "title": "SZ 深圳 Shenzhen 福田 Futian 同心路 TongXin Road 深圳古代博物馆 Shenzhen Museum Ancient Art Museum visitor October 2025 N13P",
+   "detail": "Photo by LMSHO kadmsid CAERM. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E5%90%8C%E5%BF%83%E8%B7%AF_TongXin_Road_%E6%B7%B1%E5%9C%B3%E5%8F%A4%E4%BB%A3%E5%8D%9A%E7%89%A9%E9%A6%86_Shenzhen_Museum_Ancient_Art_Museum_visitor_October_2025_N13P.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E5%90%8C%E5%BF%83%E8%B7%AF_TongXin_Road_%E6%B7%B1%E5%9C%B3%E5%8F%A4%E4%BB%A3%E5%8D%9A%E7%89%A9%E9%A6%86_Shenzhen_Museum_Ancient_Art_Museum_visitor_October_2025_N13P.jpg/960px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E5%90%8C%E5%BF%83%E8%B7%AF_TongXin_Road_%E6%B7%B1%E5%9C%B3%E5%8F%A4%E4%BB%A3%E5%8D%9A%E7%89%A9%E9%A6%86_Shenzhen_Museum_Ancient_Art_Museum_visitor_October_2025_N13P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "LMSHO kadmsid CAERM",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E73",
+   "kind": "reference",
+   "sourceKey": "reference:190470586",
+   "title": "Installation view with visitors – United Art Zürich 2025, Joss Toledo Art Studio & Gallery",
+   "detail": "Photo by HonysTorresArt. CC BY 4.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Installation_view_with_visitors_%E2%80%93_United_Art_Z%C3%BCrich_2025,_Joss_Toledo_Art_Studio_%26_Gallery.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Installation_view_with_visitors_%E2%80%93_United_Art_Z%C3%BCrich_2025%2C_Joss_Toledo_Art_Studio_%26_Gallery.jpg/960px-Installation_view_with_visitors_%E2%80%93_United_Art_Z%C3%BCrich_2025%2C_Joss_Toledo_Art_Studio_%26_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "HonysTorresArt",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E74",
+   "kind": "reference",
+   "sourceKey": "reference:60930208",
+   "title": "Bench MET cdi44-143",
+   "detail": "Photo by Unknown creator. CC0: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Bench_MET_cdi44-143.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bench_MET_cdi44-143.jpg/960px-Bench_MET_cdi44-143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Unknown creator",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E75",
+   "kind": "reference",
+   "sourceKey": "reference:95480626",
+   "title": "Site of visitor accident, location of wood rack and truck. Ranger standing by wood rack. ; ZION Museum and Archives Image 107 04 (6c7d47559d7e490ca924e2640608249f)",
+   "detail": "Photo by Carl E. Jepson. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Site_of_visitor_accident,_location_of_wood_rack_and_truck._Ranger_standing_by_wood_rack._;_ZION_Museum_and_Archives_Image_107_04_(6c7d47559d7e490ca924e2640608249f).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Site_of_visitor_accident%2C_location_of_wood_rack_and_truck._Ranger_standing_by_wood_rack._%3B_ZION_Museum_and_Archives_Image_107_04_%286c7d47559d7e490ca924e2640608249f%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Carl E. Jepson",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E76",
+   "kind": "reference",
+   "sourceKey": "reference:198680663",
+   "title": "A Compendium of Clouds at the Art Gallery of Alberta",
+   "detail": "Photo by Yuet Man Lee. CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:A_Compendium_of_Clouds_at_the_Art_Gallery_of_Alberta.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/A_Compendium_of_Clouds_at_the_Art_Gallery_of_Alberta.jpg/960px-A_Compendium_of_Clouds_at_the_Art_Gallery_of_Alberta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "Yuet Man Lee",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E77",
+   "kind": "reference",
+   "sourceKey": "reference:14771544",
+   "title": "Renaissance gallery - Indianapolis Museum of Art - DSC00716",
+   "detail": "Photo by Daderot. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Renaissance_gallery_-_Indianapolis_Museum_of_Art_-_DSC00716.JPG",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Renaissance_gallery_-_Indianapolis_Museum_of_Art_-_DSC00716.JPG/960px-Renaissance_gallery_-_Indianapolis_Museum_of_Art_-_DSC00716.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Daderot",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E78",
+   "kind": "reference",
+   "sourceKey": "reference:130232540",
+   "title": "Portrait of a king - Deccani Painting -19th century",
+   "detail": "Photo by Natasha Khaitan. CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_king_-_Deccani_Painting_-19th_century.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Portrait_of_a_king_-_Deccani_Painting_-19th_century.jpg/960px-Portrait_of_a_king_-_Deccani_Painting_-19th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "Natasha Khaitan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E79",
+   "kind": "reference",
+   "sourceKey": "reference:19611027",
+   "title": "HKU 香港大學美術博物館 University Museum and Art Gallery UMAG hall visitors May-2012 Mr Yeung",
+   "detail": "Photo by Shaibariheis. CC BY-SA 3.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:HKU_%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%B8%E7%BE%8E%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8_University_Museum_and_Art_Gallery_UMAG_hall_visitors_May-2012_Mr_Yeung.JPG",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/HKU_%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%B8%E7%BE%8E%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8_University_Museum_and_Art_Gallery_UMAG_hall_visitors_May-2012_Mr_Yeung.JPG/960px-HKU_%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%B8%E7%BE%8E%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8_University_Museum_and_Art_Gallery_UMAG_hall_visitors_May-2012_Mr_Yeung.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "Shaibariheis",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E8",
+   "kind": "performance",
+   "sourceKey": "performance:AB-04",
+   "title": "AB-04 performance",
+   "detail": "Live for 46 days.\nFirst settled week: 8 Nov to 14 Nov, spend $1,618, impressions 122,663, 3-second hook rate 28.9%, CTR 1.58%, clicks 1,938, conversion rate 2.58%, purchases 50, cost per purchase $32.36, ROAS 2.59x, frequency 1.6.\nLatest week: 14 Dec to 20 Dec, spend $1,712, impressions 130,491, 3-second hook rate 22.4%, CTR 1.20%, clicks 1,570, conversion rate 2.74%, purchases 43, cost per purchase $39.81, ROAS 2.07x, frequency 3.1.\nChange: hook rate -22%, CTR -24%, conversion rate +6%, cost per purchase +23%, ROAS -20%, frequency +98%.\nWeek by week:\nweek from 5 Nov: CTR 1.61%, conversion rate 2.60%, frequency 1.4\nweek from 12 Nov: CTR 1.54%, conversion rate 2.61%, frequency 1.7\nweek from 19 Nov: CTR 1.51%, conversion rate 2.52%, frequency 2.0\nweek from 26 Nov: CTR 1.41%, conversion rate 2.66%, frequency 2.3\nweek from 3 Dec: CTR 1.29%, conversion rate 2.60%, frequency 2.6\nweek from 10 Dec: CTR 1.20%, conversion rate 2.75%, frequency 2.9\nweek from 17 Dec: CTR 1.22%, conversion rate 2.75%, frequency 3.2",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-04",
+    "ctr": [
+     0.016711858779259587,
+     0.01622540434737818,
+     0.016320084232692815,
+     0.015526647083508182,
+     0.014670958889651168,
+     0.016462173993464457,
+     0.01662215924573546,
+     0.014756517461878997,
+     0.016715660845005476,
+     0.015993816517034305,
+     0.014904291072037407,
+     0.015680017605633804,
+     0.015499514041638959,
+     0.014617044228694713,
+     0.014866448707667634,
+     0.014952914227538814,
+     0.015550730590927762,
+     0.015496284348176738,
+     0.014291425144913052,
+     0.015739931073504448,
+     0.014981061676748262,
+     0.015601083245025314,
+     0.014490367199077885,
+     0.014537807442625948,
+     0.01400727780270176,
+     0.014169171318162302,
+     0.012780082987551867,
+     0.012705353977071268,
+     0.013054698173354248,
+     0.01368800221668052,
+     0.013290831487384516,
+     0.01284962328413665,
+     0.013084010249141362,
+     0.012162675788673508,
+     0.01223128243143069,
+     0.01293790984817156,
+     0.011722272317403066,
+     0.01175118817569332,
+     0.012283159142333801,
+     0.01144444967738897,
+     0.012212688670382664,
+     0.011866581141757537,
+     0.011999575236274823,
+     0.011924756466241183,
+     0.012287945873339635,
+     0.012594175193972788
+    ],
+    "frequency": [
+     1.26,
+     1.34,
+     1.4,
+     1.44,
+     1.5,
+     1.47,
+     1.58,
+     1.64,
+     1.65,
+     1.68,
+     1.73,
+     1.72,
+     1.79,
+     1.81,
+     1.88,
+     1.98,
+     1.93,
+     2.06,
+     2.02,
+     2.16,
+     2.13,
+     2.18,
+     2.18,
+     2.24,
+     2.36,
+     2.37,
+     2.44,
+     2.46,
+     2.49,
+     2.54,
+     2.61,
+     2.57,
+     2.62,
+     2.76,
+     2.77,
+     2.82,
+     2.78,
+     2.82,
+     2.9,
+     3.02,
+     3,
+     3,
+     3.11,
+     3.11,
+     3.19,
+     3.3
+    ]
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E80",
+   "kind": "reference",
+   "sourceKey": "reference:146823527",
+   "title": "Cape Town (ZA), Iziko South African National Gallery -- 2024 -- 3454",
+   "detail": "Photo by Dietmar Rabich. CC BY-SA 4.0: Using it means releasing the ad under the same licence. Treat as a reference.",
+   "url": "https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA),_Iziko_South_African_National_Gallery_--_2024_--_3454.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cape_Town_%28ZA%29%2C_Iziko_South_African_National_Gallery_--_2024_--_3454.jpg/960px-Cape_Town_%28ZA%29%2C_Iziko_South_African_National_Gallery_--_2024_--_3454.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "share_alike",
+    "creator": "Dietmar Rabich",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E81",
+   "kind": "reference",
+   "sourceKey": "reference:95506456",
+   "title": "Award recipients standing in front of Mission 66 Visitor Center and Museum- Emil Justet awarded $300 for extraordinary (e5347ef17d864ca7996d0ce541d917b7)",
+   "detail": "Photo by Carl E. Jepson. Public domain: Can appear in the ad without credit.",
+   "url": "https://commons.wikimedia.org/wiki/File:Award_recipients_standing_in_front_of_Mission_66_Visitor_Center_and_Museum-_Emil_Justet_awarded_$300_for_extraordinary_(e5347ef17d864ca7996d0ce541d917b7).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Award_recipients_standing_in_front_of_Mission_66_Visitor_Center_and_Museum-_Emil_Justet_awarded_%24300_for_extraordinary_%28e5347ef17d864ca7996d0ce541d917b7%29.jpg/960px-Award_recipients_standing_in_front_of_Mission_66_Visitor_Center_and_Museum-_Emil_Justet_awarded_%24300_for_extraordinary_%28e5347ef17d864ca7996d0ce541d917b7%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "free_to_use",
+    "creator": "Carl E. Jepson",
+    "licence": "Public domain",
+    "licenceUrl": null
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E82",
+   "kind": "reference",
+   "sourceKey": "reference:204823431",
+   "title": "Museo Pacha Moma - Visitors in the Art Gallery - Irapuato",
+   "detail": "Photo by Fernando Barba. CC BY 4.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Museo_Pacha_Moma_-_Visitors_in_the_Art_Gallery_-_Irapuato.jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Museo_Pacha_Moma_-_Visitors_in_the_Art_Gallery_-_Irapuato.jpg/960px-Museo_Pacha_Moma_-_Visitors_in_the_Art_Gallery_-_Irapuato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Fernando Barba",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E83",
+   "kind": "reference",
+   "sourceKey": "reference:65063003",
+   "title": "Birmingham Museum & Art Gallery - Edwardian Tea Room - iron objects (7103411333)",
+   "detail": "Photo by Elliott Brown from Birmingham, United Kingdom. CC BY 2.0: Can appear in the ad if the creator is credited.",
+   "url": "https://commons.wikimedia.org/wiki/File:Birmingham_Museum_%26_Art_Gallery_-_Edwardian_Tea_Room_-_iron_objects_(7103411333).jpg",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Birmingham_Museum_%26_Art_Gallery_-_Edwardian_Tea_Room_-_iron_objects_%287103411333%29.jpg/960px-Birmingham_Museum_%26_Art_Gallery_-_Edwardian_Tea_Room_-_iron_objects_%287103411333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "data": {
+    "rights": "credit_required",
+    "creator": "Elliott Brown from Birmingham, United Kingdom",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
+  {
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "ref": "E9",
+   "kind": "performance",
+   "sourceKey": "performance:AB-05",
+   "title": "AB-05 performance",
+   "detail": "Live for 91 days.\nFirst settled week: 24 Sept to 30 Sept, spend $637.22, impressions 49,518, 3-second hook rate 27.0%, CTR 1.80%, clicks 889, conversion rate 2.59%, purchases 23, cost per purchase $27.71, ROAS 2.75x, frequency 1.3.\nLatest week: 14 Dec to 20 Dec, spend $604.04, impressions 46,670, 3-second hook rate 20.3%, CTR 0.94%, clicks 438, conversion rate 1.14%, purchases 5, cost per purchase $120.81, ROAS 0.64x, frequency 1.6.\nChange: hook rate -25%, CTR -48%, conversion rate -56%, cost per purchase +336%, ROAS -77%, frequency +20%.\nWeek by week:\nweek from 21 Sept: CTR 1.79%, conversion rate 2.71%, frequency 1.3\nweek from 28 Sept: CTR 1.84%, conversion rate 2.76%, frequency 1.3\nweek from 5 Oct: CTR 1.80%, conversion rate 2.67%, frequency 1.3\nweek from 12 Oct: CTR 1.69%, conversion rate 2.58%, frequency 1.4\nweek from 19 Oct: CTR 1.65%, conversion rate 2.31%, frequency 1.4\nweek from 26 Oct: CTR 1.64%, conversion rate 2.51%, frequency 1.4\nweek from 2 Nov: CTR 1.44%, conversion rate 2.14%, frequency 1.5\nweek from 9 Nov: CTR 1.30%, conversion rate 2.10%, frequency 1.5\nweek from 16 Nov: CTR 1.15%, conversion rate 1.60%, frequency 1.5\nweek from 23 Nov: CTR 1.04%, conversion rate 1.75%, frequency 1.5\nweek from 30 Nov: CTR 0.99%, conversion rate 1.21%, frequency 1.6\nweek from 7 Dec: CTR 0.97%, conversion rate 1.30%, frequency 1.5\nweek from 14 Dec: CTR 0.94%, conversion rate 1.14%, frequency 1.6",
+   "url": null,
+   "imageUrl": null,
+   "data": {
+    "ad": "AB-05",
+    "ctr": [
+     0.017795778105056455,
+     0.019058582757738553,
+     0.017070979335130278,
+     0.017585692995529062,
+     0.017503513478983008,
+     0.016969285593076533,
+     0.01875094510812037,
+     0.01785954075466631,
+     0.018722018722018723,
+     0.018153323756040226,
+     0.01830084808808213,
+     0.018728567660247955,
+     0.0190547824996866,
+     0.017487834549878345,
+     0.01876876876876877,
+     0.017767137096774195,
+     0.017063957274977205,
+     0.017469954156857887,
+     0.017857142857142856,
+     0.018687924725561945,
+     0.018358367470793505,
+     0.016464959189417393,
+     0.016649008627213562,
+     0.01656524678837052,
+     0.01658670322138451,
+     0.017296434273549762,
+     0.01683402244536326,
+     0.01812382195157315,
+     0.01690340909090909,
+     0.016756896107244134,
+     0.01679813029506281,
+     0.016370890081166597,
+     0.01564806613522291,
+     0.017171988194258116,
+     0.015475313190862197,
+     0.016398117781263367,
+     0.016696217494089834,
+     0.016857314870559904,
+     0.015363759602349751,
+     0.016051364365971106,
+     0.016648013430330164,
+     0.016437579708091257,
+     0.01487603305785124,
+     0.01438528844727866,
+     0.01455386289445049,
+     0.013886879791696803,
+     0.014927579071829736,
+     0.015052455526835944,
+     0.013515286707781132,
+     0.01386274174225569,
+     0.014084507042253521,
+     0.012828904306846446,
+     0.013820492454328832,
+     0.012274704785581106,
+     0.011859768017724488,
+     0.012853143293458895,
+     0.011953892130354348,
+     0.012616109801746846,
+     0.011650485436893204,
+     0.011423278789749922,
+     0.010685011709601873,
+     0.010970048070997164,
+     0.011042097998619738,
+     0.010556232237109216,
+     0.011087803416242133,
+     0.011073515841279606,
+     0.010896057347670251,
+     0.009871534820824882,
+     0.009888751545117428,
+     0.009749303621169917,
+     0.010098215520818923,
+     0.010486177311725452,
+     0.009971098265895954,
+     0.009292260692464359,
+     0.009715883998233475,
+     0.010292524377031419,
+     0.009779304876437162,
+     0.010351153039832285,
+     0.009553158705701078,
+     0.01015942482025633,
+     0.009145868857541466,
+     0.009906291834002677,
+     0.008905109489051094,
+     0.009500459699662888,
+     0.009805256707067956,
+     0.009638196915776987,
+     0.009783071033602722,
+     0.008982035928143712,
+     0.008769080870412472,
+     0.009113001215066828,
+     0.009495743287491814
+    ],
+    "frequency": [
+     1.26,
+     1.32,
+     1.31,
+     1.3,
+     1.32,
+     1.33,
+     1.35,
+     1.31,
+     1.36,
+     1.32,
+     1.3,
+     1.34,
+     1.34,
+     1.36,
+     1.38,
+     1.35,
+     1.34,
+     1.36,
+     1.32,
+     1.35,
+     1.34,
+     1.35,
+     1.4,
+     1.35,
+     1.38,
+     1.42,
+     1.42,
+     1.39,
+     1.4,
+     1.37,
+     1.43,
+     1.44,
+     1.44,
+     1.45,
+     1.37,
+     1.45,
+     1.45,
+     1.44,
+     1.43,
+     1.44,
+     1.41,
+     1.44,
+     1.48,
+     1.45,
+     1.49,
+     1.48,
+     1.45,
+     1.45,
+     1.46,
+     1.44,
+     1.51,
+     1.5,
+     1.49,
+     1.45,
+     1.51,
+     1.51,
+     1.52,
+     1.5,
+     1.51,
+     1.49,
+     1.51,
+     1.54,
+     1.47,
+     1.51,
+     1.54,
+     1.53,
+     1.48,
+     1.48,
+     1.57,
+     1.49,
+     1.58,
+     1.54,
+     1.58,
+     1.54,
+     1.57,
+     1.5,
+     1.56,
+     1.52,
+     1.52,
+     1.56,
+     1.52,
+     1.58,
+     1.57,
+     1.54,
+     1.56,
+     1.63,
+     1.62,
+     1.55,
+     1.58,
+     1.57,
+     1.61
+    ]
+   }
+  }
+ ],
+ "diagnoses": [
+  {
+   "id": "cmxyv9qr20001yipix6lttx2b",
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "createdAt": "2026-12-22T15:36:39.854Z",
+   "content": {
+    "ad": "AB-01",
+    "verdict": "worn_out",
+    "headline": "Worn out: the same people have seen it too often and stopped clicking.",
+    "nextStep": "Replace this creative first. Keep the product, change the argument and the picture, and wind this ad down as the new one starts.",
+    "ruledOut": "Being left out of the 1 Dec sale is the best rival explanation. But CTR was already down to 1.09% in the week from 23 Nov, before the sale, and conversion barely moved after it.",
+    "reasoning": [
+     {
+      "text": "CTR fell from 1.92% in the first settled week to 0.88% in the latest, and the 3-second hook rate fell from 30.6% to 15.5%.",
+      "evidence": [
+       "E5"
+      ]
+     },
+     {
+      "text": "Frequency rose from 1.7 to 4.6 over the same period, and CTR slid as it climbed.",
+      "evidence": [
+       "E5"
+      ]
+     },
+     {
+      "text": "Conversion rate slipped only from 3.32% to 2.86%, so most of the damage happens before the click.",
+      "evidence": [
+       "E5"
+      ]
+     },
+     {
+      "text": "The picture is a cut-out shoe on flat blue, and the copy says \"Same wool comfort you know\", which I read as speaking mainly to people who already know the shoe.",
+      "evidence": [
+       "E11"
+      ]
+     }
+    ],
+    "confidence": "high"
+   },
+   "ad": "AB-01"
+  },
+  {
+   "id": "cmxyv9tlh0002yipii68yayv3",
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "createdAt": "2026-12-22T15:36:43.541Z",
+   "content": {
+    "ad": "AB-02",
+    "verdict": "other_cause",
+    "headline": "Not tired: people still click, but the shoe it sells is sold out.",
+    "nextStep": "Pause today. Restart the same idea with the in-stock Natural Black Mizzle in the picture and in the link, after checking its sizes.",
+    "ruledOut": "Creative fatigue would show in fewer clicks. Hook rate is down only 5% and CTR is up 1%, with frequency at a modest 2.2.",
+    "reasoning": [
+     {
+      "text": "CTR held at 1.74% in the latest week against 1.72% in the first settled week.",
+      "evidence": [
+       "E6"
+      ]
+     },
+     {
+      "text": "Conversion rate dropped from 3.45% in the week from 30 Nov to 1.42% in the week from 7 Dec, then to 0.81%.",
+      "evidence": [
+       "E6"
+      ]
+     },
+     {
+      "text": "Most sizes of the Light Grey Mizzle sold out on 8 Dec and the ad still points at it.",
+      "evidence": [
+       "E3"
+      ]
+     },
+     {
+      "text": "The store catalogue now lists the Light Grey Mizzle as sold out, while the Natural Black Mizzle is in stock.",
+      "evidence": [
+       "E22",
+       "E18"
+      ]
+     }
+    ],
+    "confidence": "high"
+   },
+   "ad": "AB-02"
+  },
+  {
+   "id": "cmxyv9vx20003yipidm2k7w8c",
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "createdAt": "2026-12-22T15:36:46.550Z",
+   "content": {
+    "ad": "AB-03",
+    "verdict": "healthy",
+    "headline": "Healthy: clicks, sales and return have held steady since launch.",
+    "nextStep": "Leave it running. Look again if frequency climbs and CTR starts to fall with it.",
+    "ruledOut": "Early fatigue is possible because hook rate is down 6%, but CTR has moved only 2% and conversion has improved.",
+    "reasoning": [
+     {
+      "text": "CTR is 1.63% against 1.66% in the first settled week, and conversion rate is 3.01% against 2.90%.",
+      "evidence": [
+       "E7"
+      ]
+     },
+     {
+      "text": "ROAS is 3.59x against 3.55x, with frequency still at 1.9.",
+      "evidence": [
+       "E7"
+      ]
+     },
+     {
+      "text": "The suitcase outline gives the shoe one clear job, packing a single pair, which may help it hold attention.",
+      "evidence": [
+       "E13"
+      ]
+     }
+    ],
+    "confidence": "high"
+   },
+   "ad": "AB-03"
+  },
+  {
+   "id": "cmxyv9ykz0004yipikixpex3n",
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "createdAt": "2026-12-22T15:36:50.003Z",
+   "content": {
+    "ad": "AB-04",
+    "verdict": "wearing_out",
+    "headline": "Wearing out: clicks are sliding as the same people see it more often.",
+    "nextStep": "Second in the queue for a new creative. Until then, limit how often the same people see it.",
+    "ruledOut": "A stock or price problem would hurt conversion. Conversion is up 6%, and the shoe is in stock at a reduced price.",
+    "reasoning": [
+     {
+      "text": "CTR fell from 1.58% in the first settled week to 1.20% in the latest, and hook rate fell from 28.9% to 22.4%.",
+      "evidence": [
+       "E8"
+      ]
+     },
+     {
+      "text": "Frequency rose from 1.6 to 3.1 over the same period.",
+      "evidence": [
+       "E8"
+      ]
+     },
+     {
+      "text": "Conversion rate rose slightly, from 2.58% to 2.74%, so the product and page still do their job.",
+      "evidence": [
+       "E8"
+      ]
+     },
+     {
+      "text": "ROAS is 2.07x, down from 2.59x, a smaller fall than the one on AB-01.",
+      "evidence": [
+       "E8",
+       "E5"
+      ]
+     }
+    ],
+    "confidence": "medium"
+   },
+   "ad": "AB-04"
+  },
+  {
+   "id": "cmxyva1ff0005yipis7fy4hln",
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "createdAt": "2026-12-22T15:36:53.691Z",
+   "content": {
+    "ad": "AB-05",
+    "verdict": "other_cause",
+    "headline": "Wrong season: a warm-weather canvas shoe is being advertised in December.",
+    "nextStep": "Pause until warm weather returns, then bring the same ad back before judging the creative.",
+    "ruledOut": "Fatigue would normally come with high frequency, and this is at 1.6. Stock is not the reason either: the shoe is in stock and marked down from $110.00 to $77.00.",
+    "reasoning": [
+     {
+      "text": "CTR fell from 1.80% to 0.94% and conversion rate fell from 2.59% to 1.14%, so interest dropped both before and after the click.",
+      "evidence": [
+       "E9"
+      ]
+     },
+     {
+      "text": "Frequency only moved from 1.3 to 1.6, too low for overexposure to be the likely cause.",
+      "evidence": [
+       "E9"
+      ]
+     },
+     {
+      "text": "The ad promises \"warm days on repeat\" on a sunny yellow background.",
+      "evidence": [
+       "E15"
+      ]
+     },
+     {
+      "text": "The product page describes a breathable canvas shoe ready for warm-weather days.",
+      "evidence": [
+       "E30"
+      ]
+     }
+    ],
+    "confidence": "high"
+   },
+   "ad": "AB-05"
+  },
+  {
+   "id": "cmxyva3kb0006yipi1uxttqmc",
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "createdAt": "2026-12-22T15:36:56.459Z",
+   "content": {
+    "ad": "AB-06",
+    "verdict": "too_early",
+    "headline": "Too early to judge: a strong start, but only nine days of data.",
+    "nextStep": "Leave it alone and read it again once it has 17 days of data.",
+    "ruledOut": "It is tempting to call it a winner, but new ads often look good before people have seen them repeatedly. AB-01 also began with a CTR near 1.9%.",
+    "reasoning": [
+     {
+      "text": "It has been live for 9 days, and a before-and-after comparison needs 17.",
+      "evidence": [
+       "E10"
+      ]
+     },
+     {
+      "text": "So far CTR is 2.02%, conversion rate is 2.58% and ROAS is 3.80x.",
+      "evidence": [
+       "E10"
+      ]
+     },
+     {
+      "text": "Frequency is 1.2, so most people have seen it only about once.",
+      "evidence": [
+       "E10"
+      ]
+     }
+    ],
+    "confidence": "medium"
+   },
+   "ad": "AB-06"
+  }
+ ],
+ "dossiers": [
+  {
+   "id": "cmxyvbgwl0007yipiu4ocf4fd",
+   "number": 1,
+   "status": "awaiting_review",
+   "createdAt": "2026-12-22T15:38:00.405Z"
+  }
+ ],
+ "versions": [
+  {
+   "id": "cmxyvbgwl0008yipibyof45ou",
+   "dossierId": "cmxyvbgwl0007yipiu4ocf4fd",
+   "runId": "cmxyv6at10000yipic9m6bb0a",
+   "number": 1,
+   "content": {
+    "test": {
+     "metric": "CTR over 17 days, with conversion rate as a check",
+     "decision": "If the new line does not beat the old one on CTR, the thesis is wrong: keep the picture and drop the argument. If CTR wins but conversion falls below 2.86%, check the product page before spending more.",
+     "hypothesis": "With the same room picture and new audiences, \"Home since six. Shoes still on.\" will earn a higher CTR than \"The original, rethought.\" This tests the argument, not just the change of picture."
+    },
+    "proof": [
+     {
+      "text": "AB-01 has run out of attention, not buyers: CTR fell from 1.92% to 0.88%, while conversion rate only eased from 3.32% to 2.86%.",
+      "evidence": [
+       "E5"
+      ]
+     },
+     {
+      "text": "Its line \"Same wool comfort you know\" asks the reader to know the shoe already. My inference is that this leaves newcomers with no reason to care.",
+      "evidence": [
+       "E11"
+      ]
+     },
+     {
+      "text": "A reviewer of the original Wool Runner said it felt \"more like a pair of slippers\", which points to the home as a natural place to show it.",
+      "evidence": [
+       "E40"
+      ]
+     },
+     {
+      "text": "A customer reviewing the Wool Runner NZ itself calls it a \"daily driver for everything now\", which suggests a shoe that does not get changed between tasks.",
+      "evidence": [
+       "E49"
+      ]
+     },
+     {
+      "text": "A rival wool sneaker brand already lists \"no odor\" as a feature, so another promise about wool's properties would be less distinctive.",
+      "evidence": [
+       "E42"
+      ]
+     },
+     {
+      "text": "All six current ads show a cut-out shoe on a plain graphic background, so a lived-in room with a person in it would look new in this account.",
+      "evidence": [
+       "E11",
+       "E12",
+       "E13",
+       "E14",
+       "E15",
+       "E16"
+      ]
+     }
+    ],
+    "risks": [
+     "Many homes are shoes-off. Some people will find this unhygienic, and comments may say so. Keep the shoes clean and off the cushions.",
+     "Customer evidence is thin: one verified comment on the NZ and one on the original. Neither says they forgot to take the shoes off.",
+     "It could read as a slipper ad and make the shoe seem too soft for outdoors. The coat, bag and hallway must be easy to see.",
+     "The shoe is $120.00 while the Natural White version is $88.00. Some buyers may switch colour or wait for a discount."
+    ],
+    "story": {
+     "hook": "A woman is settled on the sofa for the night. Something is slightly off: she still has her shoes on.",
+     "turn": "Her coat is on the hook and her bag is on the floor. She has been home for hours and has not noticed.",
+     "payoff": "Nobody has to say the shoe is comfortable. The viewer works it out, then sees that it is a wool sneaker she could also wear outside."
+    },
+    "title": "Still on",
+    "thesis": "People discount any brand that says its shoes are comfortable. They believe behaviour. Most of us shed our shoes soon after getting home, so a woman who has not bothered hours later proves comfort to someone who has never worn the Wool Runner.",
+    "audience": {
+     "who": "Women who have heard of wool sneakers but never owned a pair, and who wear shoes indoors at least some of the time.",
+     "moment": "On the sofa in the evening in early January, scrolling, with the day's shoes already kicked off.",
+     "tension": "She wants one shoe that is easy at home and presentable outside. She has heard every shoe brand promise comfort, so she no longer listens."
+    },
+    "variants": [
+     {
+      "visual": "Portrait 4:5. A woman reads on a dark sofa at night, legs stretched to a low wooden stool, ankles crossed. Shadow Blue Wool Runner NZ shoes are sharp in the lower third, close enough to see the wool texture and cream sole. Her face is out of frame. Behind her, a coat hangs on a hook and a bag sits on the floor. One warm lamp. The words sit in the dark wall area at the top.",
+      "channel": "meta_feed",
+      "headline": "The pair you forget to take off",
+      "imageText": "Home since six. Shoes still on.",
+      "primaryText": "Coat off. Bag down. The wool shoes never came up. Meet the Wool Runner NZ."
+     },
+     {
+      "frames": [
+       {
+        "text": "6:04. Coat off.",
+        "visual": "Fixed camera at floor height in a hallway. A coat goes onto a hook. Blue wool shoes cross the frame and walk past the shoe rack without stopping.",
+        "seconds": 2
+       },
+       {
+        "text": "7:30. Dinner on.",
+        "visual": "Same floor height, now in the kitchen. The shoes shift from one foot to the other at the stove. Steam and warm light above, no face.",
+        "seconds": 2
+       },
+       {
+        "text": "9:15. Oh. Shoes.",
+        "visual": "Feet up on a low stool by the sofa. The toes stop moving as she notices. A short pause, then she crosses her ankles and leaves them on.",
+        "seconds": 3
+       },
+       {
+        "text": "Wool Runner NZ. Still on.",
+        "visual": "Hold on the same shot, moving closer until the wool texture and cream sole fill the lower half. Leave clear space at the bottom for the link.",
+        "seconds": 3
+       }
+      ],
+      "channel": "meta_story"
+     }
+    ],
+    "territory": {
+     "name": "The unplanned evening",
+     "avoid": "Plain studio backgrounds, smiles to camera, blankets and mugs arranged for a catalogue, muddy soles, shoes on the sofa cushions, and any wording about being the most comfortable.",
+     "direction": "A real, slightly untidy living room after dark. One warm lamp from the side, deep soft shadow, no overhead light. Camera at seat height, about two metres away. Feet on a low stool in the near third, shoes sharp, face turned away or cropped. Oatmeal, wood and dark green, so the blue wool is the only strong colour. Still and quiet, as if nobody is posing.",
+     "references": [
+      {
+       "take": "Take the gesture: legs stretched to a low stool with shoes on, lit from one side. Leave the child, the period room and the black and white.",
+       "evidence": "E47"
+      },
+      {
+       "take": "Take the single lamp, dark sofa and absorbed reader. Leave the showroom neatness, and widen the frame so the feet are in it.",
+       "evidence": "E48"
+      }
+     ]
+    },
+    "productUrl": "https://www.allbirds.com/products/womens-wool-runner-nz-shadow-blue-natural-white-sole",
+    "replacesAd": "AB-01"
+   },
+   "createdAt": "2026-12-22T15:38:00.405Z"
+  },
+  {
+   "id": "cmxyvkrh80003yypi0xm6p6g1",
+   "dossierId": "cmxyvbgwl0007yipiu4ocf4fd",
+   "runId": "cmxyvgqdq0002yypiw3no8qvm",
+   "number": 2,
+   "content": {
+    "test": {
+     "metric": "CTR over 17 days, with conversion rate as a check",
+     "decision": "If the new line does not beat the old one on CTR, the thesis is wrong: keep the picture and drop the argument. If CTR wins but conversion falls below 2.86%, check the product page before spending more.",
+     "hypothesis": "With the same gallery picture and new audiences, \"Third floor. Bench still free.\" will earn a higher CTR than \"The original, rethought.\" This tests the argument, not just the change of picture."
+    },
+    "proof": [
+     {
+      "text": "AB-01 has lost attention more than buyers: CTR fell from 1.92% to 0.88% as frequency rose from 1.7 to 4.6, while conversion rate eased from 3.32% to 2.86%.",
+      "evidence": [
+       "E5"
+      ]
+     },
+     {
+      "text": "Tired museum visitors look for a seat: a British Museum photo titled \"Fatigue\" shows people lying and sitting along a bench, and a reference article lists \"adequate seating in the galleries\" as a remedy.",
+      "evidence": [
+       "E57",
+       "E60"
+      ]
+     },
+     {
+      "text": "A museum association article calls benches \"scarce throughout exhibition galleries\". My inference is that viewers will notice someone leaving a free one empty.",
+      "evidence": [
+       "E61"
+      ]
+     },
+     {
+      "text": "A teacher reviewing a sister model, the Wool Runner Go, wrote: \"I come home from being on my feet all day and I'm not tired or in pain!\" It supports the behaviour, but not for the NZ itself.",
+      "evidence": [
+       "E70"
+      ]
+     },
+     {
+      "text": "A rival wool sneaker brand already publishes a guide to \"comfortable shoes for long periods of standing\". Saying it again would not stand out, so this ad shows it.",
+      "evidence": [
+       "E71"
+      ]
+     },
+     {
+      "text": "All six current ads show a cut-out shoe on a plain graphic background, so a real gallery with a person in it would look new in this account.",
+      "evidence": [
+       "E11",
+       "E12",
+       "E13",
+       "E14",
+       "E15",
+       "E16"
+      ]
+     }
+    ],
+    "risks": [
+     "Customer evidence is thin. The strongest quote is about a sister model, and no review I found mentions a museum. Ask Wool Runner NZ owners about long days standing before launch.",
+     "Viewers may think she stands because she loves the art, not because her feet feel fine. The bench must be close to her and clearly empty, and the words must point to it.",
+     "Some people need to sit, and some shoes suit some feet better than others. Never mock sitting, and do not suggest the shoe prevents pain.",
+     "The shoe is $120.00 while the Natural White version is $88.00. Some buyers may switch colour or wait for a discount."
+    ],
+    "story": {
+     "hook": "A quiet gallery, late in the visit. The bench in the middle of the room is empty, and a woman is standing right beside it.",
+     "turn": "The words say this is the third floor. She has had hours of reasons to sit down, and she is still looking at the painting.",
+     "payoff": "The viewer remembers hunting for that bench. They look down to see what she has on her feet: blue wool sneakers that suit the room."
+    },
+    "title": "The empty bench",
+    "thesis": "People discount shoe brands that promise comfort, but they trust behaviour. Late in a museum visit, tired feet look for a seat. A woman who stays standing beside a free bench proves comfort to someone who has never worn the Wool Runner.",
+    "audience": {
+     "who": "Women who have heard of wool sneakers but never owned a pair, and who spend days off in museums, galleries and the city.",
+     "moment": "A cold weekend in January. She is on her phone, planning an indoor day out that will keep her on her feet for hours.",
+     "tension": "She wants shoes that look right in a gallery and still feel fine in the last room. Every shoe brand promises comfort, so she no longer listens."
+    },
+    "variants": [
+     {
+      "visual": "Portrait 4:5. A woman stands with her back to us, looking at a painting that is mostly out of frame. Cropped at the shoulders, charcoal coat over one arm. Directly behind her, a long wooden bench is empty. Shadow Blue Wool Runner NZ shoes are sharp in the lower third, near enough to see the wool and cream sole on the dark floor. The words sit on the pale wall at the top.",
+      "channel": "meta_feed",
+      "headline": "Wool shoes for one more room",
+      "imageText": "Third floor. Bench still free.",
+      "primaryText": "Hours in, and the only bench in the room is still empty. She's on her feet, in the Wool Runner NZ."
+     },
+     {
+      "frames": [
+       {
+        "text": "11:05. First floor.",
+        "visual": "Fixed camera at floor height in a bright gallery. Blue wool shoes walk in past an empty wooden bench and stop at the first picture.",
+        "seconds": 2
+       },
+       {
+        "text": "12:40. Second floor. Free bench.",
+        "visual": "Same floor height, a darker room. The shoes slow beside another empty bench. For a moment it looks as if she will sit. They walk on.",
+        "seconds": 3
+       },
+       {
+        "text": "1:55. Third floor. Still standing.",
+        "visual": "The shoes stand in front of a third empty bench, facing the wall. One heel lifts as she leans in to read a label, then settles.",
+        "seconds": 3
+       },
+       {
+        "text": "Wool Runner NZ. One more room?",
+        "visual": "Closer on the same shoes, so the wool texture and cream sole fill the lower half. They turn towards the next doorway. Keep the bottom clear for the link.",
+        "seconds": 3
+       }
+      ],
+      "channel": "meta_story"
+     }
+    ],
+    "territory": {
+     "name": "Late in the visit",
+     "avoid": "Living rooms, shoes on seats, bare feet, people rubbing sore feet, jokes about anyone who sits, smiles to camera, recognisable art without permission, other brands' shoes, and superlatives about comfort.",
+     "direction": "A real gallery with a dark wood floor and pale walls. Soft ceiling spots on the pictures, dimmer light on the floor, one low light to lift the wool. Camera at bench height, about three metres back. The empty bench crosses the middle of the frame. She stands just in front of it, back to us, weight on one leg. Charcoal coat over her arm. Blue wool is the strongest colour. Still and unhurried.",
+     "references": [
+      {
+       "take": "Take the dark floor, pale walls, pools of light and long empty benches. Leave the wide, unpeopled view: move in and add one woman standing.",
+       "evidence": "E77"
+      },
+      {
+       "take": "Take the absorbed look at the wall, seen from behind and to the side. Leave the second person, summer clothes and character bag.",
+       "evidence": "E82"
+      },
+      {
+       "take": "Take the truth of how tired visitors use a bench. Use it for understanding only: do not copy the bodies, the crowd or the black and white.",
+       "evidence": "E57"
+      }
+     ]
+    },
+    "productUrl": "https://www.allbirds.com/products/womens-wool-runner-nz-shadow-blue-natural-white-sole",
+    "replacesAd": "AB-01"
+   },
+   "createdAt": "2026-12-22T15:45:14.012Z"
+  }
+ ],
+ "decisions": [
+  {
+   "id": "cmxyvgqdl0001yypis8awcjdi",
+   "versionId": "cmxyvbgwl0008yipibyof45ou",
+   "kind": "request_changes",
+   "note": "Many of our customers take their shoes off at the door, so shoes on the sofa will annoy them. Keep the idea that behaviour proves comfort, but move it out of the living room to a moment where keeping your shoes on is normal.",
+   "at": "2026-12-22T15:42:05.961Z"
+  }
+ ]
+}
