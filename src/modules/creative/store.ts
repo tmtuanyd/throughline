@@ -11,7 +11,7 @@ const STATUS_AFTER: Record<DecisionKind, DossierStatus> = {
 };
 
 export const findWorkspace = (slug: string) => db.workspace.findUnique({ where: { slug } });
-export const listWorkspaces = () => db.workspace.findMany({ orderBy: { name: "asc" }, include: { ads: { orderBy: { code: "asc" }, take: 6 } } });
+export const listWorkspaces = () => db.workspace.findMany({ orderBy: { name: "asc" } });
 
 export type WorkspaceStore = ReturnType<typeof workspaceStore>;
 

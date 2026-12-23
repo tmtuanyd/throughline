@@ -48,10 +48,25 @@ export async function executeRun(workspace: Workspace, run: Run): Promise<void> 
     await config.run(await prepare(workspace, run, config.model));
     await db.run.update({ where: { id: run.id }, data: { status: "finished", endedAt: new Date() } });
   } catch (error) {
-    console.error(`Run ${run.id} failed`, error);
+    console.error(`Run ${run.id} was cut short`, error);
+    await endCutShort(run, error);
+  }
+}
+
+/** A run that had already submitted its dossier did its job, and the log says what is missing. Any other run failed. */
+export async function endCutShort(run: Run, error: unknown): Promise<void> {
+  const submitted = await db.dossierVersion.findFirst({ where: { runId: run.id } });
+  if (!submitted) {
     const message = error instanceof Error ? error.message : "Unknown error";
     await db.run.update({ where: { id: run.id }, data: { status: "failed", endedAt: new Date(), error: message } });
+    return;
   }
+  const last = await db.runEvent.findFirst({ where: { runId: run.id }, orderBy: { seq: "desc" } });
+  const note = { type: "note", text: "The connection ended here, before a closing summary. Everything above was saved." } satisfies RunEventData;
+  await db.$transaction([
+    db.runEvent.create({ data: { runId: run.id, seq: (last?.seq ?? 0) + 1, data: note } }),
+    db.run.update({ where: { id: run.id }, data: { status: "finished", endedAt: new Date() } }),
+  ]);
 }
 
 async function prepare(workspace: Workspace, run: Run, model: string): Promise<RunnerInput> {

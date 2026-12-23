@@ -127,7 +127,8 @@ export const claudeCodeRunner: AgentRunner = async ({ model, system, prompt, too
   });
 
   for await (const message of messages) {
-    if (message.type === "assistant") {
+    // An assistant message with an error is a notice about the account, not something the strategist said.
+    if (message.type === "assistant" && !message.error) {
       for (const block of message.message.content) {
         if (block.type === "text" && block.text.trim()) await record({ type: "note", text: block.text.trim() });
         if (block.type === "tool_use" && block.name === "WebSearch") {

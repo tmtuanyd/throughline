@@ -5,7 +5,7 @@ import { z } from "zod";
 import type { Workspace } from "@/generated/prisma/client";
 import { type Claim, describeProblem, findClaimProblems } from "../domain/claims";
 import { VERDICT_LABEL, diagnosisSchema } from "../domain/diagnosis";
-import { dossierSchema } from "../domain/dossier";
+import { DECISION_LABEL, dossierSchema } from "../domain/dossier";
 import { count, day, money, percent, signedPercent } from "../domain/format";
 import { type WindowMetrics, change, readPerformance, summarise } from "../domain/performance";
 import { RIGHTS_LABEL, usageRights } from "../domain/rights";
@@ -163,7 +163,7 @@ export function buildToolkit({ runId, workspace, sources, evidence, store, revis
     run: async ({ ad: code }) => {
       const ad = await findAd(code);
       const image = await readFile(path.join(process.cwd(), "public", ad.imagePath));
-      const detail = `Headline: "${ad.headline}". Primary text: "${ad.primaryText}". Angle: ${ad.angle}. Product page: ${ad.productUrl}`;
+      const detail = `Headline: “${ad.headline}” Primary text: “${ad.primaryText}” Angle: ${ad.angle}. Product page: ${ad.productUrl}`;
       const ref = await evidence.add({
         kind: "ad_image", sourceKey: `ad_image:${ad.code}`, title: `${ad.code} as people see it`, detail, url: null, imageUrl: ad.imagePath, data: null,
       });
@@ -271,14 +271,14 @@ export function buildToolkit({ runId, workspace, sources, evidence, store, revis
       const lines: string[] = [];
       const refs: string[] = [];
       for (const decision of decisions) {
-        const detail = `${decision.kind.replace("_", " ")}: ${decision.note || "no reason given"}`;
+        const detail = `${DECISION_LABEL[decision.kind]}: ${decision.note || "no reason given"}`;
         const ref = await evidence.add({
           kind: "decision", sourceKey: `decision:${decision.id}`, title: `Team decision on “${decision.title}”`, detail, url: null, imageUrl: null, data: null,
         });
         refs.push(ref);
         lines.push(`[${ref}] ${day(decision.at)}, “${decision.title}”, thesis: ${decision.thesis}\n  ${detail}`);
       }
-      return { text: lines.join("\n") || "No decisions yet. This is the first work for this brand.", images: [], outcome: `${decisions.length} earlier decisions`, refs };
+      return { text: lines.join("\n") || "No decisions yet. This is the first work for this brand.", images: [], outcome: decisions.length === 1 ? "1 earlier decision" : `${decisions.length} earlier decisions`, refs };
     },
   });
 

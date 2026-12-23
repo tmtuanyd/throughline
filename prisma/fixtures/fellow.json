@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T15:25:47.700Z",
+ "fetchedAt": "2026-12-22T15:44:55.152Z",
  "products": [
   {
    "handle": "ethiopia-duromina",
@@ -7,7 +7,7 @@
    "type": "Coffee",
    "priceCents": 2800,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "goodboybob sources coffee “the way a museum might curate an exhibition,” and Ethiopia Duromina belongs in the collection. It’s a classic washed Ethiopian coffee: Meyer lemon and peach up front, the richness of almond underneath, and a clean sweetness running throughout. It’s the work of more than 400 smallholder farmers in the Duromina cooperative in Agaro, an area of western Ethiopia that has been producing exceptional coffees for over 20 years. The bag shows off the roaster’s love of art, too, with photography by Ben Tricklebank, a multidisciplinary artist and director known for his cinematic storytelling.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/12.22.26_drops_AdditionalPDP_GoodBoyBob-Ethiopia.png?v=1797875220",
    "url": "https://fellowproducts.com/products/ethiopia-duromina"
@@ -18,7 +18,7 @@
    "type": "Coffee",
    "priceCents": 2800,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "goodboybob started with a simple question: could coffee be considered art? Kenya Kirinyaga makes a strong case. Tart apple brightness and layered black currant lead the way, followed by kabocha and the sweetness of a cherry tomato, all rounded out by sweet cream. It comes from the Kiangoi washing station in Kirinyaga, where 950 smallholder farmers bring coffee from their small plots. Rivers fed by Mt. Kenya’s glaciers cool the region and supply the water for processing, and tight quality control at the station helps keep the coffee consistent. Each bag features one of two photographs courtesy of Meyers Manx, maker of the original fiberglass dune buggy. Bag art is selected at random.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/12.22.26_drops_AdditionalPDP_GoodBoyBob-Kenya.png?v=1797875220",
    "url": "https://fellowproducts.com/products/kenya-kirinyaga"
@@ -29,7 +29,7 @@
    "type": "Coffee",
    "priceCents": 2400,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Starry Night is a calming, comforting cup you can drink ‘til you fall asleep, roasted in NYC by a family-owned company built from a collision of coffee, music, and design.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/12.17.26_drops_AdditionalPDP_HoneyMoon-StarryNight.png?v=1797446803",
    "url": "https://fellowproducts.com/products/starry-night-decaf"
@@ -40,7 +40,7 @@
    "type": "Kettles",
    "priceCents": 13200,
    "compareAtCents": 16500,
-   "available": false,
+   "available": true,
    "description": "Whether you're a seasoned barista or coffee curious, Stagg EKG will be your countertop partner in the pursuit of a ridiculously good cup of coffee. With precise temperature control, 1200 watts for a quick heat time, and a world of powerful features, this is the pour-over kettle perfected. Refurbished with quality and the planet in mind, our Rebrew Stagg EKG carries the same thoughtful features as the original. Final Sale: this item may not be returned or exchanged. Thoughtful Features: Precise gooseneck spout for optimal pour-over flow rate To-the-degree temperature control LCD display 60-minute hold mode Brew Stopwatch 0.9 L boiling capacity",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_ReBrew_Stagg_v1_MB.png?v=1773427094",
    "url": "https://fellowproducts.com/products/refurbished-stagg-ekg-electric-kettle"
@@ -51,7 +51,7 @@
    "type": "Kettles",
    "priceCents": 13200,
    "compareAtCents": 16500,
-   "available": false,
+   "available": true,
    "description": "Meet Corvo EKG, the electric kettle at the intersection of beauty and brains. Precision engineered to help you perfect your tea, coffee, hot chocolate, famous oatmeal recipe, or whatever else you need hot water for while maintaining a minimal footprint in your kitchen. Refurbished with quality and the planet in mind, our Rebrew Corvo EKG carries the same thoughtful features as the original. Variable temperature control, 1200 watts for a quick heat time, and a world of features for ultimate control. Final Sale: this item may not be returned or exchanged.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_Rebrew_Corvo_MWMaple_Hero.png?v=1774046705",
    "url": "https://fellowproducts.com/products/rebrew-corvo-ekg-electric-kettle"
@@ -62,7 +62,7 @@
    "type": "Brewers",
    "priceCents": 29995,
    "compareAtCents": 39995,
-   "available": false,
+   "available": true,
    "description": "Whether it’s a single cup or a full carafe, Aiden makes exceptional coffee simple, brewed exactly the way you like it. Combining the art of hand-brewing with the convenience of automation, it brings you barista-quality results without the learning curve. Now available fully-refurbished and as beautifully functional as new. Final Sale: this item may not be returned or exchanged, but includes a one-year limited warranty",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Aiden_Black_1_99a98586-862d-43e8-b0e1-f0bf8adfcf85.png?v=1773421041",
    "url": "https://fellowproducts.com/products/rebrew-aiden-precision-coffee-maker"
@@ -73,7 +73,7 @@
    "type": "Espresso Machine",
    "priceCents": 119996,
    "compareAtCents": 149995,
-   "available": false,
+   "available": true,
    "description": "Series 1 is designed to feel approachable from the first shot. Clear guidance and thoughtful defaults help you get started without intimidation, while the machine’s precision removes much of the variability that makes espresso feel fragile or inconsistent. Over time, that confidence turns into control. Series 1 gives you a stable foundation to refine recipes, repeat your best results, and explore espresso more deeply. Whether you’re learning, dialing in, or settling into a daily routine, the experience stays clear, dependable, and rewarding. Final Sale: this item may not be returned or exchanged, but includes a 1 year limited warranty",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Black_1.png?v=1773352064",
    "url": "https://fellowproducts.com/products/rebrew-espresso-series-1"
@@ -84,7 +84,7 @@
    "type": "Coffee",
    "priceCents": 2200,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "The White Room Winter Blend is made for the powder days the Colorado mountains are famous for. It's rich, full-bodied, and comforting, with flavors of caramelized berries and decadent dark chocolate. Ideal for those who appreciate a more developed roast, it's a celebration of perfect winter days: bluebird skies and the promise of fresh tracks to come.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/12.15.26_drops_AdditionalPDP_Color-TheWhiteRoom.png?v=1797014064",
    "url": "https://fellowproducts.com/products/the-white-room-winter-blend"
@@ -95,7 +95,7 @@
    "type": "Coffee",
    "priceCents": 2600,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Based in Eagle, Colorado, Color Coffee believes that “flavor is a spectrum—and we taste it in full color.” Ethiopia Gutity Natural is complex and vivid, bringing that philosophy fully to life. It brews a cup that’s loaded with fruit. Notes of blueberry and grapeade lead the way, followed by watermelon and tropical hops, while flashes of florals keep things bright.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/12.15.26_drops_AdditionalPDP_Color-GutityNatural.png?v=1797014064",
    "url": "https://fellowproducts.com/products/ethiopia-gutity-natural"
@@ -106,7 +106,7 @@
    "type": "Accessories",
    "priceCents": 2995,
    "compareAtCents": 2995,
-   "available": false,
+   "available": true,
    "description": "Stir smoothly and consistently with a spoon that has a substantial, balanced feel. Added weight provides greater control and a steadier rhythm, allowing for even chilling and precise dilution. A 1 ml spoon capacity measures ingredients like syrups, bitters, and others that require precision.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100926_Web_PDP_BarSpoon_Hero.png?v=1796332323",
    "url": "https://fellowproducts.com/products/bar-spoon"
@@ -117,7 +117,7 @@
    "type": "Accessories",
    "priceCents": 2995,
    "compareAtCents": 2995,
-   "available": false,
+   "available": true,
    "description": "Press mint for a mojito, muddle fruit for a caipirinha, or blend sugar and bitters for an Old Fashioned with this essential bar tool. A weighted and balanced handle offers controlled extraction, while the grooved rubber tip is safe for both glass and metal vessels.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100926_Web_PDP_Muddler_Hero.png?v=1796330963",
    "url": "https://fellowproducts.com/products/muddler"
@@ -128,7 +128,7 @@
    "type": "Accessories",
    "priceCents": 3495,
    "compareAtCents": 3495,
-   "available": false,
+   "available": true,
    "description": "For the clearest cocktails, a mesh strainer is essential. Fine mesh catches the smallest ice shards or pieces of pulp so what reaches the glass is just the drink. A reinforced rim self-aligns on other Fellow vessels, creating a consistent, secure fit.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100926_Web_PDP_FineMeshStrainer_Hero.png?v=1794942995",
    "url": "https://fellowproducts.com/products/fine-mesh-strainer"
@@ -139,7 +139,7 @@
    "type": "Accessories",
    "priceCents": 3495,
    "compareAtCents": 3495,
-   "available": false,
+   "available": true,
    "description": "An alternative to the Hawthorne, the Julep Strainer is made for drinks that don't need a fine strain—no citrus pulp, no muddled fruit, just ice to hold back. Its shallow bowl seats cleanly inside a mixing vessel for effortless one-handed pours.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100926_Web_PDP_JulepStrainer_Hero.png?v=1791916159",
    "url": "https://fellowproducts.com/products/julep-strainer"
@@ -150,7 +150,7 @@
    "type": "Accessories",
    "priceCents": 3495,
    "compareAtCents": 3495,
-   "available": false,
+   "available": true,
    "description": "The Hawthorne strainer traps larger solids like muddled mint leaves or citrus pulp to ensure a smooth, clean pour. The tightly wound metal spring around its edge flexes to fit snugly into mixing vessels or shaker tins for effortless one-handed pours.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100926_Web_PDP_HawthorneStrainer_Hero.png?v=1791915456",
    "url": "https://fellowproducts.com/products/hawthorne-strainer"
@@ -161,7 +161,7 @@
    "type": "Accessories",
    "priceCents": 3995,
    "compareAtCents": 3995,
-   "available": false,
+   "available": true,
    "description": "Faster measuring, less spilling, and greater precision in every drink. A single-sided jigger with ounce markings on one side and milliliter markings on the other lets you work comfortably with any recipe, without flipping between cups. A flared lip creates a wider target and controlled pour into your shaker or mixing vessel, while stainless-steel construction is durable, easy to clean, and shaped for a secure, comfortable hold.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100926_Web_PDP_Jigger_Hero.png?v=1791914855",
    "url": "https://fellowproducts.com/products/jigger"
@@ -172,7 +172,7 @@
    "type": "Accessories",
    "priceCents": 3995,
    "compareAtCents": 3995,
-   "available": false,
+   "available": true,
    "description": "Stainless Steel Mixing Vessel The double-walled stainless steel construction keeps ingredients colder for longer, slowing ice melt so you control the dilution, while keeping the exterior dry and comfortable to hold. Sized to be compatible with strainers in the Mixology Set. Glass Mixing Vessel Glass shows the mix, which is part of the ritual. A thick weighted base provides stability while the hand-cut decorative pattern detail elevates the piece beyond pure utility. The vessel is sized to be compatible with strainers in the Mixology Set.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100926_Web_PDP_MixingVessel_Glass_Hero-1.png?v=1791913834",
    "url": "https://fellowproducts.com/products/mixing-vessel"
@@ -183,7 +183,7 @@
    "type": "Accessories",
    "priceCents": 7995,
    "compareAtCents": 7995,
-   "available": false,
+   "available": true,
    "description": "A great shaken cocktail should be effortless from the first shake to the final pour. The easy-release lid opens smoothly even when the shaker is ice-cold, while the shaker’s chamfered base mixes drinks evenly and chills consistently.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100926_Web_PDP_CocktailShaker_Hero.jpg?v=1791916373",
    "url": "https://fellowproducts.com/products/cocktail-shaker"
@@ -205,7 +205,7 @@
    "type": "Coffee",
    "priceCents": 2000,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "LA-based Loquat tastes more than ten thousand coffees a year to find the exceptional few that meet their exacting standards. A welcoming, easygoing blend that brews a deep, comforting cup. It pulls beautifully as espresso and shines just as much on filter. With syrupy notes of dark chocolate and hazelnut praline, this is a nostalgic treat made with the balance and care the roaster is celebrated for.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/12.08.26_drops_AdditionalPDP_Loquat-ALT.png?v=1796703052",
    "url": "https://fellowproducts.com/products/quat-bold-blend"
@@ -216,7 +216,7 @@
    "type": "Coffee",
    "priceCents": 2700,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "With seven Q-graders on staff, including a US Brewers Cup champion, Loquat Coffee knows a standout cup. This washed Ethiopian coffee features notes of blackberry, lime, white peach and lemon blossom. And it features incredible clarity, thanks to a clean, traditional washed process with no added fermentation. A bright, clean coffee packaged in a custom Fellow box that sparkles with holiday spirit? Gifting, solved.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/12.08.26_drops_AdditionalPDP_Loquat-Ethiopia.png?v=1796703052",
    "url": "https://fellowproducts.com/products/ethiopia-abana-sulladjah"
@@ -227,7 +227,7 @@
    "type": "Tea",
    "priceCents": 3700,
    "compareAtCents": 3700,
-   "available": false,
+   "available": true,
    "description": "Maitri no Mukashi blends aged Sakimidori with Saemidori for a vivid green color and rich umami, with leaves grown in Mie and on Nara’s cool Yamato Plateau. Made for traditional koicha, it’s just as rewarding when whisked and enjoyed in a relaxed setting. Perfect for purists and anyone looking to deepen their practice. The flavor is elegantly light, with notes of Ceylon cinnamon and unsalted butter.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/12.07.26_drops_AdditionalPDP_DensTea_Maitri.png?v=1796418284",
    "url": "https://fellowproducts.com/products/maitri-no-mukashi"
@@ -238,7 +238,7 @@
    "type": "Tea",
    "priceCents": 2500,
    "compareAtCents": 2500,
-   "available": false,
+   "available": true,
    "description": "Usucha is the most common way to drink the tea in Japan. Usucha Uji, the flagship matcha of Den’s Tea, is blended from two cultivars: Yabukita, known for its robust profile, and Goko, known for its richness. Light and refreshing, it has a touch of bitterness up front that gives way to a creamy mouthfeel and sweet, rich notes of cashew and raw cacao.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/12.07.26_drops_AdditionalPDP_DensTea_Uji.png?v=1796418283",
    "url": "https://fellowproducts.com/products/usucha-uji"
@@ -304,7 +304,7 @@
    "type": "Coffee",
    "priceCents": 2500,
    "compareAtCents": 0,
-   "available": false,
+   "available": true,
    "description": "A clean, vibrant washed coffee from Antigua, Guatemala, meets a full-bodied, juicy natural from Guji, Ethiopia, bringing together the distinct qualities of each origin in one beautifully balanced holiday blend. The result is a comforting yet complex cup that offers a versatile coffee experience, whether enjoyed black, with milk, or as espresso. We tasted notes of orange zest, candied chestnut, and pine.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/11.12.26_drops_AdditionalPDP_Verve-HolidayBlend.png?v=1794445684",
    "url": "https://fellowproducts.com/products/holiday-blend"
@@ -315,7 +315,7 @@
    "type": "",
    "priceCents": 3600,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "From floral and delicate to bright and gingery to warm and spice-forward, this trio of concentrates offers a latte for every mood. Dona sources every tea, herb, and spice with care, each traceable to a single origin. At their Brooklyn facility, they grind spices fresh and slow-steep them in small batches to draw out their full depth and complexity. 🌹 8oz of Cardamom Rose: Aromatic cardamom from Trinidad, Santa Bárbara, Honduras, meets delicate rose petals from Uttar Pradesh, India, and rich black tea from Upper Assam for a beautifully balanced, floral latte. ✨ 8oz of Golden Turmeric: Turmeric and ginger from Nicaragua combine with black peppercorn from Thirunelly, Kerala, India, along with ",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/11.02.26_drops_AdditionalPDP_DonaTea-ConcentrateSet.png?v=1793623441",
    "url": "https://fellowproducts.com/products/the-tea-trio"
@@ -326,7 +326,7 @@
    "type": "Decaf",
    "priceCents": 2300,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Sidekick is Frequent Coffee's most popular daily driver, a smooth and reliable medium roast decaf that earned 92 points from Coffee Review in September 2026. The panel scored it a 9 for body and a 9 for flavor, praising its chocolate, nut, and caramel sweetness with enough citrus to keep the cup lively. Sourced from smallholder farmers of the Asprotimana Cooperative, this coffee undergoes a washed process at origin before being decaffeinated using the sugarcane EA method.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Copyof10.22.26_drops_AdditionalPDP_Frequent-Sidekick.png?v=1793925703",
    "url": "https://fellowproducts.com/products/sidekick-decaf-sugarcane-decaffeinated"
@@ -337,7 +337,7 @@
    "type": "Decaf",
    "priceCents": 2400,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "With one of the widest selections of specialty decaf around, Frequent Coffee explores a range of origins, processes, and decaffeination methods, treating decaf as a craft in its own right. This decaf comes from Diego Samuel Bermúdez and family at Finca El Paraíso in Timbío, Cauca, Colombia, a farm known for its research-driven approach to processing. The cherries went through a yeast-inoculated, 36-hour anaerobic fermentation, followed by washing, thermal shock, and sugarcane EA decaffeination. Expect notes of peach, lychee, apple, and creamy caramel sweetness.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Copyof10.22.26_drops_AdditionalPDP_Frequent-Lychee.png?v=1793922969",
    "url": "https://fellowproducts.com/products/finca-el-paraiso-lychee-peach-sugarcane-ea-decaf-colombia"
@@ -359,7 +359,7 @@
    "type": "",
    "priceCents": 6000,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "This is the full Dona experience, from a women-run estate in Upper Assam to whole-leaf oolong grown at up to 1,400m in Himachal Pradesh. Every tea, herb and spice is equitably sourced and traceable to its origin, and the sourcing map shows where each one comes from. Try Amber Assam and Hojicha, or Rose is my Name and Himalayan Chamomile, and find your new daily cup. 📦 Includes: 36 sachets (2 of each of the 18 teas) + Sourcing Map 🫖 Black / Oolong: Amber Assam, Grayscale, Heartbeat, Marrakesh, Rose is my Name, Palampur Oolong 🍃 Green / White: Hojicha, Rising Green, Supertwist, Wah White Peony 🌼 Herbal: Still Life, Dance in Yellow, Flirt, Honey Honey, The Field, Hari River Mint, Himalayan ",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Dona_TeaLibrary_1_1.png?v=1792430999",
    "url": "https://fellowproducts.com/products/tea-library"
@@ -392,7 +392,7 @@
    "type": "Barware",
    "priceCents": 19995,
    "compareAtCents": 19995,
-   "available": false,
+   "available": true,
    "description": "The Mixology Set is designed to make great cocktails with precision and pleasure. Stir smoothly and evenly using a carefully weighted spoon, keep a tidier bar with vessels engineered for cleaner pours, and preserve the rhythm of your ritual with a shaker lid that releases cleanly. And when the last cocktail is poured, return everything to its place, ready for the next one.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100926_Web_PDP_MixologySteelSet_Hero.png?v=1791911796",
    "url": "https://fellowproducts.com/products/mixology-set"
@@ -425,7 +425,7 @@
    "type": "Coffee",
    "priceCents": 1850,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Necessary Dark Roast brings together two origins that complement one another beautifully. Burundian coffee contributes deep sweetness, while Peruvian coffee adds body and persistent chocolate flavors, creating a rich, balanced blend. Sweet enough to enjoy black and bold enough to pair beautifully with milk, it's perfect served hot or iced. Bittersweet, cocoa, and molasses. 🌎 Origin: Burundi + Peru ⚗️ Process: Washed 🔬 Variety: Field Blend 🔥 Roast: Dark Necessary Coffee Roasters was founded in 2019 by the team behind Passenger in Lancaster, Pennsylvania. Since day one, their philosophy has remained the same: Strong partners make rich coffee. By investing in long-term, farmer-focused partne",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/08.11.26_drops_image_text_Necessary-DarkRoast_71e0060d-d19a-4b34-989b-af6c049a2910.jpg?v=1786424819",
    "url": "https://fellowproducts.com/products/necessary-dark-roast-1"
@@ -447,7 +447,7 @@
    "type": "Replacement Part",
    "priceCents": 795,
    "compareAtCents": 795,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/opus-gen-2-cleaning-brush"
@@ -458,7 +458,7 @@
    "type": "Replacement Part",
    "priceCents": 995,
    "compareAtCents": 995,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/opus-gen-2-catch-cup"
@@ -469,7 +469,7 @@
    "type": "Replacement Part",
    "priceCents": 995,
    "compareAtCents": 995,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/opus-gen-2-hopper"
@@ -480,7 +480,7 @@
    "type": "Replacement Part",
    "priceCents": 2000,
    "compareAtCents": 2000,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/opus-gen-2-standard-outer-burr"
@@ -491,7 +491,7 @@
    "type": "Replacement Part",
    "priceCents": 2000,
    "compareAtCents": 2000,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/opus-gen-2-standard-inner-burr"
@@ -513,7 +513,7 @@
    "type": "Replacement Part",
    "priceCents": 795,
    "compareAtCents": 795,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/opus-gen-2-hopper-lid"
@@ -568,7 +568,7 @@
    "type": "Bundle",
    "priceCents": 155990,
    "compareAtCents": 169990,
-   "available": false,
+   "available": true,
    "description": "Fresh grinding is the quiet foundation of great espresso. By pairing Opus 2 with Series 1, each shot begins with coffee ground precisely for the recipe you’re brewing. That freshness allows Series 1 to do what it does best: guide when you want support, step back when you don’t, and deliver repeatable results without feeling rigid. The process feels calmer, more intuitive, and far less intimidating. Kits and bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/TheSeries1_GrinderKit_5515d69e-7d5a-4479-b25e-41480dea47f5.png?v=1784572909",
    "url": "https://fellowproducts.com/products/the-series-1-grinder-kit"
@@ -579,7 +579,7 @@
    "type": "Bundle",
    "priceCents": 36400,
    "compareAtCents": 41470,
-   "available": false,
+   "available": true,
    "description": "Great espresso comes from consistency across every step. Opus 2 gives you the precision and control to dial in your grind for espresso, helping you pull shots with better balance, texture, and clarity. The accessories handle the rest. A magnetic dosing funnel reduces mess, while a WDT tool improves distribution for more even extraction. A tamping mat stabilizes your setup for consistent pressure, and a knock box streamlines cleanup. An electric vacuum canister preserves the freshness of your coffee beans so every shot starts with better flavor. Kits and bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Opus2-EspressoAccessoriesBundle.png?v=1784573848",
    "url": "https://fellowproducts.com/products/opus-2-espresso-accessories-bundle"
@@ -656,7 +656,7 @@
    "type": "Internal",
    "priceCents": 995,
    "compareAtCents": 995,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/opus-2-hopper"
@@ -667,7 +667,7 @@
    "type": "Internal",
    "priceCents": 995,
    "compareAtCents": 995,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_ShowerScreenScrew_16dadb0b-a4d8-45ea-8a30-4367f5ba7b97.png?v=1775081704",
    "url": "https://fellowproducts.com/products/shower-screen-screw"
@@ -755,7 +755,7 @@
    "type": "Coffee",
    "priceCents": 600,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Monarch is our most developed roast that conveys a flavor profile that we intentionally designed to work well with milk. Cream and plant based beverages mix with ease, creating a rich, decadent flavor. It involves a natural, sugar-dense coffee that binds to the fats and creates multiple complex caramelized notes during the roasting process. Look for dark chocolate and undertones of thick winey berries. Enjoy as drip or espresso. Fulfilled by Onyx Coffee Lab",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Monarch.png?v=1757442829",
    "url": "https://fellowproducts.com/products/monarch"
@@ -810,7 +810,7 @@
    "type": "Internal",
    "priceCents": 995,
    "compareAtCents": 995,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/portafilter-head-springs"
@@ -821,7 +821,7 @@
    "type": "Bundle",
    "priceCents": 174400,
    "compareAtCents": 193950,
-   "available": false,
+   "available": true,
    "description": "When Series 1 is supported by the right tools, its strengths show up even more clearly. The machine’s guidance, control, and consistency are easier to access when the surrounding workflow stays organized and uninterrupted. With every essential piece in place except a grinder, Series 1 becomes easier to enjoy day after day. The result is not just great espresso, but a more confident experience every time you step up to the machine. Kits and bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/TheSeries1_AccessoriesBundle_1.png?v=1779128000",
    "url": "https://fellowproducts.com/products/the-series-1-accessories-bundle"
@@ -832,7 +832,7 @@
    "type": "Bundle",
    "priceCents": 9800,
    "compareAtCents": 10985,
-   "available": false,
+   "available": true,
    "description": "Thoughtful accessories make prep cleaner and presentation more intentional. A dedicated knock box keeps used pucks contained and your counter tidy, while a tamping mat protects your surfaces and provides a stable base for prep. Artisanal espresso glassware enhances aroma and mouthfeel, elevating the flavor and feel of every finished shot. Together, these tools complement Espresso Series 1 and support both preparation and serving. Kits + bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_EntryLevelBundle.png?v=1774901942",
    "url": "https://fellowproducts.com/products/essential-espresso-bundle"
@@ -843,7 +843,7 @@
    "type": "Bundle",
    "priceCents": 14900,
    "compareAtCents": 16975,
-   "available": false,
+   "available": true,
    "description": "This collection of accessories gives you more control from dosing to puck prep to reset between shots. A magnetic dosing funnel keeps grounds where they belong during prep, reducing scatter and keeping your counter clean. The WDT tool breaks up clumps and helps distribute grounds evenly before tamping for more consistent puck prep. A dedicated knock box makes puck disposal quick and contained, keeping your station tidy between shots. A tamping mat protects your surfaces and provides a stable base for consistent tamping. Premium microfiber towels absorb moisture quickly and keep your steam wand and machine clean during use. Together, these tools complement Espresso Series 1 and support a smoo",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_MidLevelBundle_15edba0f-6167-4e66-a70d-3f1c1e7daab6.png?v=1774901986",
    "url": "https://fellowproducts.com/products/enhanced-espresso-bundle"
@@ -854,7 +854,7 @@
    "type": "Bundle",
    "priceCents": 25045,
    "compareAtCents": 29465,
-   "available": false,
+   "available": true,
    "description": "This complete collection of accessories supports every stage of your espresso routine, from preserving freshness to preparation and serving. A vacuum canister helps extend the life of your coffee by reducing exposure to air between sessions. A magnetic dosing funnel keeps grounds contained during prep, while the WDT tool breaks up clumps and supports more even distribution before tamping. A dedicated knock box and tamping mat keep your station stable and contained, and premium microfiber towels help maintain a clean machine between shots. Artisanal espresso glassware enhances aroma and mouthfeel for a more intentional finish. Together, these tools complement Espresso Series 1 and support a f",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_ThirdLevelBundle_8d5a9da5-a819-4601-bb3b-34ad66377f97.png?v=1774902019",
    "url": "https://fellowproducts.com/products/complete-espresso-bundle"
@@ -931,7 +931,7 @@
    "type": "Bundle",
    "priceCents": 154005,
    "compareAtCents": 166480,
-   "available": false,
+   "available": true,
    "description": "Espresso Series 1 makes espresso feel approachable from the first use, delivering precision and consistency without constant adjustment. Clear guidance and thoughtful defaults help you pull a great shot quickly, while giving you room to refine and explore over time. A dedicated Espresso Knock Box keeps your station clean and contained. Atmos Electric Vacuum Canister helps keep your coffee beans fresh between brews. Pirch Espresso Glasses enhance aroma and mouthfeel as you drink. Together, this setup creates a routine that feels smoother, cleaner, and more complete from storage to the final sip. Kits and bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_Bundles_EspressoSeries1SetupBundle_Hero.png?v=1775858117",
    "url": "https://fellowproducts.com/products/espresso-series-1-setup-bundle"
@@ -942,7 +942,7 @@
    "type": "Espresso Machine",
    "priceCents": 199995,
    "compareAtCents": 199995,
-   "available": false,
+   "available": true,
    "description": "Series 1 is designed to feel approachable from the first shot. Clear guidance and thoughtful defaults help you get started without intimidation, while the machine’s precision removes much of the variability that makes espresso feel fragile or inconsistent. Over time, that confidence turns into control. Series 1 gives you a stable foundation to refine recipes, repeat your best results, and explore espresso more deeply. Whether you’re learning, dialing in, or settling into a daily routine, the experience stays clear, dependable, and rewarding. 2-year standard warranty with option to extend. Grinder sold separately.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_BIGFACE_1.png?v=1775499600",
    "url": "https://fellowproducts.com/products/bigface-x-fellow-espresso-series-1"
@@ -964,7 +964,7 @@
    "type": "Bundle",
    "priceCents": 16295,
    "compareAtCents": 16295,
-   "available": false,
+   "available": true,
    "description": "A limited time bundle to start your new matcha ritual. You’ll get our thoughtfully designed Matcha Set, consisting of a bowl, bamboo whisk, whisk stand, spoon, sifter, and a tea tray, plus Yama Matcha. Each ceramic piece in the set is handmade, so no two are exactly alike. Subtle variations and marks of craftsmanship make every set one of a kind. What’s Included: Matcha Set Everything you need for precision matcha preparation, in a set that’s made to be displayed. Yama Matcha Sourced by Portland-based Mizuba Tea Co. from Honyama, a region historically prized by shoguns for its exceptional teas.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_FellowxKettlMatchaSet_1-YAMA-1.png?v=1775603359",
    "url": "https://fellowproducts.com/products/fellow-x-yama-matcha-set"
@@ -975,7 +975,7 @@
    "type": "Bundle",
    "priceCents": 29800,
    "compareAtCents": 34290,
-   "available": false,
+   "available": true,
    "description": "Bundle and save! Choose any of our electric kettles to pair with the Matcha Set for a beautifully intuitive ritual, plus get a tin of Yama Matcha, s ourced by Portland-based Mizuba Tea Co. from Honyama, a region historically prized by shoguns for its exceptional teas. Each ceramic piece in the set is handmade, so no two are exactly alike. Subtle variations and marks of craftsmanship make every set one of a kind. Kits + bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_FellowxKettlMatchaSet_1-Sesame.png?v=1790982056",
    "url": "https://fellowproducts.com/products/the-kettle-matcha-kit"
@@ -1008,7 +1008,7 @@
    "type": "Internal",
    "priceCents": 0,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/series-1-return-box-cx-only"
@@ -1019,7 +1019,7 @@
    "type": "Coffee",
    "priceCents": 2300,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Fondly named after the roaster’s charming hometown of Knoxville, Tennessee, this robust roast is a blend of washed coffees from Cajamarca, Peru, and Papua New Guinea's Kolum Opints and Wet Mill, located in the Banz area of the Waghi Valley. We tasted nutty notes of almond, sorghum, and chocolate. 🌎 ​​Origin: Papua New Guinea + Peru ⚗️ Process: Washed 🔬 Variety: Catimor, Caturra, Bourbon, Typica, Arusha ⛰️ Elevation: 1,400–1,900 MASL 🔥 Roast: Medium-Dark",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/03.31.26_drops_image_text_KBrew-ScruffyCityDarkerBlend.jpg?v=1774905656",
    "url": "https://fellowproducts.com/products/scruffy-city-darker-roast"
@@ -1140,7 +1140,7 @@
    "type": "Replacement Part",
    "priceCents": 2295,
    "compareAtCents": 2295,
-   "available": false,
+   "available": true,
    "description": "Water quality plays an important role in both espresso flavor and machine longevity. The WT Bestsave M Limescale Protection Pad is designed to support Espresso Series 1 by helping reduce scale buildup inside the machine. Suitable for espresso and coffee machines with water tanks between 1–3 liters, the pad contains a high-performance, food-safe ion exchanger with integrated activated carbon and hygiene protection to help reduce limescale, chlorine, and certain heavy metals such as copper and zinc that can affect taste and lead to limescale deposits. To use, rinse the pad briefly under running water and place it in the bottom of the Series 1 water tank. Allow 8–10 hours before brewing so the ",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Accessory_LimescalePad.png?v=1775086656",
    "url": "https://fellowproducts.com/products/bwt-bestsave-m-limescale"
@@ -1151,7 +1151,7 @@
    "type": "Coffee Grinders",
    "priceCents": 19995,
    "compareAtCents": 19995,
-   "available": false,
+   "available": true,
    "description": "Opus 2 grinds for everyone in your home, no matter what they're brewing: cappuccinos in the morning, pour-over in the afternoon, cold brew on the weekend. Thoughtful details keep the process smooth, like built-in grind size guidance for any brew method and anti-static design to keep your countertop clean. It's the grinder designed for how people actually drink coffee. 2-year standard warranty with option to extend.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/PDP_Opus2_Black_Black.png?v=1771549610",
    "url": "https://fellowproducts.com/products/opus-2-conical-burr-grinder"
@@ -1173,7 +1173,7 @@
    "type": "Accessories",
    "priceCents": 9995,
    "compareAtCents": 9995,
-   "available": false,
+   "available": true,
    "description": "The Bottomless Portafilter brings control and flexibility to every espresso shot. Crafted with a solid stainless steel body and ergonomic handle, it feels balanced in hand and grounded in use, turning a daily step into a more considered part of the ritual.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Portafilter_Walnut.png?v=1773428416",
    "url": "https://fellowproducts.com/products/espresso-58-mm-bottomless-portafilter"
@@ -1184,7 +1184,7 @@
    "type": "Internal",
    "priceCents": 1995,
    "compareAtCents": 1995,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_SteamWandTrim.png?v=1775081031",
    "url": "https://fellowproducts.com/products/steam-wand-trim"
@@ -1195,7 +1195,7 @@
    "type": "Internal",
    "priceCents": 395,
    "compareAtCents": 395,
-   "available": false,
+   "available": true,
    "description": "A replacement base foot designed for use with Espresso Series 1.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_BaseFoot.png?v=1775082432",
    "url": "https://fellowproducts.com/products/base-foot"
@@ -1206,7 +1206,7 @@
    "type": "Internal",
    "priceCents": 300,
    "compareAtCents": 300,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/float-cap"
@@ -1217,7 +1217,7 @@
    "type": "Internal",
    "priceCents": 750,
    "compareAtCents": 750,
-   "available": false,
+   "available": true,
    "description": "A replacement tray float assembly designed for use with Espresso Series 1 to indicate when the drip tray is full.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_DripTrayBase_WithIndicator.png?v=1775082387",
    "url": "https://fellowproducts.com/products/tray-float-assembly-complete-drip-tray"
@@ -1228,7 +1228,7 @@
    "type": "Internal",
    "priceCents": 300,
    "compareAtCents": 300,
-   "available": false,
+   "available": true,
    "description": "A replacement shot splitter gasket designed for use with Espresso Series 1.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_ShotSplitterGasket.png?v=1775081594",
    "url": "https://fellowproducts.com/products/shot-splitter-gasket"
@@ -1239,7 +1239,7 @@
    "type": "Internal",
    "priceCents": 995,
    "compareAtCents": 995,
-   "available": false,
+   "available": true,
    "description": "A replacement shower screen designed for use with Espresso Series 1.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_ShowerScreen.png?v=1775081725",
    "url": "https://fellowproducts.com/products/shower-screen"
@@ -1250,7 +1250,7 @@
    "type": "Internal",
    "priceCents": 300,
    "compareAtCents": 300,
-   "available": false,
+   "available": true,
    "description": "A replacement group head gasket designed for use with Espresso Series 1.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_GroupheadGasket.png?v=1775081655",
    "url": "https://fellowproducts.com/products/grouphead-gasket"
@@ -1261,7 +1261,7 @@
    "type": "Internal",
    "priceCents": 300,
    "compareAtCents": 300,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_DispersionBlockSeal.png?v=1775082224",
    "url": "https://fellowproducts.com/products/dispersion-block-seal"
@@ -1272,7 +1272,7 @@
    "type": "Internal",
    "priceCents": 2995,
    "compareAtCents": 2995,
-   "available": false,
+   "available": true,
    "description": "A replacement dispersion block designed for use with Espresso Series 1.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_DispersionBlock.png?v=1775082201",
    "url": "https://fellowproducts.com/products/dispersion-block"
@@ -1283,7 +1283,7 @@
    "type": "Internal",
    "priceCents": 1495,
    "compareAtCents": 1495,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_GuidedTamperBase.png?v=1775081894",
    "url": "https://fellowproducts.com/products/guided-tamper-bottom-puck"
@@ -1294,7 +1294,7 @@
    "type": "Internal",
    "priceCents": 795,
    "compareAtCents": 795,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_KnockboxHandle.png?v=1775081926",
    "url": "https://fellowproducts.com/products/knock-box-handle-fully-assembled"
@@ -1305,7 +1305,7 @@
    "type": "Replacement Part",
    "priceCents": 2900,
    "compareAtCents": 2900,
-   "available": false,
+   "available": true,
    "description": "Designed to replace milk-soaked towels with a safer, more hygienic solution, the Artpresso Steam Wand Cleaning Tool helps streamline steam wand maintenance in both professional and home setups. Developed to improve cleanliness and workflow, it offers a more efficient alternative to traditional towel cleaning methods that can leave hands chapped or burned. The ergonomic design fits comfortably in your hand, providing a firm grip as it envelops the steam wand for thorough cleaning. A simple squeeze and a few wipes remove milk residue effectively. The tool features an interchangeable microfibre cleaning pad and a flexible, heat-resistant exterior built for durability and long-term performance.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Accessory_SteamWandCleaningTool.png?v=1775086610",
    "url": "https://fellowproducts.com/products/artpresso-steam-wand-cleaning-tool"
@@ -1316,7 +1316,7 @@
    "type": "Replacement Part",
    "priceCents": 4000,
    "compareAtCents": 4000,
-   "available": false,
+   "available": true,
    "description": "The Artpresso Drain Tray Pro Cleaning Tool is designed to elevate the cleanliness and efficiency of your espresso machine. Built as an upgraded version of Artpresso’s standard Drain Tray cleaning tool, it features enhanced materials for durability in high-traffic café environments and home espresso setups. Crafted from high-quality aluminum, the tool includes a comfortable contoured handle for secure grip and easy maneuvering, along with high-impact plastic edge bumpers to protect espresso machine surfaces. The sleek black anodized finish and reusable, thick absorbent microfiber pad trap dirt and water effectively while reducing towel usage and cross contamination. Designed for both professi",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Accessory_DrainTrayCleaningTool01.png?v=1775086688",
    "url": "https://fellowproducts.com/products/artpresso-drain-tray-pro-cleaning-tool"
@@ -1338,7 +1338,7 @@
    "type": "Replacement Part",
    "priceCents": 995,
    "compareAtCents": 995,
-   "available": false,
+   "available": true,
    "description": "A replacement backflush disc designed for use with Espresso Series 1 during routine cleaning.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_BackflushDisc.png?v=1775082569",
    "url": "https://fellowproducts.com/products/series-1-backflush-disc"
@@ -1349,7 +1349,7 @@
    "type": "Replacement Part",
    "priceCents": 350,
    "compareAtCents": 350,
-   "available": false,
+   "available": true,
    "description": "A single-use water hardness test strip designed for use with Espresso Series 1 to measure mineral levels during setup and maintenance.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_WaterTestingStrip.png?v=1775080978",
    "url": "https://fellowproducts.com/products/series-1-water-hardness-test-strip"
@@ -1360,7 +1360,7 @@
    "type": "Replacement Part",
    "priceCents": 1995,
    "compareAtCents": 1995,
-   "available": false,
+   "available": true,
    "description": "A replacement rubber top storage pad designed for use with Espresso Series 1 to hold espresso cups with space for cleaning tools underneath.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_StoragePad.png?v=1775081233",
    "url": "https://fellowproducts.com/products/series-1-storage-pad"
@@ -1371,7 +1371,7 @@
    "type": "Replacement Part",
    "priceCents": 2495,
    "compareAtCents": 2495,
-   "available": false,
+   "available": true,
    "description": "A replacement lift-out water tank designed for use with Espresso Series 1. Not compatible with Aiden Precision Coffee Maker.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_WaterTank01.png?v=1775081152",
    "url": "https://fellowproducts.com/products/series-1-water-tank"
@@ -1382,7 +1382,7 @@
    "type": "Replacement Part",
    "priceCents": 750,
    "compareAtCents": 750,
-   "available": false,
+   "available": true,
    "description": "A replacement rotary dial cap designed for use with Espresso Series 1 only.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_RotaryDialCap.png?v=1775081843",
    "url": "https://fellowproducts.com/products/series-1-rotary-dial-cap"
@@ -1393,7 +1393,7 @@
    "type": "Replacement Part",
    "priceCents": 1995,
    "compareAtCents": 1995,
-   "available": false,
+   "available": true,
    "description": "A replacement drip tray cover designed to sit atop the Espresso Series 1 drip tray base.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_DripTrayCover.png?v=1775082286",
    "url": "https://fellowproducts.com/products/series-1-drip-tray-cover"
@@ -1404,7 +1404,7 @@
    "type": "Replacement Part",
    "priceCents": 1495,
    "compareAtCents": 1495,
-   "available": false,
+   "available": true,
    "description": "A replacement drip tray base designed for use with Espresso Series 1 with a max fill indicator.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_DripTrayBase.png?v=1775082342",
    "url": "https://fellowproducts.com/products/series-1-drip-tray-base"
@@ -1415,7 +1415,7 @@
    "type": "Replacement Part",
    "priceCents": 995,
    "compareAtCents": 995,
-   "available": false,
+   "available": true,
    "description": "A replacement steam wand cleaning tool designed for use with Espresso Series 1.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_SteamWandCleaner.png?v=1775081542",
    "url": "https://fellowproducts.com/products/series-1-steam-wand-cleaning-tool"
@@ -1426,7 +1426,7 @@
    "type": "Accessories",
    "priceCents": 2995,
    "compareAtCents": 2995,
-   "available": false,
+   "available": true,
    "description": "The Magnetic Dosing Funnel keeps coffee grounds where they belong during grinding and distribution. A wide opening gives you room to work while preventing grounds from spilling over the edge of the portafilter, supporting cleaner, more efficient puck prep. Magnets secure the funnel firmly in place on 58 mm portafilters, so it stays put as you grind, distribute, and prep. When it’s time to brew, simply lift it off for a smooth transition from prep to extraction.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/PDPImages_EspressoAccessories_DosingFunnel_Black.png?v=1766449596",
    "url": "https://fellowproducts.com/products/espresso-58-mm-magnetic-dosing-funnel"
@@ -1437,7 +1437,7 @@
    "type": "Accessories",
    "priceCents": 3995,
    "compareAtCents": 3995,
-   "available": false,
+   "available": true,
    "description": "The WDT Tool supports precise puck prep by breaking up clumps and distributing grounds evenly before tamping. Fine, angled needles gently rake through coffee, helping reduce channeling and promote more consistent extraction. A smooth slide-open mechanism reveals the needles during use and retracts them fully for safe storage between shots. The needles are precision instruments and can easily be bent, handle with care.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/PDPImages_EspressoAccessories_WDTTool_Black.png?v=1766449571",
    "url": "https://fellowproducts.com/products/espresso-wdt-tool"
@@ -1448,7 +1448,7 @@
    "type": "Accessories",
    "priceCents": 9995,
    "compareAtCents": 9995,
-   "available": false,
+   "available": true,
    "description": "The Guided Tamper helps you tamp every shot with consistency and precision. A spring-loaded, self-leveling design applies even pressure as you press down, supporting more balanced extractions with less guesswork. A built-in volumetric guide provides clear visual feedback, helping you repeat the same dose and pressure from shot to shot for better tasting espresso.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/SERIES1_GUIDEDTAMPER_34_37d42581-546f-443b-8550-6326687de07e.png?v=1767654728",
    "url": "https://fellowproducts.com/products/espresso-guided-tamper"
@@ -1470,7 +1470,7 @@
    "type": "Accessories",
    "priceCents": 3995,
    "compareAtCents": 3995,
-   "available": false,
+   "available": true,
    "description": "The knock box is designed to move in step with your espresso workflow. A silicone-wrapped knock bar absorbs impact while releasing used pucks cleanly, keeping the process smooth and uninterrupted. Its compact, weighted form stays put on the counter and sits comfortably beside Espresso Series 1.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Knockbox_Black.png?v=1773428852",
    "url": "https://fellowproducts.com/products/espresso-knock-box"
@@ -1481,7 +1481,7 @@
    "type": "Replacement Part",
    "priceCents": 2495,
    "compareAtCents": 2495,
-   "available": false,
+   "available": true,
    "description": "A 10 oz stainless steel steaming pitcher designed for use with Espresso Series 1.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_MilkPItcher.png?v=1775082004",
    "url": "https://fellowproducts.com/products/series-1-stainless-steel-steaming-pitcher"
@@ -1492,7 +1492,7 @@
    "type": "Replacement Part",
    "priceCents": 2495,
    "compareAtCents": 2495,
-   "available": false,
+   "available": true,
    "description": "An espresso tamper designed for use with Espresso Series 1 and its 58 mm portafilter.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/FELLOW-ESPRESSO-SERIES1-TAMPER-BLACK.png?v=1773256486",
    "url": "https://fellowproducts.com/products/series-1-tamper"
@@ -1503,7 +1503,7 @@
    "type": "Replacement Part",
    "priceCents": 1495,
    "compareAtCents": 1495,
-   "available": false,
+   "available": true,
    "description": "Cleaning tablets designed for use with Espresso Series 1 to remove coffee oils and residue from the grouphead during maintenance.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_BackflushTablets.png?v=1775082653",
    "url": "https://fellowproducts.com/products/series-1-grouphead-cleaning-tablets"
@@ -1514,7 +1514,7 @@
    "type": "Replacement Part",
    "priceCents": 1495,
    "compareAtCents": 1495,
-   "available": false,
+   "available": true,
    "description": "A shot splitter attachment designed for use with Espresso Series 1 to divide a double shot into two cups.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_ShotSplitter.png?v=1775081766",
    "url": "https://fellowproducts.com/products/series-1-shot-splitter-attachment"
@@ -1525,7 +1525,7 @@
    "type": "Replacement Part",
    "priceCents": 1495,
    "compareAtCents": 1495,
-   "available": false,
+   "available": true,
    "description": "An 18 g pressurized double shot basket compatible with 58 mm portafilters, designed for use with Espresso Series 1.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Replacement_SingleWallBasket01.png?v=1775081323",
    "url": "https://fellowproducts.com/products/series-1-18-g-double-shot-basket"
@@ -1536,7 +1536,7 @@
    "type": "Accessories",
    "priceCents": 3495,
    "compareAtCents": 3495,
-   "available": false,
+   "available": true,
    "description": "The Espresso Barista Towels are designed for the everyday demands of espresso prep and clean-up. Made from premium microfiber, they absorb moisture quickly and dry fast, helping you keep your espresso machine, steam wand, and workspace clean between shots. Durable and easy to care for, this three-pack supports efficient daily maintenance without slowing down your workflow, so your espresso station stays clean, shot after shot.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/PDPImages_EspressoAccessories_BaristaTowelSet_3_47b76727-ac2f-40f2-9c8d-398101e10389.png?v=1766450883",
    "url": "https://fellowproducts.com/products/espresso-barista-towel-set-3-pack"
@@ -1580,7 +1580,7 @@
    "type": "Coffee",
    "priceCents": 2900,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Brew away your wintry blues with this week’s herbal infusion, Love Tea from Brooklyn-based brand Masha. Handcrafted with anise hyssop, roses, and red cedar, this uplifting yet relaxing blend has aromatic tasting notes of fennel and florals—ideal to keep you cozy while looking forward to warmer days of spring ahead. 🌿 Type: Herbal 📝 Brew Guide: https://drop.fyi/9e35e2 ⚖️ Bag Size: 1.5 oz (42.5g)",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/02.02.26_drops_image_text_Masha_LoveTea.jpg?v=1769808936",
    "url": "https://fellowproducts.com/products/love"
@@ -1679,7 +1679,7 @@
    "type": "Coffee",
    "priceCents": 2000,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "The S.O. Blend is the result of significant effort and years of building long lasting relationships with coffee producers. These select offerings create a beautifully balanced, seasonally reflective coffee that brings together the best of our favorite coffee producing regions. Top quality specialty coffees from East Africa, Central, & South America offer caramel sweetness, chocolate layered with dark caramel, and a rich body. This tried and true coffee is the kind of cup you want to drink every day.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/SO_Blend_Drip_2025.png?v=1757442724",
    "url": "https://fellowproducts.com/products/coava-s-o-blend"
@@ -1723,7 +1723,7 @@
    "type": "Coffee",
    "priceCents": 2600,
    "compareAtCents": 2400,
-   "available": false,
+   "available": true,
    "description": "From the very first sip, the sweetness and vibrancy of this decaf delighted our palates. La Angostura was “mountain water processed”, an organic process similar to Swiss Water which delicately removes caffeine while preserving the coffee’s nuanced depth of flavor. We tasted dry berries, sugarcane, cocoa, burnt caramel, citrus zest, and sweet potato dessert.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/05.16.24_product_image_no_bg_1.png?v=1765998524",
    "url": "https://fellowproducts.com/products/la-angostura-decaf"
@@ -1734,7 +1734,7 @@
    "type": "Coffee",
    "priceCents": 2600,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Over the past decade, Mexico's specialty coffee scene has flourished, driven in large part by the passion of Mexican baristas and influenced by socio-political dynamics. As the landscape evolves, there's a notable push towards enhanced quality, innovative processing, and diverse varieties, resulting in some truly exceptional coffees. This well-curated blend provides a sensory journey through the world of Mexican coffee with a medley of distinct varieties, washed and naturally processed, brought together by multiple producers to capture the dynamic narrative of the country in every sip. Expect a complex cup of cataloupe, clementine, and honeysuckle.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/LA_UNION_FELLOWS-AlexMorales.webp?v=1765996083",
    "url": "https://fellowproducts.com/products/la-union-blend"
@@ -1822,7 +1822,7 @@
    "type": "Internal",
    "priceCents": 39900,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/AidenPrecisionCoffeeMakerMW9.png?v=1743115665",
    "url": "https://fellowproducts.com/products/aiden-personalized-carter"
@@ -1855,7 +1855,7 @@
    "type": "Replacement Part",
    "priceCents": 1995,
    "compareAtCents": 1995,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_IndividualParts_Sifter.png?v=1775497990",
    "url": "https://fellowproducts.com/products/matcha-set-sifter"
@@ -1877,7 +1877,7 @@
    "type": "Replacement Part",
    "priceCents": 1995,
    "compareAtCents": 1995,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_MatchaSetWhisk.png?v=1775778264",
    "url": "https://fellowproducts.com/products/matcha-set-whisk"
@@ -1888,7 +1888,7 @@
    "type": "Internal",
    "priceCents": 1995,
    "compareAtCents": 1995,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_IndividualParts_WhiskStand_Black.png?v=1775498120",
    "url": "https://fellowproducts.com/products/matcha-set-whisk-holder"
@@ -1899,7 +1899,7 @@
    "type": "Internal",
    "priceCents": 2995,
    "compareAtCents": 2995,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Fellow_Matcha_Set_Black_03-c.png?v=1763405458",
    "url": "https://fellowproducts.com/products/matcha-set-base"
@@ -1910,7 +1910,7 @@
    "type": "",
    "priceCents": 3995,
    "compareAtCents": 3995,
-   "available": false,
+   "available": true,
    "description": "Please note the Matte White is Frosted Glass.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_IndividualParts_Bowl_Black.png?v=1775498203",
    "url": "https://fellowproducts.com/products/matcha-set-ceramic-bowl"
@@ -1921,7 +1921,7 @@
    "type": "Coffee",
    "priceCents": 2900,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Meet your new go-to herbal tea, hand-crafted by Brooklyn's Masha Tea. Featuring anise hyssop, roses, and red cedar, this uplifting yet relaxing tea has aromatic tasting notes of fennel and florals.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Untitled_79fea2b7-ec78-4684-b13f-70f2632c4a85.png?v=1762469545",
    "url": "https://fellowproducts.com/products/love-tea"
@@ -1943,7 +1943,7 @@
    "type": "Bundle",
    "priceCents": 12100,
    "compareAtCents": 13425,
-   "available": false,
+   "available": true,
    "description": "Save on a set of six Pirch Espresso Glasses. Choose any three pairs in the color and size of your liking, all featuring flavor enhancing geometry to bring out the best in your espresso creations. Kits + bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_PirchEspressoGlasses_6pk_2_1.png?v=1789062756",
    "url": "https://fellowproducts.com/products/pirch-espresso-glass-6-pack"
@@ -1965,7 +1965,7 @@
    "type": "Brew",
    "priceCents": 12995,
    "compareAtCents": 12995,
-   "available": false,
+   "available": true,
    "description": "The Matcha Set is designed to make preparing matcha feel natural and consistent. Each tool fits comfortably in hand and works together, from sifting and whisking to serving and cleanup. The result is a ritual that’s easy to return to, whether you’re making matcha every day or slowing down when you have the time.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_MatchaSet_Woodland_1.png?v=1790791033",
    "url": "https://fellowproducts.com/products/matcha-set"
@@ -1998,7 +1998,7 @@
    "type": "Coffee",
    "priceCents": 2250,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "To create Decaf Asterisk, Olympia works with Colombia's San Sebastian Project, which develops lasting, quality-focused relationships between farmer and roaster. Olympia’s team samples hundreds of coffees every week throughout the two growing seasons in La Plata and make multiple farm visits each year. This lot was processed at the Colombian Decaf Plant, La Serrania, where they use raw sugar converted to Ethyl Acetate to extract the caffeine from the coffee. The result is a flavorful cup of milk chocolate, marshmallow, and graham cracker.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/DecafAsterisk2023_e91cbf33-e48f-4faa-98c1-9db92694cfcb_1_-OliverStormshak_1.png?v=1759531289",
    "url": "https://fellowproducts.com/products/decaf-asterisk-fellow"
@@ -2009,7 +2009,7 @@
    "type": "",
    "priceCents": 1495,
    "compareAtCents": 1495,
-   "available": false,
+   "available": true,
    "description": "Great coffee starts with a clean machine. Over time, minerals in water can leave behind buildup that affects flavor and slows performance. Our Descaling Concentrate removes mineral buildup and limescale so your Aiden Precision Coffee Maker, Espresso Series 1, or Fellow kettle stays fresh, reliable, and ready to brew the coffee you love.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/100825_Website_PDP_Descaler__2x_6cdbaf63-5a29-4c89-ac77-ca8c9deba663.png?v=1769464882",
    "url": "https://fellowproducts.com/products/descaling-concentrate"
@@ -2020,7 +2020,7 @@
    "type": "Accessories",
    "priceCents": 2199,
    "compareAtCents": 2199,
-   "available": false,
+   "available": true,
    "description": "Overview Keeping your machine clean is essential and makes the biggest difference between great espresso or expensive repairs. The Urnex Cafiza commercial cleaning powder is specifically formulated to remove coffee oil build up and keep your machine clean. Specifications Size/Weight - 566g (20oz) NSF Certified Instructions Super-Automatic Espresso Machines - Do not use with Super-Automatic machines. For Super-Automatic espresso machines, please use Cafiza cleaning tablets . Traditional Espresso Machines - For traditional espresso machines you will need to ensure you have a backflush cleaning disk and then follow the instructions in the guide below or watch the video below: Written instructio",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/cafiza20oz_2_1pwqfgvvlrvthdqs.png?v=1759183983",
    "url": "https://fellowproducts.com/products/cafiza-cleaning-powder"
@@ -2031,7 +2031,7 @@
    "type": "Accessories",
    "priceCents": 2599,
    "compareAtCents": 2599,
-   "available": false,
+   "available": true,
    "description": "Overview Urnex professional descaling liquid concentrate. Item Details Specifications Size: 1 Liter (33.6oz) bottle Weight: Approx. 2lbs Includes measuring cup for easy dosage Non-toxic, biodegradable, and safe-descaler Instructions For commercial usage, use 1 part Dezcal for every 10 parts warm water. For in tank descaling, use 1oz of Dezcal for each liter (33.6oz) of water tank capacity. For all use cases, please follow the instructions printed on the bottle. Safety Data Sheet Download the Urnex safety data sheet for Dezcal liquid descaler. Questions on this item? Contact us.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/4250015_1000.png?v=1759183732",
    "url": "https://fellowproducts.com/products/dezcal-liquid-descaler"
@@ -2042,7 +2042,7 @@
    "type": "Drinkware",
    "priceCents": 4495,
    "compareAtCents": 4495,
-   "available": false,
+   "available": true,
    "description": "From the first sip to the last, Pirch makes espresso feel more considered. The shape supports clean sips and smooth milk integration, while the balanced weight keeps the glass comfortable in hand. Each piece catches light differently, making even everyday drinks feel a little more special.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_PirchEspressoGlasses_Smoke_1-Espresso.png?v=1773358795",
    "url": "https://fellowproducts.com/products/pirch-espresso-glasses"
@@ -2064,7 +2064,7 @@
    "type": "Internal",
    "priceCents": 195,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "",
    "imageUrl": null,
    "url": "https://fellowproducts.com/products/descaler-cx-use-only"
@@ -2097,7 +2097,7 @@
    "type": "Bundle",
    "priceCents": 25900,
    "compareAtCents": 30490,
-   "available": false,
+   "available": true,
    "description": "Precise temperature control sets the foundation, while your chosen brew method shapes the cup. From steady pour-over to rich French press, the tools in this kit help you brew with more consistency, better extraction, and fewer variables to manage. The result is coffee that’s easier to dial in and easier to repeat. Kits + bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_ThePourOverKit_1_bf148788-0e0b-47ca-a862-eb44dff287eb.png?v=1773358455",
    "url": "https://fellowproducts.com/products/the-signature-brew-kit"
@@ -2108,7 +2108,7 @@
    "type": "Bundle",
    "priceCents": 27100,
    "compareAtCents": 29490,
-   "available": false,
+   "available": true,
    "description": "A consistent grind brings out the best in your coffee, and airtight storage helps keep it there. This kit protects flavor from the first grind to the last scoop, making great coffee easier to repeat over time. Kits + bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_Bundles_GrinditKit_Hero_7b154c35-a2dd-4c24-9b2f-a9439d68fa0c.png?v=1784758276",
    "url": "https://fellowproducts.com/products/the-grind-it-kit"
@@ -2119,7 +2119,7 @@
    "type": "Bundle",
    "priceCents": 30392,
    "compareAtCents": 37990,
-   "available": false,
+   "available": true,
    "description": "Bundle and save! Mix and match your favorite electric kettle with an award-winning coffee grinder to be your own at-home barista. Now you’re ready to grind and brew the perfect espresso, pour-over, cold brew, and more. Kits + bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_Bundles_ElectricKit_Hero.png?v=1784826402",
    "url": "https://fellowproducts.com/products/the-electric-kit"
@@ -2130,7 +2130,7 @@
    "type": "Bundle",
    "priceCents": 59980,
    "compareAtCents": 74975,
-   "available": false,
+   "available": true,
    "description": "From heating and grinding to brewing and weighing, each tool plays a clear role in the process. Thoughtful design and precise control make it easier to dial in your routine, stay consistent, and enjoy the craft of making coffee without overcomplicating it. Kits + bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_Bundles_BYOBB_Hero.gif?v=1784760481",
    "url": "https://fellowproducts.com/products/build-your-own-brew-bar"
@@ -2141,7 +2141,7 @@
    "type": "Bundle",
    "priceCents": 37588,
    "compareAtCents": 46985,
-   "available": false,
+   "available": true,
    "description": "Bundle, save, and weigh your options! Mix and match an award-winning grinder with a sleek Atmos Vacuum Canister to keep your beans fresh as the day they were roasted, then top it all off with Tally™ Pro. With top-of-the-line accuracy, a luminous OLED screen, and unique Brew Assist™ Mode for perfectly proportioned pour-over, Tally™ Pro is the ultimate coffee scale. Kits + bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_Bundles_WeighToGo_Hero_766f9314-b89e-489c-b44b-2f57fbd0ae62.png?v=1784759333",
    "url": "https://fellowproducts.com/products/the-weigh-to-go-kit"
@@ -2152,7 +2152,7 @@
    "type": "Bundle",
    "priceCents": 71900,
    "compareAtCents": 89880,
-   "available": false,
+   "available": true,
    "description": "Bundle and save! Everything you need to brew the best coffee at home from start to finish—no barista skills required. This all-in-one package includes our award-winning Aiden Precision Coffee Maker, a grinder of your choice, an Atmos Electric Vacuum Canister to keep your beans fresh, a Tally Pro Precision Scale for perfect measurements, and a bag of specialty coffee to kickstart your journey. Our biggest bundle ever makes it easy to elevate your coffee game. Kits + bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_Bundles_BigAidenKit_Hero.png?v=1784757057",
    "url": "https://fellowproducts.com/products/the-big-aiden-bundle"
@@ -2163,7 +2163,7 @@
    "type": "Bundle",
    "priceCents": 49900,
    "compareAtCents": 59990,
-   "available": false,
+   "available": true,
    "description": "Freshly ground coffee sets the foundation, and Aiden carries it through with precise control over temperature, timing, and water flow. Each brew is easier to dial in and easier to repeat, day after day. Kits + bundles cannot be combined with other discount codes.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Website_PDP_Bundles_AidenGrinder_Hero.png?v=1784757041",
    "url": "https://fellowproducts.com/products/the-aiden-grinder-kit"
@@ -2185,7 +2185,7 @@
    "type": "Coffee",
    "priceCents": 1900,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Utopian is dedicated to creating a sustainable supply chain, and this blend combines two Latin American coffees that are Regenerative Organic Certified: the highest standard for organic agriculture. It’s warm and toasty, but not overly so, with notes of palo sant o, campfire 'mallows, Mrs. Buttersworth 🌎 Origin: Nicaragua and Peru 🔬 Variety: Catimor, Catuai, Parainema, Caturra, Pache, Typica ⛰️ Elevation: 1,700 - 1,990 MASL 🔥 Roast: Dark ⚖️ Bag Size: 10.93 oz",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/ObsidianFellow_2.png?v=1779255480",
    "url": "https://fellowproducts.com/products/obsidian"
@@ -2262,7 +2262,7 @@
    "type": "Gift product",
    "priceCents": 2600,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Square Mile was co-founded by James Hoffmann who you may know from his fantastic coffee education videos, and their sourcing is world class. This coffee brings back aspects of Guatemala terroir we haven’t seen in recent years: a distinct florality that really points to the quality of the green coffee. We tasted black cherry, nectarine, English breakfast tea, and florals. 🌎Origin: Huehuetenango, Guatemala 💦 Process: Washed 🔬 Variety: Caturra, Pache ⛰️ Elevation: 1,735 - 1,765 MASL 🔥 Roast: Light ⚖️ Bag Size: 350 g (12.3 oz)",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/07.29.25_drops_PDP_SquareMile.png?v=1757446714",
    "url": "https://fellowproducts.com/products/shoondhisa-copy"
@@ -2273,7 +2273,7 @@
    "type": "Replacement Part",
    "priceCents": 11000,
    "compareAtCents": 11000,
-   "available": false,
+   "available": true,
    "description": "EKG : This product is compatible with the EKG base. Do not use with EKG Pro, EKG Pro Studio, or Electric Clyde base. EKG Pro : This product is compatible with the EKG Pro and EKG Pro Studio bases. Do not use with the EKG or Electric Clyde bases. EKG Pro Studio : This product is compatible with the EKG Pro and EKG Pro Studio kettle bases. Do not use with the EKG or Electric Clyde bases.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Corvo_EKG_Pro_Matte_Black_Walnut-2.png?v=1774051782",
    "url": "https://fellowproducts.com/products/corvo-ekg-electric-kettle-body"
@@ -2295,7 +2295,7 @@
    "type": "Coffee Beans",
    "priceCents": 2300,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Based in Greenville, SC, Wimp is flipping the script on decaf coffee being for “wimps” with their vibrant offerings. Coltrane is one of their most-loved staples, decaffeinated with natural ethyl acetate to remove 97% of caffeine while retaining the coffee’s flavor and complexity. We tasted maple syrup, tangerine, and stewed apples. 🌎 Origin: Colombia 💦 Process: Washed EA Decaf 🔬 Variety: Various ⛰️ Elevation: 1,700 - 1,900 MASL 🔥 Roast: Medium ⚖️ Bag Size: 12 oz",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/WimpDecafColtrane-single_-_Matthew_Smith.png?v=1757446671",
    "url": "https://fellowproducts.com/products/coltrane"
@@ -2306,7 +2306,7 @@
    "type": "Coffee",
    "priceCents": 2600,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "Colombian producer Andres Cardona is known for his inventive and experimental processing. For this Purple Honey lot, the coffee was fermented with sugar cane honey for 96 hours before being dried, creating a unique enhanced sweetness. We tasted blueberry, grape, and cacao nibs. 🌎 Origin: Antioquia, Colombia 🍯 Process: Natural Honey Co-Ferment 🔬 Variety: Castillo, Colombia ⛰️ Elevation: 1,650 MASL 🔥 Roast: Light ⚖️ Bag Size: 8oz (227g)",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/250313KOSandrescardonacorrectsize_49deba27-26a7-4ce8-9778-d9fe201d9dbf.png?v=1757446429",
    "url": "https://fellowproducts.com/products/andres-cardona-purple-honey"
@@ -2339,7 +2339,7 @@
    "type": "Coffee",
    "priceCents": 3800,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "This natural process coffee comes from the Suke Quto farm which is at the forefront of Ethiopia’s regenerative organic agriculture movement. It went through the chemical-free Swiss Water decaffeination process to retain its beautiful flavors from Ethiopia’s Guji Zone. We tasted mango, coconut, and muscovado sugar. 🌍Origin: Guji, Ethiopia 🌞 Process: Natural + Swiss Water Decaf 🔬 Variety: Kurume, Welicho, Ethiopia Heirloom ⛰️ Elevation: 1,800 - 2,200 MASL 🔥 Roast: Medium ⚖️ Bag Size: 250 g (8.8 oz)",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Line_Suke_Decaf_no_bg.png?v=1757446707",
    "url": "https://fellowproducts.com/products/ethiopia-suke-decaf-swp-reserve"
@@ -2394,7 +2394,7 @@
    "type": "",
    "priceCents": 1000,
    "compareAtCents": 1000,
-   "available": false,
+   "available": true,
    "description": "Compatible with our award-winning Carter Move Mug, this uniquely angled lid slides open with the flick of a thumb for mid-commute coffee breaks, then effortlessly slides back securing your drink and locking in heat and flavor.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Carter_Slide_Lid_Smoke_Green_c68410db-8400-4410-b215-7c566928501c.png?v=1757442324",
    "url": "https://fellowproducts.com/products/carter-slide-lock-lid"
@@ -2438,7 +2438,7 @@
    "type": "Coffee",
    "priceCents": 2400,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "This coffee is a beautiful easy-sipper from Colombia’s mountainous Tolima region, that Estellar founder Alejandra likes to drink every morning. We tasted brown sugar, stone fruit, and nutty almond. 🌎 Origin: Tolima, Colombia 💦 Process: Washed 🔬 Variety: Caturra ⛰️ Elevation: 1,850 MASL 🔥 Roast: Light-Medium ⚖️ Bag Size: 300 g (10.5 oz)",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/05.20.25_drops_PDP_estellar_esmeralda_transparent.png?v=1757446681",
    "url": "https://fellowproducts.com/products/esmeralda"
@@ -2625,7 +2625,7 @@
    "type": "Coffee",
    "priceCents": 2600,
    "compareAtCents": null,
-   "available": false,
+   "available": true,
    "description": "This lot comes from the Cyesha Washing Station, where volcanic soils and high elevation create exceptional flavors. Look for sweet yet subtle notes of cranberry, raisin, and clementine. 🌍 Origin: Nyamasheke, Rwanda 🌞 Process: Natural 🔬 Variety: Bourbon ⛰️ Elevation: 1,550 - 1,800 MASL 🔥 Roast: Light ⚖️ Bag Size: 12 oz (340 g)",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/03.11.25_drops_image_text_brandywine_backup_8a7073c3-b8f1-4551-bf39-b28262df79f6.png?v=1757446572",
    "url": "https://fellowproducts.com/products/fellow-rwanda-cyesha-natural-1"
@@ -2735,7 +2735,7 @@
    "type": "Espresso Machine",
    "priceCents": 149995,
    "compareAtCents": 149995,
-   "available": false,
+   "available": true,
    "description": "Series 1 is designed to feel approachable from the first shot. Clear guidance and thoughtful defaults help you get started without intimidation, while the machine’s precision removes much of the variability that makes espresso feel fragile or inconsistent. Over time, that confidence turns into control. Series 1 gives you a stable foundation to refine recipes, repeat your best results, and explore espresso more deeply. Whether you’re learning, dialing in, or settling into a daily routine, the experience stays clear, dependable, and rewarding. 2-year standard warranty with option to extend. Grinder sold separately.",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/Web_PDP_Series1_Black_1.png?v=1773352064",
    "url": "https://fellowproducts.com/products/espresso-series-1"
@@ -2746,7 +2746,7 @@
    "type": "Drinkware",
    "priceCents": 3500,
    "compareAtCents": 3500,
-   "available": false,
+   "available": true,
    "description": "Our latest Artist Series Carter Wide Mug is by Melissa Koby. Blending watercolor painting and digital illustration, Melissa created this tranquil layered landscape as a reminder to pay attention to simple moments between the hills and valleys of your day. Each mug is limited edition with royalties going directly to the artist. Collect a thoughtful and unique addition to your routine, lovingly customized and designed for uncompromised coffee wherever you go. 12 oz Matte White Carter Wide Mug with digital printing. Available online and in our San Francisco store. Cup Holder Compatibility: Does not fit in most standard cup holders",
    "imageUrl": "https://cdn.shopify.com/s/files/1/0057/6235/1219/files/PeaceInBetweenCarterWideMug_MelissaKoby_MatteWhite_1.png?v=1757442719",
    "url": "https://fellowproducts.com/products/peace-in-between-carter-wide-mug"

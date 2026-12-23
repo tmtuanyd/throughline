@@ -15,6 +15,8 @@ const pageSchema = z.object({
   ),
 });
 
+/** Stock and price depend on the visitor's country, so ask for one market instead of wherever this machine is. Prices are shown in US dollars. */
+const MARKET = "US";
 const HEADERS = { "User-Agent": "Throughline/0.1 (catalogue import)" };
 
 /** True when robots.txt lets anyone read the catalogue and sets no separate terms for agents. */
@@ -41,7 +43,7 @@ export async function fetchShopifyCatalogue(storeUrl: string, { hasOwnerPermissi
       throw new Error(`${origin} sets its own terms for automated access. Import it only with the owner's permission, using --owner-approved.`);
     }
   }
-  const response = await fetch(`${origin}/products.json?limit=250`, { headers: HEADERS });
+  const response = await fetch(`${origin}/products.json?limit=250&country=${MARKET}`, { headers: HEADERS });
   if (!response.ok) throw new Error(`${origin} did not return a product list (${response.status}). Is it a Shopify store?`);
 
   return pageSchema.parse(await response.json()).products.map(({ variants, images, ...product }) => ({
