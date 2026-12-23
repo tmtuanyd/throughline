@@ -1,3 +1,4 @@
+import type { DecisionKind } from "@/generated/prisma/enums";
 import { z } from "zod";
 import { claimSchema } from "./claims";
 
@@ -51,7 +52,8 @@ export const dossierSchema = z.object({
     references: z
       .array(z.object({ evidence: z.string().regex(/^E\d+$/), take: z.string().max(180).describe("What to borrow from this picture, and what to leave.") }))
       .min(2)
-      .max(4),
+      .max(4)
+      .describe("The picture closest to the finished frame goes first: it stands in for the shoot in the layouts people review."),
     avoid: z.string().max(240),
   }),
   variants: z.array(variantSchema).min(2).max(3).describe("One per channel. Each must be written for how people use that channel, not resized."),
@@ -69,3 +71,5 @@ export const CHANNEL_LABEL: Record<Variant["channel"], string> = {
   meta_story: "Instagram story",
   google_search: "Google search",
 };
+
+export const DECISION_LABEL = { approve: "Approved", request_changes: "Sent back for changes", reject: "Turned down" } as const satisfies Record<DecisionKind, string>;

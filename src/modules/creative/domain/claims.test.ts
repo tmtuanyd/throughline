@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { findClaimProblems } from "./claims";
+import { findClaimProblems, findSupport } from "./claims";
 
 const evidence = new Map([
   ["E1", "AB-01 performance\nCTR 1.92%, purchases 1,204, spend $2,940, CTR -53.2%, ROAS 2.41x"],
@@ -25,4 +25,15 @@ test("rejects evidence that was never collected", () => {
 
 test("does not treat ad codes, dates or years as figures", () => {
   expect(problems("AB-77 has slipped since 8 December 2026.", ["E2"])).toEqual([]);
+});
+
+test("does not accept the same number in a different unit", () => {
+  expect(problems("They paid $2.41.", ["E1"])).toEqual(["unsupported_figures"]);
+});
+
+test("points at the figures and words a claim repeats, and at nothing else", () => {
+  const marked = (claim: string, text: string) => findSupport(claim, text).map(({ start, end }) => text.slice(start, end));
+  expect(marked("CTR fell to 1.92% on $2,940.", evidence.get("E1")!)).toEqual(["1.92%", "$2,940"]);
+  expect(marked("Frequency was 1.7.", "CTR 1.70%, frequency 1.7")).toEqual(["1.7"]);
+  expect(marked('One buyer said "they ran small on me".', evidence.get("E2")!)).toEqual(["They ran small on me"]);
 });

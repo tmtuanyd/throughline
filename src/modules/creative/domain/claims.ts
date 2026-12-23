@@ -15,26 +15,47 @@ export type ClaimProblem =
 
 interface Figure {
   written: string;
+  start: number;
+  /** "$", "%", "x" or empty when the number stands alone. */
+  unit: string;
   value: number;
   decimals: number;
 }
 
 const AD_CODE = /\b[A-Z]{2}-\d+\b/g;
-const FIGURE = /([$€£]?)(\d[\d,]*)(\.\d+)?(%|x\b)?/g;
+const FIGURE = /([$€£]?)(\d+(?:,\d{3})*)(\.\d+)?(%|x\b)?/g;
 
 function figuresIn(text: string): Figure[] {
-  return [...text.replace(AD_CODE, "").matchAll(FIGURE)].flatMap(([written, currency, whole, fraction, unit]) => {
+  return [...text.replace(AD_CODE, (code) => " ".repeat(code.length)).matchAll(FIGURE)].flatMap((match) => {
+    const [written, currency, whole, fraction, unit] = match;
     const value = Number(`${whole!.replaceAll(",", "")}${fraction ?? ""}`);
     // Bare small integers are dates, counts of days or list sizes, and bare 20xx numbers are years.
     const isBareInteger = !currency && !unit && !fraction;
     if (isBareInteger && (value <= 31 || (value >= 2000 && value < 2100))) return [];
-    return [{ written, value, decimals: fraction ? fraction.length - 1 : 0 }];
+    return [{ written, start: match.index, unit: currency || unit || "", value, decimals: fraction ? fraction.length - 1 : 0 }];
   });
 }
 
-/** 53% is supported by 53.2%, because it is the same number at the precision the claim uses. */
+/** 53% is supported by 53.2%, the same number at the precision the claim uses, but not by $53 or 53x. */
 const supports = (source: Figure, figure: Figure) =>
-  Number(source.value.toFixed(figure.decimals)) === figure.value;
+  Number(source.value.toFixed(figure.decimals)) === figure.value && (source.unit === figure.unit || source.unit === "" || figure.unit === "");
+
+const QUOTED = /["“]([^"”]{4,})["”]/g;
+
+/** The parts of a piece of evidence that a claim repeats: its figures and its quoted words, in reading order. */
+export function findSupport(claim: string, evidence: string): { start: number; end: number }[] {
+  const figures = figuresIn(claim);
+  const numbers = figuresIn(evidence)
+    .filter((source) => figures.some((figure) => source.unit === figure.unit && supports(source, figure)))
+    .map(({ start, written }) => ({ start, end: start + written.length }));
+  const quotes = [...claim.matchAll(QUOTED)].flatMap(([, words]) => {
+    const start = evidence.toLowerCase().indexOf(words!.toLowerCase());
+    return start === -1 ? [] : [{ start, end: start + words!.length }];
+  });
+  return [...numbers, ...quotes]
+    .sort((a, b) => a.start - b.start)
+    .filter((span, index, all) => index === 0 || span.start >= all[index - 1]!.end);
+}
 
 /** Finds claims that cite evidence the agent never collected, or quote a figure their evidence does not contain. */
 export function findClaimProblems(
