@@ -2,11 +2,13 @@
 
 An AI creative strategist for online brands. It reads an ad account, works out which ads are tired and which are failing for another reason, researches customers and rivals on the web, and argues for what to make next. Every claim leads back to its proof. A person approves the idea, sends it back or turns it down, and the strategist reads that reason before its next one.
 
-![Home page](docs/home.jpg)
+**[Open the live demo](https://throughline-gray-one.vercel.app)**. It replays real runs and is read-only.
+
+[![Home page](docs/home.jpg)](https://throughline-gray-one.vercel.app)
 
 **This is a software demo.** It is not affiliated with Allbirds or Fellow. Their product names, descriptions and prices come from their public stores and belong to them. The ads, results and account notes are made up, and labelled that way on every page. The ad pictures are original drawings that show a kind of product, not the brand's design. Web quotes and reference photographs are real and link to their source.
 
-## Try it
+## Run it yourself
 
 You need Node 22 or later. Postgres is included.
 
@@ -41,6 +43,8 @@ Set `AGENT_RUNNER` in `.env`.
 A full run takes several minutes and counts toward the limits of the account you use.
 
 In production anyone can read, but starting work and deciding on a dossier need the `ACCESS_CODE`, entered at `/unlock`.
+
+The live demo runs on Vercel with a Neon database and `AGENT_RUNNER=off`. To host your own copy, set `DATABASE_URL`, `AGENT_RUNNER` and `ACCESS_CODE`, then run `npx prisma migrate deploy` and `npx tsx prisma/seed.ts --if-empty` once against the new database.
 
 ## How it works
 
