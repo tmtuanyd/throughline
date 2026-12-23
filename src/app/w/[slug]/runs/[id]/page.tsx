@@ -6,8 +6,8 @@ import { findWorkspace, workspaceStore } from "@/modules/creative/store";
 
 export const metadata: Metadata = { title: "The strategist at work" };
 
-/** Server actions started from this route keep the agent running after the response is sent. */
-export const maxDuration = 800;
+/** A revision started here keeps running after the response is sent. 300 seconds is the most every Vercel plan allows. */
+export const maxDuration = 300;
 
 export default async function RunPage({ params }: PageProps<"/w/[slug]/runs/[id]">) {
   const { slug, id } = await params;

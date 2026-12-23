@@ -6,8 +6,10 @@ import { notFound } from "next/navigation";
 import { CaseBoard } from "@/components/case-board";
 import { DecisionPanel, ReviseButton } from "@/components/decision-panel";
 import { Exhibit } from "@/components/exhibit";
+import { ReadOnlyNote } from "@/components/read-only-note";
 import { StatusTag } from "@/components/status-tag";
 import { VariantPreview } from "@/components/variant-preview";
+import { canEdit } from "@/lib/access";
 import { DECISION_LABEL } from "@/modules/creative/domain/dossier";
 import { day } from "@/modules/creative/domain/format";
 import { findWorkspace, workspaceStore } from "@/modules/creative/store";
@@ -34,7 +36,7 @@ export default async function DossierPage({ params, searchParams }: PageProps<"/
   if (!latest || !shown) notFound();
 
   const { content } = shown;
-  const [evidence, ads] = await Promise.all([store.listEvidence(shown.runId), store.listAds()]);
+  const [evidence, ads, isEditor] = await Promise.all([store.listEvidence(shown.runId), store.listAds(), canEdit()]);
   const replaced = ads.find((ad) => ad.code === content.replacesAd);
   const photo = (ref: string) => evidence.find((item) => item.ref === ref);
   const standIn = photo(content.territory.references[0]!.evidence)?.imageUrl ?? null;
@@ -128,7 +130,11 @@ export default async function DossierPage({ params, searchParams }: PageProps<"/
           </div>
         </section>
 
-        {dossier.status === "awaiting_review" && shown.id === latest.id && <DecisionPanel slug={slug} number={dossier.number} version={latest.number} />}
+        {dossier.status === "awaiting_review" && shown.id === latest.id && (isEditor ? <DecisionPanel slug={slug} number={dossier.number} version={latest.number} /> : (
+          <ReadOnlyNote title="Waiting for a decision">
+            Here a person approves the idea, sends it back with a reason or turns it down. You are viewing a read-only copy. <Link className="link" href="/unlock">Enter the access code</Link> to decide.
+          </ReadOnlyNote>
+        ))}
 
         {decisions.length > 0 && (
           <section aria-labelledby="decisions">
@@ -136,7 +142,7 @@ export default async function DossierPage({ params, searchParams }: PageProps<"/
             <ul className="mt-4 divide-y divide-rule border-y border-rule">
               {decisions.map((decision) => <li key={decision.id} className="py-4"><p className="font-semibold">{DECISION_LABEL[decision.kind]} on {day(decision.at)}, version {decision.version}</p>{decision.note && <p className="mt-1 max-w-[70ch]">{decision.note}</p>}</li>)}
             </ul>
-            {dossier.status === "changes_requested" && <ReviseButton slug={slug} number={dossier.number} />}
+            {dossier.status === "changes_requested" && isEditor && <ReviseButton slug={slug} number={dossier.number} />}
           </section>
         )}
         <p><Link className="link" href={`/w/${slug}/runs/${shown.runId}`}>See how the strategist got here</Link></p>

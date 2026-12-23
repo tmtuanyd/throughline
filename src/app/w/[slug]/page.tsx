@@ -2,8 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AskForm } from "@/components/ask-form";
+import { ReadOnlyNote } from "@/components/read-only-note";
 import { ContactSheet } from "@/components/contact-sheet";
 import { StatusTag } from "@/components/status-tag";
+import { canEdit } from "@/lib/access";
+import { agentConfig } from "@/modules/creative/agent/config";
 import type { Verdict } from "@/modules/creative/domain/diagnosis";
 import { day } from "@/modules/creative/domain/format";
 import { findWorkspace, workspaceStore } from "@/modules/creative/store";
@@ -28,6 +31,7 @@ export default async function AccountPage({ params }: PageProps<"/w/[slug]">) {
   const workspace = await findWorkspace(slug);
   if (!workspace) notFound();
   const store = workspaceStore(workspace.id);
+  const canAsk = agentConfig().status === "ready" && (await canEdit());
   const [ads, dossiers, runs, events] = await Promise.all([store.listAds(), store.listDossiers(), store.listRuns(6), store.listEvents()]);
 
   return (
@@ -67,7 +71,11 @@ export default async function AccountPage({ params }: PageProps<"/w/[slug]">) {
         </section>
 
         <div className="space-y-14">
-          <AskForm slug={slug} />
+          {canAsk ? <AskForm slug={slug} /> : (
+            <ReadOnlyNote title="Watch it work">
+              This demo replays work the strategist did in real runs.{runs[0] && <> <Link className="link" href={`/w/${slug}/runs/${runs[0].id}`}>Replay the latest run</Link>, step by step.</>}
+            </ReadOnlyNote>
+          )}
           <section aria-labelledby="work">
             <h2 id="work" className="display text-3xl">Work so far</h2>
             {runs.length === 0 && <p className="mt-3 text-ink-soft">Nothing yet.</p>}

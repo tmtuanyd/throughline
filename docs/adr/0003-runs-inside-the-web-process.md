@@ -9,6 +9,6 @@
 
 **Choice.** Option 2. One brand has at most one run, and a demo has few brands. Progress is in the database, so closing the tab loses nothing, and the live view and the replay read the same rows.
 
-**Costs.** A restart ends the run. A serverless host has to allow long functions; the page asks for 800 seconds, which is less than the 20 minutes a run may take, so a long-running Node server is the better home.
+**Costs.** A restart ends the run. A serverless host has to allow long functions; free Vercel plans stop at 300 seconds, which is less than most runs need. The public demo there only replays, and live runs belong on a long-running Node server.
 
 **Revisit** when runs overlap regularly or have to survive a deploy. `executeRun` takes a workspace and a run, so a worker can call it unchanged.
