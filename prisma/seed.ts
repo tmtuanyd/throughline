@@ -17,7 +17,9 @@ interface CatalogueSnapshot {
 async function loadCatalogue(brand: BrandFixture, refresh: boolean): Promise<CatalogueSnapshot> {
   const file = `prisma/fixtures/${brand.slug}.json`;
   if (!refresh) return JSON.parse(await readFile(file, "utf8")) as CatalogueSnapshot;
-  const products = await fetchShopifyCatalogue(brand.storeUrl, { hasOwnerPermission: false });
+  const catalogue = await fetchShopifyCatalogue(brand.storeUrl, { hasOwnerPermission: false });
+  // The photographs belong to the brands, so the public demo neither copies nor links to them.
+  const products = catalogue.map((product) => ({ ...product, imageUrl: null }));
   const snapshot = { fetchedAt: new Date().toISOString(), products };
   await writeFile(file, `${JSON.stringify(snapshot, null, 1)}\n`);
   return snapshot;

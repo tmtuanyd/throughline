@@ -27,7 +27,7 @@ export default async function WorkspaceLayout({ children, params }: LayoutProps<
       <footer className="mt-24 border-t border-rule px-5 py-8 text-sm text-ink-soft sm:px-8 lg:px-12">
         <p className="max-w-[80ch]">
           A software demo, not affiliated with or endorsed by {workspace.name}. The ads, their results and the account notes were made up for it.
-          Product names, prices and photos come from <a className="link" href={workspace.storeUrl}>the public store</a> as of {day(workspace.importedAt)} {workspace.importedAt.getUTCFullYear()} and belong to their owners.
+          Product details come from <a className="link" href={workspace.storeUrl}>the public store</a> as of {day(workspace.importedAt)} {workspace.importedAt.getUTCFullYear()} and belong to their owners.
         </p>
       </footer>
     </>

@@ -4,7 +4,7 @@ An AI creative strategist for online brands. It reads an ad account, works out w
 
 ![Home page](docs/home.jpg)
 
-**This is a software demo.** It is not affiliated with Allbirds or Fellow. Their products, prices and photos come from their public stores. The ads, results and account notes are made up, and labelled that way on every page. Web quotes and reference photographs are real and link to their source.
+**This is a software demo.** It is not affiliated with Allbirds or Fellow. Their product names, descriptions and prices come from their public stores and belong to them. The ads, results and account notes are made up, and labelled that way on every page. The ad pictures are original drawings that show a kind of product, not the brand's design. Web quotes and reference photographs are real and link to their source.
 
 ## Try it
 
@@ -85,4 +85,11 @@ To connect a real ad platform, implement the `AdAccountSource` port in `sources/
 - The Claude API runner was tested against a scripted server, not the real API. The recorded runs used the Claude Code runner.
 - A run lives inside the server process. If the server restarts, the run stops, and the brand accepts new work again about 20 minutes later.
 - The quote checker refuses private network addresses, but looks a name up once to check it and again to fetch it. Put it behind an egress proxy before opening it to untrusted users.
+- The recorded runs looked at earlier versions of the ad pictures. The drawings keep the same words, colours and layout.
 - Stock and prices are those of the US market on the import date.
+
+## Credits and licence
+
+The code and the ad drawings are under the [MIT licence](LICENSE). Brand names and product descriptions belong to their owners.
+
+The screenshots show two photographs from Wikimedia Commons: "Renaissance gallery, Indianapolis Museum of Art" by Daderot (public domain) and "Fatigue at the British Museum, 13th July 2011" by Jeremy Weate ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped). In the app, every photograph is shown with its author, licence and source.
