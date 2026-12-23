@@ -1,0 +1,49 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: throughline
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/throughline
+      AGENT_RUNNER: "off"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npx prisma migrate deploy
+      - run: npx tsx prisma/seed.ts
+      - run: npm test
+      - run: npm run build
+      # The demo must work for someone who has just cloned it and has no AI account.
+      - name: Open the main pages of the built app
+        run: |
+          npx next start -p 3000 &
+          curl -sSf --retry 20 --retry-delay 1 --retry-all-errors -o /dev/null http://localhost:3000/
+          curl -sSf http://localhost:3000/w/allbirds | grep -q "Two ads are tired"
+          curl -sSf http://localhost:3000/w/allbirds/dossiers/1 | grep -q "The empty bench"
+          curl -sSf http://localhost:3000/w/fellow/dossiers/1 | grep -q "The water will wait"

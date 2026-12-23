@@ -62,6 +62,8 @@ src/modules/creative/
 src/app/     pages and server actions
 ```
 
+More detail: [architecture](docs/architecture.md) and the [decisions behind it](docs/adr).
+
 To connect a real ad platform, implement the `AdAccountSource` port in `sources/types.ts`. Nothing in `domain` or `agent` has to change.
 
 ![Layouts for each channel](docs/channels.jpg)
