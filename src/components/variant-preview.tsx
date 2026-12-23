@@ -8,9 +8,12 @@ interface PreviewProps {
   standIn: string | null;
 }
 
+/** The tall feed post stands on the left, with the wide layouts stacked beside it. */
+const SPAN: Record<Variant["channel"], string> = { meta_feed: "lg:row-span-2", meta_story: "lg:col-span-2", google_search: "lg:col-span-2" };
+
 export function VariantPreview({ variant, ...props }: PreviewProps & { variant: Variant }) {
   return (
-    <section aria-label={CHANNEL_LABEL[variant.channel]} className="min-w-0">
+    <section aria-label={CHANNEL_LABEL[variant.channel]} className={`min-w-0 ${SPAN[variant.channel]}`}>
       <h3 className="mb-4 text-xl font-bold">{CHANNEL_LABEL[variant.channel]}</h3>
       <Body variant={variant} {...props} />
     </section>
@@ -41,7 +44,7 @@ function Body({ variant, brand, host, standIn }: PreviewProps & { variant: Varia
       return (
         <ol className="flex gap-2 overflow-x-auto bg-film p-3">
           {variant.frames.map((frame, index) => (
-            <li key={index} className="flex aspect-[9/16] w-44 shrink-0 flex-col justify-between bg-film-soft p-4 text-on-film">
+            <li key={index} className="flex aspect-[9/16] w-48 shrink-0 lg:w-auto lg:min-w-44 lg:max-w-56 lg:flex-1 flex-col justify-between bg-film-soft p-4 text-on-film">
               <p className="display text-2xl">{frame.text}</p>
               <p className="text-sm text-on-film-soft"><span className="text-on-film">{frame.seconds} s.</span> {frame.visual}</p>
             </li>

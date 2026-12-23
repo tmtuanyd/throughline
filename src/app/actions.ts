@@ -11,11 +11,11 @@ import { findWorkspace, workspaceStore } from "@/modules/creative/store";
 /** What a form shows after it is sent. Null means nothing has gone wrong. */
 export type FormProblem = string | null;
 
-const LOCKED = "This demo is read-only. Enter the access code to make changes.";
+const LOCKED = "This demo is read-only. To make changes, enter the access code at /unlock.";
 
 const askSchema = z.object({ slug: z.string(), instruction: z.string().trim().min(8, "Say a little more about what you want to know.").max(1200) });
 
-export async function ask(_: FormProblem, form: FormData): Promise<FormProblem> {
+export async function ask(form: FormData): Promise<FormProblem> {
   if (!(await canEdit())) return LOCKED;
   const parsed = askSchema.safeParse(Object.fromEntries(form));
   if (!parsed.success) return parsed.error.issues[0]!.message;
@@ -32,7 +32,7 @@ const decisionSchema = z
   })
   .refine((decision) => decision.kind === "approve" || decision.note.length >= 8, "Add a reason. The strategist reads it before its next idea.");
 
-export async function decide(_: FormProblem, form: FormData): Promise<FormProblem> {
+export async function decide(form: FormData): Promise<FormProblem> {
   if (!(await canEdit())) return LOCKED;
   const parsed = decisionSchema.safeParse(Object.fromEntries(form));
   if (!parsed.success) return parsed.error.issues[0]!.message;
@@ -60,7 +60,7 @@ export async function decide(_: FormProblem, form: FormData): Promise<FormProble
 }
 
 /** For a dossier that was sent back while the agent was busy or switched off. */
-export async function revise(_: FormProblem, form: FormData): Promise<FormProblem> {
+export async function revise(form: FormData): Promise<FormProblem> {
   if (!(await canEdit())) return LOCKED;
   const { slug, number } = z.object({ slug: z.string(), number: z.coerce.number().int() }).parse(Object.fromEntries(form));
   const workspace = await findWorkspace(slug);
@@ -87,7 +87,7 @@ async function begin(slug: string, instruction: string, revisesDossierId: string
   }
 }
 
-export async function enterCode(_: FormProblem, form: FormData): Promise<FormProblem> {
+export async function enterCode(form: FormData): Promise<FormProblem> {
   if (!(await unlock(String(form.get("code") ?? "")))) return "That code is not right.";
   redirect("/");
 }

@@ -33,9 +33,9 @@ export default async function AccountPage({ params }: PageProps<"/w/[slug]">) {
   return (
     <main>
       <div className="bg-film px-5 pt-8 text-on-film sm:px-8 lg:px-12">
-        <h1 className="display max-w-[16ch] text-6xl sm:text-7xl lg:text-8xl">{headline(ads.map((ad) => ad.diagnosis?.content.verdict))}</h1>
+        <h1 className="display max-w-[24ch] text-6xl sm:text-7xl lg:text-8xl">{headline(ads.map((ad) => ad.diagnosis?.content.verdict))}</h1>
         <p className="mt-5 max-w-[60ch] text-on-film-soft">
-          Results up to {day(workspace.asOf)}. Each line shows click-through since launch. Open a frame to see why it is marked that way.
+          Results up to {day(workspace.asOf)}. Figures are for the latest week, and each line runs from launch. Open a frame to see why it is marked that way.
         </p>
       </div>
       <ContactSheet slug={slug} ads={ads} />

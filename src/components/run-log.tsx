@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import Markdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import type { RunEventData } from "@/modules/creative/domain/run-event";
 import { type EvidenceView, Exhibit } from "./exhibit";
 
@@ -81,7 +83,7 @@ export function RunLog({ slug, runId, initial }: RunLogProps) {
   const collected = run.evidence.filter((item) => seen.has(item.ref));
 
   return (
-    <div className="grid gap-12 px-5 pt-10 sm:px-8 lg:grid-cols-[3fr_2fr] lg:px-12">
+    <div className="grid grid-cols-1 gap-12 px-5 pt-10 sm:px-8 lg:grid-cols-[3fr_2fr] lg:px-12">
       <section aria-labelledby="log">
         <div className="mb-6 flex flex-wrap items-center gap-4">
           <h2 id="log" className="display text-4xl">{isRunning ? "Working on it" : "How it was worked out"}</h2>
@@ -109,7 +111,7 @@ export function RunLog({ slug, runId, initial }: RunLogProps) {
 function LogEntry({ slug, data }: { slug: string; data: RunEventData }) {
   switch (data.type) {
     case "note":
-      return <li className="max-w-[60ch] py-4 text-xl leading-snug whitespace-pre-line">{data.text}</li>;
+      return <li className="note"><Markdown remarkPlugins={[remarkGfm]}>{data.text}</Markdown></li>;
     case "web_search":
       return <li className="border-l-4 border-rule pl-4"><span className="font-semibold">Searched the web</span> <span className="text-ink-soft">{data.query}</span></li>;
     case "tool": {

@@ -8,11 +8,9 @@ import { DecisionPanel, ReviseButton } from "@/components/decision-panel";
 import { Exhibit } from "@/components/exhibit";
 import { StatusTag } from "@/components/status-tag";
 import { VariantPreview } from "@/components/variant-preview";
-import type { DecisionKind } from "@/generated/prisma/enums";
+import { DECISION_LABEL } from "@/modules/creative/domain/dossier";
 import { day } from "@/modules/creative/domain/format";
 import { findWorkspace, workspaceStore } from "@/modules/creative/store";
-
-const DECIDED: Record<DecisionKind, string> = { approve: "Approved", request_changes: "Sent back", reject: "Turned down" };
 
 async function load(slug: string, number: string) {
   const workspace = await findWorkspace(slug);
@@ -58,7 +56,7 @@ export default async function DossierPage({ params, searchParams }: PageProps<"/
           </div>
           {replaced && (
             <Link href={`/w/${slug}/ads/${replaced.code}`} className="group block w-52 self-end lg:w-auto">
-              <Image src={replaced.imagePath} alt={`Ad reading “${replaced.headline}”`} width={432} height={540} className="aspect-[4/5] object-cover object-top" />
+              <Image src={replaced.imagePath} alt={`Ad reading “${replaced.headline}”`} width={432} height={replaced.channel === "meta_story" ? 768 : 540} />
               <span className="mt-2 block group-hover:underline">Would replace {replaced.code}</span>
             </Link>
           )}
@@ -87,11 +85,14 @@ export default async function DossierPage({ params, searchParams }: PageProps<"/
           </ol>
         </section>
 
-        <section aria-labelledby="look">
-          <h2 id="look" className="display text-5xl">How it should look: {content.territory.name}</h2>
-          <p className="mt-5 max-w-[70ch] text-lg">{content.territory.direction}</p>
-          <p className="mt-3 max-w-[70ch] text-lg"><strong>Keep away from.</strong> {content.territory.avoid}</p>
-          <ul className="mt-8 grid gap-8 md:grid-cols-2 xl:grid-cols-4">
+        <section aria-labelledby="look" className="grid gap-10 lg:grid-cols-[1fr_2fr]">
+          <div>
+            <h2 id="look" className="display text-5xl">How it should look</h2>
+            <p className="mt-6 text-2xl font-semibold">{content.territory.name}</p>
+            <p className="mt-3 max-w-[60ch] text-lg">{content.territory.direction}</p>
+            <p className="mt-4 max-w-[60ch] text-lg"><strong>Keep away from.</strong> {content.territory.avoid}</p>
+          </div>
+          <ul className="grid content-start gap-8 sm:grid-cols-2">
             {content.territory.references.map((reference) => {
               const item = photo(reference.evidence);
               return item && (
@@ -108,7 +109,7 @@ export default async function DossierPage({ params, searchParams }: PageProps<"/
         <section aria-labelledby="channels">
           <h2 id="channels" className="display text-5xl">In each channel</h2>
           <p className="mt-3 text-ink-soft">Layouts use a reference photograph as a stand-in for the shoot.</p>
-          <div className="mt-8 grid items-start gap-10 lg:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-8 grid items-start gap-10 lg:grid-cols-3 lg:grid-rows-[auto_1fr]">
             {content.variants.map((variant) => <VariantPreview key={variant.channel} variant={variant} brand={workspace.name} host={new URL(content.productUrl).hostname} standIn={standIn} />)}
           </div>
           <p className="mt-8"><a className="link" href={content.productUrl} target="_blank" rel="noreferrer">See the product in the store</a></p>
@@ -133,7 +134,7 @@ export default async function DossierPage({ params, searchParams }: PageProps<"/
           <section aria-labelledby="decisions">
             <h2 id="decisions" className="display text-4xl">Decisions</h2>
             <ul className="mt-4 divide-y divide-rule border-y border-rule">
-              {decisions.map((decision) => <li key={decision.id} className="py-4"><p className="font-semibold">{DECIDED[decision.kind]} on {day(decision.at)}, version {decision.version}</p>{decision.note && <p className="mt-1 max-w-[70ch]">{decision.note}</p>}</li>)}
+              {decisions.map((decision) => <li key={decision.id} className="py-4"><p className="font-semibold">{DECISION_LABEL[decision.kind]} on {day(decision.at)}, version {decision.version}</p>{decision.note && <p className="mt-1 max-w-[70ch]">{decision.note}</p>}</li>)}
             </ul>
             {dossier.status === "changes_requested" && <ReviseButton slug={slug} number={dossier.number} />}
           </section>
